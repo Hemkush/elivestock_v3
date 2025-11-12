@@ -1,0 +1,11 @@
+e_livestock_tag,birth_date_time,sex,species,farm_id,event_date_time,event_type,latitude,longitude,dip_chemical,dip_type,health_event_description,disease,weight,death_type,death_date_time,country
+716888000000000,2020-04-24 15:55:37,Male,CATTLE,FARM_2,2024-09-24 15:55:37,VACCINATION,-16.570621,33.413913,Coopers Supadip,Fluazuron,Vaccinated,Lumpy Skin,473.29,Disease,2024-12-11 15:55:37,Zimbabwe
+716888000000001,2023-01-23 15:55:37,Female,CATTLE,FARM_4,2023-02-02 15:55:37,TREATMENT,-15.554109,34.76637,Coopers Supadip,Amitraz,Routine check,Lumpy Skin,485.53,Natural,2023-04-20 15:55:37,Mozambique
+716888000000002,2020-03-27 15:55:37,Female,CATTLE,FARM_1,2027-12-16 15:55:37,DOSING,-15.968857,33.014931,Decatix,Fluazuron,Routine check,None,508.5,Alive,Alive,Zimbabwe
+716888000000003,2016-03-28 15:55:37,Male,CATTLE,FARM_1,2017-04-09 15:55:37,DIPPING,-15.399899,34.720978,Coopers Supadip,Fluazuron,Healthy,Lumpy Skin,478.86,Natural,2017-07-07 15:55:37,Mozambique
+716888000000004,2021-04-22 15:55:37,Female,CATTLE,FARM_2,2025-08-09 15:55:37,DISEASE,-15.553139,32.804234,Decatix,Cypermethrin,Routine check,Foot and Mouth,365.24,Alive,Alive,Zimbabwe
+716888000000005,2017-03-13 15:55:37,Male,CATTLE,FARM_3,2020-05-30 15:55:37,DISEASE,-17.695338,32.595502,Coopers Supadip,Fluazuron,Routine check,Foot and Mouth,304.13,Slaughtered,2020-07-12 15:55:37,Zimbabwe
+716888000000006,2016-02-26 15:55:37,Female,CATTLE,FARM_2,2017-06-01 15:55:37,INJURY,-17.264868,32.339992,Paracide Plus,Cypermethrin,Healthy,None,581.21,Disease,2017-08-19 15:55:37,Mozambique
+716888000000007,2016-03-14 15:55:37,Female,CATTLE,FARM_3,2018-04-08 15:55:37,ADDITION,-17.809925,32.891921,Coopers Supadip,Chlorfenvinphos,Under medication,Tick Fever,441.31,Natural,2018-04-23 15:55:37,Mozambique
+716888000000008,2020-11-12 15:55:37,Male,CATTLE,FARM_4,2020-12-02 15:55:37,VACCINATION,-17.338138,34.124509,Decatix,Amitraz,Healthy,Lumpy Skin,672.51,Alive,Alive,Zimbabwe
+716888000000009,2022-01-21 15:55:37,Female,CATTLE,FARM_5,2029-02-01 15:55:37,INJURY,-16.635798,33.828574,Coopers Supadip,Chlorfenvinphos,Injury treated,Foot and Mouth,582.9,Natural,2029-03-20 15:55:37,Mozambique

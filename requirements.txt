@@ -1,0 +1,12 @@
+pandas
+numpy
+sqlalchemy
+mysql-connector-python
+scikit-learn
+xgboost
+lightgbm
+joblib
+matplotlib
+fastapi
+uvicorn
+python-dateutil
