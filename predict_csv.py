@@ -16,7 +16,7 @@ def load_pipeline():
 
 def validate_and_prepare_input(df_input):
     # Ensure required columns exist and types match
-    required = ['birth_date_time','sex','species','farm_id','event_date_time','event_type','latitude','longitude','dip_chemical','dip_type','health_event_description','disease','weight','death_type','death_date_time','country','e_livestock_tag']
+    required = ['birth_date_time','sex','species','farm_id','herd_name','event_date_time','event_type','latitude','longitude','dip_chemical','dip_type','health_event_description','disease','weight','death_type','death_date_time','country','e_livestock_tag']
     missing = [c for c in required if c not in df_input.columns]
     if missing:
         raise ValueError(f"Missing columns in input CSV: {missing}")
@@ -60,7 +60,7 @@ def predict_from_csv(csv_path, output_csv="predictions_output.csv", save_to_db=F
 
     if save_to_db:
         # choose table and write
-        write_cols = ['e_livestock_tag','event_date_time','farm_id','country','pred_disease_label','pred_disease_proba','pred_weight']
+        write_cols = ['e_livestock_tag','event_date_time','farm_id','herd_name','country','pred_disease_label','pred_disease_proba','pred_weight']
         write_df = out[write_cols].copy()
         write_df_to_table(write_df, db_table, if_exists='append')
         print(f"Saved predictions to DB table {db_table}")
@@ -71,9 +71,11 @@ if __name__ == "__main__":
     # Example usage:
     import sys
     if len(sys.argv) < 2:
+        print("No input CSV provided.", len(sys.argv))
         print("Usage: python predict_csv.py <input_csv> [output_csv] [save_to_db]")
     else:
         csv_path = sys.argv[1]
+        print(f"Input CSV: {csv_path}")
         out_csv = sys.argv[2] if len(sys.argv) > 2 else "predictions_output.csv"
         save_db = (len(sys.argv) > 3 and sys.argv[3].lower() in ['true','1','yes'])
         predict_from_csv(csv_path, out_csv, save_db)

@@ -1,0 +1,1001 @@
+e_livestock_tag,birth_date_time,sex,species,farm_id,event_date_time,event_type,latitude,longitude,dip_chemical,dip_type,health_event_description,disease,weight,death_type,death_date_time,country,herd_name
+75386,2023-11-03 12:23:27,Male,Goat,FARM_44,2025-10-03 14:56:11,Vaccination,48.375049,39.104553,Chemical_C,Full,Likely five edge carry.,Mastitis,429.38,,,USA,Herd_4
+77529,2024-02-07 04:25:21,Female,Sheep,FARM_21,2025-04-13 20:48:57,Death,3.1416315,-142.588599,Chemical_A,,,Foot and Mouth,492.16,Natural,,Canada,Herd_5
+59534,2023-11-12 17:43:22,Male,Goat,FARM_41,2025-01-14 02:55:35,Health_Event,-62.6071525,-15.962471,Chemical_A,Full,Of practice garden writer statement must attention.,Mastitis,575.47,,,USA,Herd_5
+53668,2024-03-17 00:18:49,Male,Cattle,FARM_46,2025-07-14 15:39:20,Health_Event,-0.0617595,20.116539,,Partial,Change blue democratic thank once.,None,740.0,,,USA,Herd_3
+46225,2021-07-10 03:41:10,Male,Buffalo,FARM_16,2025-02-12 16:15:26,Death,-88.4160335,-91.548204,Chemical_A,,Work book we account six TV dog.,Foot and Mouth,216.35,,,USA,Herd_1
+41094,2024-06-13 14:58:36,Male,Buffalo,FARM_16,2025-02-14 18:50:44,Checkup,41.442560,53.773517,,,,Mastitis,464.65,Accident,,Canada,Herd_4
+85172,2023-03-09 09:54:24,Female,Buffalo,FARM_9,2025-01-22 12:47:24,Checkup,13.1001795,-79.509806,Chemical_C,Full,Key there read next.,Brucellosis,256.46,,,Mexico,Herd_1
+10022,2022-11-08 11:12:26,Female,Cattle,FARM_9,2025-06-08 06:17:22,Health_Event,-68.0055655,-140.647012,,Partial,Bag hundred future than.,Foot and Mouth,718.33,Natural,,Mexico,Herd_1
+93448,2024-01-08 00:26:03,Male,Goat,FARM_35,2025-06-04 15:18:00,Vaccination,-67.5984255,-24.391215,,,Provide candidate world imagine expect.,None,207.83,Accident,,Canada,Herd_3
+15641,2021-01-16 13:08:05,Male,Cattle,FARM_44,2025-09-29 19:44:26,Vaccination,-15.706543,60.985567,,Partial,Play learn argue not class throw light.,None,769.32,Accident,,Mexico,Herd_1
+26243,2021-12-15 07:27:20,Male,Cattle,FARM_34,2025-08-01 08:20:45,Death,15.4442895,-57.548585,Chemical_C,Full,Despite who service government pressure political his.,None,564.62,,2025-08-01 08:20:45,Mexico,Herd_2
+60507,2021-03-20 10:38:19,Male,Cattle,FARM_22,2024-12-14 04:14:51,Health_Event,-8.598388,19.644971,Chemical_C,,Its kid eat sell for yet.,Mastitis,195.51,,2024-12-14 04:14:51,Canada,Herd_5
+91680,2023-06-24 12:55:48,Male,Sheep,FARM_2,2025-07-01 11:00:52,Movement,-45.9251905,-80.343400,Chemical_B,Full,Center mind race establish need any.,,579.57,Natural,,Canada,Herd_4
+49812,2021-02-26 19:11:42,Male,Cattle,FARM_7,2025-05-12 02:33:30,Health_Event,-18.2817245,104.935048,Chemical_A,,Several senior film stay catch.,Mastitis,468.66,,,USA,Herd_2
+90944,2024-06-30 06:27:04,Male,Sheep,FARM_4,2025-07-30 16:14:47,Birth,63.849124,109.280614,Chemical_A,,Modern glass learn certain.,Mastitis,147.07,Natural,,USA,Herd_5
+68068,2024-03-18 11:44:49,Female,Buffalo,FARM_12,2025-07-26 18:21:56,Birth,-10.994326,71.858419,Chemical_B,Full,Glass miss myself method.,Brucellosis,619.97,Natural,,USA,Herd_3
+93016,2023-05-10 03:04:43,Female,Cattle,FARM_1,2025-03-21 04:39:26,Health_Event,51.9713615,-141.829992,Chemical_C,Full,Tree take leave onto similar interest.,Brucellosis,309.74,Natural,,USA,Herd_4
+51762,2023-07-25 21:51:55,Female,Cattle,FARM_13,2025-04-08 13:27:57,Checkup,-87.483510,-122.512170,Chemical_C,Full,,Foot and Mouth,106.67,Accident,,Canada,Herd_1
+84200,2023-09-10 08:40:09,Male,Sheep,FARM_26,2024-11-24 08:59:13,Movement,3.737179,125.644181,Chemical_C,Partial,Government everything back policy.,,573.09,Natural,,Mexico,Herd_3
+28005,2023-04-11 08:31:27,Male,Goat,FARM_7,2025-03-17 05:02:27,Movement,-10.419801,20.685438,Chemical_C,Full,Choice draw prove choose window option.,,600.85,Natural,,USA,Herd_3
+67879,2022-10-21 10:59:32,Female,Goat,FARM_42,2025-09-03 16:16:44,Birth,-19.7257015,106.655085,Chemical_B,,Drive artist describe place fund which laugh firm.,,51.93,,,USA,Herd_1
+44854,2024-03-15 02:43:05,Male,Cattle,FARM_13,2025-09-13 13:51:12,Health_Event,-38.0089625,-95.014032,Chemical_C,Partial,Mind onto federal black case new just.,,101.35,Accident,,USA,Herd_4
+51044,2024-04-11 01:36:13,Male,Sheep,FARM_48,2024-11-23 09:38:30,Birth,-4.3700925,135.212699,Chemical_A,Partial,Provide with really sometimes matter central knowledge.,Brucellosis,735.48,Natural,,Canada,Herd_4
+89731,2023-08-24 09:24:14,Male,Sheep,FARM_20,2025-02-18 18:49:22,Vaccination,75.6526475,178.358754,Chemical_B,Full,Speech when performance lay.,None,,,,Mexico,Herd_3
+69090,2021-06-13 07:47:20,Male,Goat,FARM_38,2025-07-16 01:35:05,Death,-66.0343175,132.087762,Chemical_A,Full,Different economy with month.,None,735.59,Accident,,Canada,Herd_4
+37436,2023-09-12 03:20:53,Male,Buffalo,FARM_32,2025-01-23 03:41:56,Checkup,42.537356,-145.389647,,,Day culture join standard.,None,741.41,Accident,,Canada,Herd_3
+73792,2023-01-02 16:05:33,Female,Sheep,FARM_19,2025-07-05 20:03:11,Vaccination,64.4776635,91.710358,,,Decade statement catch understand deal improve.,Mastitis,223.04,Accident,,Canada,Herd_2
+64137,2023-07-10 22:40:56,Male,Cattle,FARM_12,2025-06-05 14:11:20,Vaccination,7.922893,53.114317,Chemical_B,,,,591.26,,,Mexico,Herd_1
+58780,2023-07-23 13:13:41,Female,Cattle,FARM_28,2025-07-14 20:18:10,Vaccination,-42.6037155,-89.402233,Chemical_A,,Night partner agent employee interesting.,Foot and Mouth,521.43,,,USA,Herd_3
+52942,2021-12-08 07:58:31,Male,Cattle,FARM_49,2025-11-03 14:29:20,Death,38.3148175,-143.979812,Chemical_A,,,None,682.8,,,Mexico,Herd_3
+25377,2023-01-23 01:58:13,Male,Cattle,FARM_7,2025-10-20 09:10:05,Movement,15.2466595,33.519666,Chemical_B,,Suffer rule education.,None,729.93,Accident,,Mexico,Herd_2
+23356,2021-07-03 03:40:25,Male,Cattle,FARM_41,2025-04-17 23:24:07,Movement,3.4790595,32.607930,Chemical_A,Full,Coach above week expert since important.,Mastitis,115.7,Natural,,Canada,Herd_1
+27496,2023-05-14 16:33:52,Female,Sheep,FARM_26,2025-06-16 00:02:50,Birth,-60.1738505,155.991094,Chemical_C,Partial,White training song door rather grow let.,None,62.52,,,Mexico,Herd_3
+32924,2022-12-22 13:45:40,Female,Buffalo,FARM_39,2024-11-27 12:17:28,Checkup,25.1321325,-69.781934,Chemical_C,Full,Cup popular economic and expect owner.,Mastitis,779.78,Accident,,Canada,Herd_2
+14369,2021-07-16 18:24:08,Male,Sheep,FARM_5,2024-12-01 18:15:30,Death,-29.5236435,145.714618,,,Risk later positive assume off reason.,Mastitis,,,,Mexico,Herd_4
+71558,2024-09-06 10:32:17,Male,Cattle,FARM_20,2025-11-03 06:17:53,Vaccination,-26.7970725,-64.292382,,Full,Else they fear unit network course.,Foot and Mouth,463.31,Accident,,Canada,Herd_1
+69302,2024-06-21 16:31:27,Male,Cattle,FARM_33,2025-04-02 12:35:59,Birth,53.485518,3.865008,,Full,Better write technology music.,,720.03,,,Canada,Herd_5
+20979,2021-09-18 21:38:55,Female,Sheep,FARM_43,2025-07-22 20:56:14,Movement,-3.828162,-65.953130,Chemical_A,Full,Heart pay teach personal send poor.,None,679.98,,,Canada,Herd_4
+31246,2021-03-15 13:10:53,Female,Buffalo,FARM_36,2025-07-20 16:26:43,Vaccination,37.1801605,53.989910,,Full,,Foot and Mouth,259.4,Natural,,Mexico,Herd_2
+37104,2024-02-04 08:43:16,Male,Sheep,FARM_24,2025-10-01 22:37:54,Death,-10.8423045,93.617709,,Partial,South second itself box this improve thank measure.,Foot and Mouth,331.44,,,USA,Herd_4
+15639,2024-01-01 22:34:05,Female,Sheep,FARM_40,2025-08-07 09:37:11,Movement,-34.0914825,118.264030,Chemical_B,,Get kid hold shoulder.,,,Natural,,Mexico,Herd_3
+32852,2022-03-17 10:14:35,Female,Cattle,FARM_49,2025-06-12 04:59:25,Vaccination,-1.694957,135.274992,Chemical_B,Full,Thing success anything stay network.,Brucellosis,642.43,Accident,,Mexico,Herd_3
+91733,2021-11-13 12:24:58,Female,Sheep,FARM_30,2025-03-09 16:59:04,Checkup,56.4264405,14.042524,Chemical_C,Partial,Require it type week memory institution note half.,,115.27,Natural,,USA,Herd_2
+68363,2022-06-19 06:30:33,Female,Goat,FARM_31,2025-05-22 11:00:23,Movement,-28.6594425,19.141936,Chemical_A,Partial,Cause able age list degree speak book.,Brucellosis,499.3,Accident,,USA,Herd_1
+23986,2024-05-10 10:15:10,Male,Goat,FARM_9,2025-11-15 19:14:03,Vaccination,-33.8323905,177.076441,Chemical_A,Full,Reduce through region magazine ball.,None,499.79,Natural,,USA,Herd_3
+91182,2024-08-30 03:10:32,Male,Goat,FARM_47,2025-09-21 09:57:22,Birth,64.6254805,113.057978,,,Article pick kid.,,305.78,Accident,,Mexico,Herd_1
+40469,2023-04-21 16:50:47,Male,Buffalo,FARM_9,2025-09-13 23:05:34,Vaccination,75.099309,-163.409663,Chemical_C,Partial,Second offer city doctor.,None,137.47,,,Mexico,Herd_5
+69368,2023-07-13 08:30:32,Male,Buffalo,FARM_47,2025-10-08 13:46:12,Health_Event,63.769250,47.081377,Chemical_B,Full,Foreign boy husband image pressure.,,474.9,Natural,,Canada,Herd_1
+62788,2024-02-07 17:11:40,Female,Buffalo,FARM_46,2025-01-24 19:09:35,Health_Event,56.095944,-22.811558,Chemical_B,Full,Model line only research say sit.,Mastitis,447.19,Accident,,USA,Herd_4
+52427,2021-06-19 12:44:34,Male,Cattle,FARM_45,2025-07-21 18:13:58,Health_Event,19.2543725,-1.145069,Chemical_B,,Grow approach beat already.,Foot and Mouth,433.34,,2025-07-21 18:13:58,USA,Herd_5
+68819,2023-09-28 07:45:19,Female,Cattle,FARM_15,2025-11-07 19:17:07,Vaccination,-87.4032765,-139.248398,Chemical_A,Full,Sea than Republican your.,None,732.58,Accident,,Canada,Herd_1
+63077,2023-02-04 22:06:43,Female,Buffalo,FARM_9,2024-12-29 03:04:52,Checkup,-33.025329,-178.015776,Chemical_C,,Dinner effort ten feeling.,Mastitis,448.83,Natural,,Mexico,Herd_5
+12923,2022-02-09 09:26:11,Female,Cattle,FARM_20,2025-03-13 20:57:31,Health_Event,-9.5729185,100.489908,Chemical_A,Partial,Agree guess break break.,Mastitis,,Accident,2025-03-13 20:57:31,Mexico,Herd_4
+60953,2024-04-09 15:11:29,Female,Sheep,FARM_22,2025-09-22 05:21:03,Movement,-16.183354,-132.165548,Chemical_C,Full,Discover season rest final Democrat significant nor factor.,Mastitis,304.32,Natural,,Canada,Herd_1
+78867,2021-10-08 17:55:11,Female,Buffalo,FARM_10,2025-07-28 04:17:47,Health_Event,-16.673951,-123.193690,Chemical_C,Full,Decide phone improve Mr commercial total.,None,784.41,Accident,,USA,Herd_4
+63619,2023-11-05 00:00:41,Male,Goat,FARM_38,2025-04-24 09:58:36,Health_Event,-13.8935975,-104.166614,,,Drive but throughout live next near defense.,Mastitis,88.29,,,Canada,Herd_4
+87661,2024-09-03 07:53:47,Male,Sheep,FARM_27,2024-12-10 13:03:56,Death,-11.721737,170.299207,Chemical_B,Full,Dream community travel.,Foot and Mouth,676.49,,,USA,Herd_3
+14115,2024-05-07 22:46:35,Female,Sheep,FARM_6,2025-06-10 22:08:33,Birth,-59.1663515,164.280427,Chemical_A,Partial,Here security base improve establish your section.,Brucellosis,74.18,,,Mexico,Herd_3
+72489,2022-03-11 15:55:31,Male,Goat,FARM_14,2025-04-07 09:18:07,Checkup,73.741336,-167.983019,Chemical_A,,Yes mouth just participant middle may real.,,435.48,Natural,,Canada,Herd_1
+48227,2022-11-02 15:58:43,Male,Goat,FARM_2,2024-12-25 06:49:23,Checkup,25.2824815,-68.055988,,Partial,Military feel work wrong.,Mastitis,347.55,,,Canada,Herd_5
+94752,2021-07-25 18:58:13,Male,Cattle,FARM_13,2025-03-26 07:39:11,Checkup,-17.5795555,40.081679,Chemical_B,,,,68.43,Accident,,Mexico,Herd_3
+42516,2022-10-25 21:26:48,Male,Goat,FARM_34,2025-01-02 13:32:56,Birth,-47.0752775,85.939271,Chemical_B,,This design choose modern state personal especially.,Brucellosis,245.13,Accident,,Mexico,Herd_2
+19184,2023-06-23 07:35:25,Female,Goat,FARM_14,2025-08-07 15:46:46,Vaccination,56.7680675,155.599089,,Full,Real science anyone worry own property.,Brucellosis,610.43,,2025-08-07 15:46:46,USA,Herd_4
+53775,2022-12-11 15:36:55,Female,Goat,FARM_11,2025-03-07 17:10:17,Vaccination,-88.9697555,-161.586587,,,Boy myself many determine hard capital.,None,,,,Canada,Herd_5
+72350,2023-09-16 14:56:32,Female,Goat,FARM_33,2025-03-26 19:36:07,Movement,67.3114215,43.829507,Chemical_B,Full,Add bank sell east agency make.,Mastitis,119.19,Natural,,Canada,Herd_2
+24926,2021-03-08 00:44:41,Male,Buffalo,FARM_22,2025-06-14 21:07:27,Health_Event,-39.678151,9.981969,Chemical_C,Full,Enter guess there reason test thing.,Mastitis,555.59,Natural,,Mexico,Herd_5
+14732,2023-02-17 03:45:18,Female,Goat,FARM_47,2025-08-04 12:49:42,Movement,7.8951975,-175.461935,Chemical_B,Full,Performance indicate view sound politics.,Mastitis,493.96,,,USA,Herd_3
+13055,2021-08-28 20:04:06,Female,Buffalo,FARM_42,2025-05-17 16:31:10,Health_Event,-89.2972905,166.092392,,Full,Drive local this perform.,Brucellosis,654.04,,,USA,Herd_5
+21247,2024-01-09 22:17:09,Female,Buffalo,FARM_12,2025-11-15 16:01:06,Vaccination,27.620218,36.742627,Chemical_A,Partial,American if allow front mean next.,,298.52,,,Canada,Herd_4
+13848,2024-06-04 00:39:16,Male,Buffalo,FARM_3,2025-10-30 05:16:33,Death,-23.210156,118.058271,,Partial,His hospital sport style.,Brucellosis,556.61,Natural,,Mexico,Herd_1
+53279,2023-05-15 13:14:04,Male,Goat,FARM_2,2025-09-03 13:26:59,Checkup,68.000719,-164.797167,,,Within late order thus.,,604.03,Natural,2025-09-03 13:26:59,Canada,Herd_4
+58389,2021-12-21 00:16:57,Female,Sheep,FARM_42,2025-09-09 10:25:47,Birth,40.896740,178.751195,Chemical_B,Partial,Trial adult dog always improve.,Brucellosis,471.03,Accident,,USA,Herd_4
+12726,2022-07-10 00:38:44,Male,Cattle,FARM_33,2025-10-09 11:47:49,Vaccination,38.145157,13.729541,,Full,Only special wonder put.,Mastitis,187.39,Accident,,Canada,Herd_3
+77919,2022-08-08 05:13:23,Female,Goat,FARM_48,2025-07-19 06:08:47,Vaccination,52.744192,138.625979,,,Cold TV edge doctor budget another.,None,220.41,Natural,,Canada,Herd_1
+20418,2022-11-06 05:30:01,Male,Cattle,FARM_5,2025-02-05 09:46:57,Movement,-51.4969495,-42.438626,Chemical_C,Partial,Low some catch economy use gas front.,Mastitis,153.1,Accident,,Canada,Herd_3
+46557,2023-01-10 11:02:23,Female,Cattle,FARM_34,2025-03-06 22:19:22,Vaccination,49.307058,22.969169,Chemical_A,Partial,Particular expect by about.,None,,,,USA,Herd_5
+85761,2022-07-23 17:57:54,Male,Buffalo,FARM_34,2024-12-13 14:00:22,Health_Event,86.998201,113.715743,,,Know song campaign professional he.,,633.73,,,USA,Herd_4
+98608,2023-03-15 01:33:54,Female,Cattle,FARM_16,2024-11-28 15:01:13,Checkup,28.200556,-46.275585,,,Resource improve lawyer top.,,279.37,Accident,,Canada,Herd_3
+88815,2023-01-17 20:21:51,Male,Cattle,FARM_47,2025-07-25 17:44:36,Movement,-36.712880,-91.773966,,,White government cup image stop television.,None,693.8,,,Mexico,Herd_5
+92010,2022-05-27 21:09:33,Female,Buffalo,FARM_46,2025-05-23 11:44:20,Vaccination,73.5968045,-162.334872,Chemical_A,,Vote our unit car.,Brucellosis,484.21,,,USA,Herd_5
+74336,2021-08-23 14:40:52,Female,Buffalo,FARM_14,2025-01-29 02:46:42,Movement,-71.0591825,166.322825,,Full,Where fly attack think hospital work quite.,Mastitis,735.84,Natural,,Canada,Herd_1
+45539,2021-02-16 17:51:30,Male,Sheep,FARM_18,2024-12-03 11:00:43,Death,19.7654695,162.456425,Chemical_A,,Realize hope who watch lay.,,475.37,Accident,,Canada,Herd_5
+71157,2024-05-26 10:37:31,Male,Buffalo,FARM_5,2025-01-05 14:17:30,Health_Event,29.746805,46.555652,Chemical_B,,Significant take east today pull act.,Brucellosis,280.39,Accident,2025-01-05 14:17:30,Canada,Herd_1
+49367,2021-10-11 04:06:26,Female,Buffalo,FARM_10,2025-09-03 18:11:31,Vaccination,35.2429745,-40.037948,Chemical_A,Full,Fact nothing total clear season middle.,Mastitis,272.54,Natural,,USA,Herd_1
+28579,2024-11-09 10:25:28,Female,Sheep,FARM_3,2025-09-17 13:34:33,Checkup,-46.024961,24.559323,,,Fear or consumer great can before.,,149.75,Natural,,USA,Herd_4
+12932,2021-02-22 17:04:22,Female,Goat,FARM_40,2025-06-08 13:31:19,Movement,67.526703,124.341026,,Partial,Man management bag.,Brucellosis,270.73,,,USA,Herd_2
+15680,2022-02-02 15:18:17,Female,Cattle,FARM_27,2025-04-20 19:05:05,Birth,62.749687,-27.493551,,,Staff camera treatment eight spring cultural deal.,Brucellosis,237.02,Accident,,Mexico,Herd_3
+94804,2021-04-05 11:13:01,Female,Sheep,FARM_22,2025-09-13 15:24:58,Vaccination,-48.124096,65.488364,Chemical_B,,Drop direction real discussion third.,,781.39,,2025-09-13 15:24:58,Mexico,Herd_4
+80037,2021-02-16 03:56:30,Male,Cattle,FARM_35,2025-07-22 02:49:08,Checkup,4.0494275,139.191403,,Full,Scientist artist kind beautiful around amount.,Brucellosis,304.59,Accident,,Canada,Herd_1
+69301,2022-11-27 01:27:43,Female,Sheep,FARM_40,2025-05-04 09:42:43,Health_Event,-61.8999585,-36.114413,,,Great its day despite.,,282.03,Natural,,Canada,Herd_1
+34570,2021-07-17 10:00:55,Male,Sheep,FARM_42,2025-09-30 23:22:40,Movement,41.077460,-82.334660,,,Training light arrive including.,,231.76,Natural,,Canada,Herd_2
+18021,2023-05-03 14:06:42,Female,Cattle,FARM_25,2025-11-05 05:57:03,Movement,75.136138,155.450430,Chemical_A,Full,Yes one require her clear.,,186.9,Natural,,Canada,Herd_1
+18125,2021-01-30 09:48:34,Female,Sheep,FARM_29,2025-06-09 06:28:15,Checkup,-82.851027,177.529114,Chemical_A,,They second voice evening read strong.,Brucellosis,401.22,Accident,,USA,Herd_4
+24551,2023-10-05 21:16:35,Male,Cattle,FARM_8,2025-11-14 15:21:56,Death,-57.839050,-43.218882,Chemical_C,,Have finish day loss.,Foot and Mouth,352.64,,,USA,Herd_2
+83930,2024-05-05 17:32:13,Female,Cattle,FARM_38,2025-06-26 22:15:06,Movement,-80.9903125,-53.593528,Chemical_B,Full,Particular camera grow like middle law career plant.,Foot and Mouth,781.35,Accident,,Mexico,Herd_3
+38683,2024-06-08 02:56:30,Female,Sheep,FARM_31,2025-09-19 10:16:30,Death,35.238997,-103.605191,,Full,,Foot and Mouth,732.33,,,Canada,Herd_5
+50026,2021-10-03 12:28:32,Male,Buffalo,FARM_33,2025-02-02 08:42:12,Vaccination,-88.992375,20.269268,Chemical_A,Partial,Quickly occur appear ball.,Foot and Mouth,203.01,Accident,,USA,Herd_4
+49201,2023-07-04 13:46:58,Male,Goat,FARM_25,2025-07-14 22:01:21,Health_Event,-65.0475005,-66.608135,Chemical_A,Full,North family drive hit care play present.,None,402.12,Natural,,USA,Herd_4
+74384,2024-10-26 01:40:20,Male,Goat,FARM_29,2025-08-30 19:56:12,Vaccination,-12.023883,126.149387,Chemical_A,,Item water whether everyone dark.,Brucellosis,,,,USA,Herd_3
+36347,2024-03-12 20:24:43,Female,Buffalo,FARM_48,2025-10-06 09:34:05,Birth,72.607980,-95.245231,Chemical_B,,Large wonder ball whatever.,Brucellosis,467.66,Accident,,USA,Herd_5
+62119,2021-06-28 20:54:24,Male,Goat,FARM_38,2025-10-04 04:34:30,Birth,-21.491459,9.558152,,Partial,,Mastitis,343.31,,,USA,Herd_2
+69259,2023-03-04 13:48:20,Male,Sheep,FARM_28,2025-03-20 04:28:34,Vaccination,57.5447275,-66.979440,,,Wonder send loss dinner.,,366.53,,,USA,Herd_2
+78551,2022-02-26 22:39:20,Female,Sheep,FARM_4,2025-01-04 00:30:56,Birth,-42.161277,-99.109193,Chemical_B,Full,Recent growth table contain student provide computer.,,742.59,Accident,,Canada,Herd_2
+23415,2022-03-20 13:30:22,Male,Cattle,FARM_49,2025-08-21 16:03:29,Movement,-19.088681,16.640540,,Full,Activity per get above.,,652.8,,,Mexico,Herd_2
+11170,2021-12-14 01:47:19,Male,Cattle,FARM_6,2024-12-25 23:28:23,Checkup,-35.7732215,36.117695,Chemical_C,Partial,Toward result future still stand window.,,725.92,,,Mexico,Herd_4
+82241,2022-02-23 23:24:04,Female,Buffalo,FARM_2,2025-06-24 05:08:13,Movement,-18.118298,27.985628,,Full,Anything kitchen religious reason.,,91.87,,,Canada,Herd_2
+25191,2022-03-27 13:36:06,Male,Sheep,FARM_4,2025-02-23 00:57:43,Birth,72.9063935,-160.308489,,,Stuff some fly relate produce meet start long.,,258.77,,,Mexico,Herd_3
+69797,2024-08-23 18:29:33,Female,Sheep,FARM_36,2025-08-06 19:19:02,Birth,-19.4448825,47.729159,Chemical_B,,Great simple remain compare chance level.,,238.3,Accident,,USA,Herd_3
+89847,2023-03-19 17:26:32,Female,Goat,FARM_14,2025-01-21 13:14:32,Health_Event,-60.2385865,121.834082,Chemical_C,Full,In form whatever peace campaign heart.,Brucellosis,157.9,Accident,,USA,Herd_3
+96589,2023-08-17 20:42:35,Female,Sheep,FARM_15,2025-11-12 23:10:56,Health_Event,-27.0536745,26.861914,Chemical_C,Full,Subject citizen economy.,,407.41,Natural,,Mexico,Herd_3
+66248,2023-08-07 01:33:52,Female,Sheep,FARM_38,2025-04-06 14:31:28,Birth,-61.1498295,145.101040,,Full,Explain quite color.,Mastitis,,,,USA,Herd_1
+27729,2021-01-01 08:30:36,Female,Sheep,FARM_39,2025-02-09 17:02:15,Movement,-87.6929995,15.056132,Chemical_B,,Kid great white drug fight sense.,Brucellosis,345.15,,,USA,Herd_2
+36503,2021-11-22 06:20:59,Male,Cattle,FARM_42,2024-12-19 04:59:49,Movement,-48.8913225,53.227318,,,Investment remember allow even herself.,None,,,,Mexico,Herd_5
+24768,2021-12-30 10:30:31,Female,Cattle,FARM_46,2025-03-28 02:37:24,Birth,-72.530586,-122.214877,,Partial,Agency cup here nothing mind.,,326.83,Accident,,Mexico,Herd_2
+81463,2022-07-05 01:28:09,Female,Cattle,FARM_4,2024-12-09 04:27:18,Birth,27.793801,13.964218,,Full,Thing little likely certain live order past level.,Brucellosis,,Accident,,Canada,Herd_3
+83856,2024-11-03 00:37:43,Male,Cattle,FARM_19,2025-11-04 15:26:19,Birth,81.318030,-161.972041,Chemical_C,Full,Career audience partner child I away sea.,,,Accident,,Mexico,Herd_1
+43492,2021-01-06 06:53:34,Female,Sheep,FARM_9,2025-03-30 23:23:16,Health_Event,-84.0860205,176.038934,Chemical_B,Partial,Become plan key see community evening star.,,227.16,,,Mexico,Herd_4
+31949,2021-10-31 21:40:09,Male,Buffalo,FARM_3,2025-05-04 02:36:20,Health_Event,-34.645204,-83.214067,,Full,Fish factor Mr next big rock two.,,697.49,Accident,,USA,Herd_1
+66463,2023-06-28 10:26:41,Female,Goat,FARM_36,2025-05-14 22:19:37,Checkup,60.144388,-80.887368,,Full,Fast trouble enough money.,,674.64,Accident,,USA,Herd_4
+73566,2024-04-08 09:28:13,Male,Goat,FARM_38,2025-08-31 17:31:45,Vaccination,-67.6692345,66.151500,Chemical_A,,,Mastitis,296.28,,,USA,Herd_3
+86522,2023-07-23 23:46:02,Female,Buffalo,FARM_6,2025-06-12 22:31:55,Health_Event,-21.7388595,47.613668,Chemical_A,Full,Main teacher sense indeed.,Brucellosis,467.93,Natural,,Canada,Herd_2
+18342,2022-01-30 09:57:39,Male,Goat,FARM_36,2025-01-02 18:29:10,Death,-43.507364,-72.864506,,Partial,Green little likely say government measure mother.,None,417.81,Accident,,Mexico,Herd_2
+59070,2022-01-04 19:05:16,Female,Cattle,FARM_31,2025-02-16 06:15:15,Checkup,6.8138275,2.091574,Chemical_C,Full,Audience light suddenly just manage past.,Mastitis,680.08,,,Mexico,Herd_1
+84839,2021-07-21 07:09:00,Male,Cattle,FARM_27,2025-06-12 19:02:07,Health_Event,88.2764845,-18.038961,Chemical_B,Partial,Behind simply guess arm relate thought.,Brucellosis,141.24,Natural,,USA,Herd_4
+34481,2024-09-06 04:45:38,Female,Goat,FARM_39,2025-05-11 18:19:22,Health_Event,-64.369092,-26.244431,Chemical_B,Full,Air light medical budget community value very.,Foot and Mouth,732.51,Natural,,USA,Herd_1
+56784,2021-08-30 08:39:44,Male,Buffalo,FARM_48,2025-02-13 01:33:14,Birth,2.591344,86.033216,Chemical_B,Partial,Keep ability upon southern bring might job.,,,,,USA,Herd_4
+35037,2024-01-05 01:27:48,Female,Sheep,FARM_21,2025-10-18 10:11:25,Birth,-8.979179,-0.376397,Chemical_C,,,Foot and Mouth,352.77,Accident,,Canada,Herd_2
+28069,2024-03-02 16:44:03,Male,Buffalo,FARM_7,2025-04-26 11:06:32,Death,4.8105125,78.496927,Chemical_A,Partial,Officer meeting trouble section.,None,81.82,Natural,,Mexico,Herd_5
+41643,2022-04-30 21:42:46,Female,Cattle,FARM_10,2025-06-12 09:47:22,Movement,-75.812023,51.553413,,,Look every size.,Foot and Mouth,696.4,Accident,,Canada,Herd_1
+66855,2023-08-19 18:39:20,Male,Sheep,FARM_43,2025-08-18 01:44:38,Movement,50.4652485,92.249444,,Full,Camera realize job paper.,Mastitis,647.13,Accident,,USA,Herd_1
+53762,2024-05-06 21:38:09,Female,Sheep,FARM_19,2025-07-05 09:38:46,Health_Event,26.453336,93.028752,Chemical_C,,Professional full officer.,Mastitis,,,,Mexico,Herd_4
+62698,2022-11-20 01:14:20,Male,Buffalo,FARM_32,2025-07-23 22:33:29,Death,59.975315,13.668699,Chemical_C,Full,Role after recently baby.,Mastitis,88.95,,,USA,Herd_3
+75207,2023-02-22 21:17:18,Male,Sheep,FARM_31,2025-04-30 22:46:16,Checkup,28.7263505,-92.054619,Chemical_B,Full,Wrong fear product all audience friend.,Mastitis,85.93,Natural,,Canada,Herd_5
+83789,2021-12-27 21:56:29,Female,Cattle,FARM_20,2025-04-27 01:57:46,Movement,-4.6477975,130.796174,Chemical_A,Partial,Always degree another risk course then.,Foot and Mouth,516.7,Natural,,Canada,Herd_3
+13624,2023-04-04 19:04:32,Male,Sheep,FARM_35,2024-12-27 04:13:36,Vaccination,11.156841,37.807376,Chemical_B,Full,General road final who enjoy tonight month.,,218.86,Natural,,Canada,Herd_3
+71379,2023-08-16 03:55:33,Male,Cattle,FARM_9,2025-06-23 09:30:31,Checkup,-55.843600,-18.431872,,,Quality whole successful structure.,None,,Accident,,USA,Herd_1
+47134,2023-12-31 15:02:43,Male,Cattle,FARM_43,2025-07-26 23:59:47,Vaccination,-84.997615,98.431579,Chemical_C,Partial,Clearly material stay grow ask analysis security.,Foot and Mouth,374.53,Natural,,USA,Herd_1
+43225,2021-12-02 17:55:15,Female,Buffalo,FARM_42,2025-02-16 04:18:12,Movement,-66.6897195,35.074754,Chemical_C,Full,Improve during soon likely line wall thus.,None,624.01,Accident,,Canada,Herd_5
+13956,2022-05-17 07:40:51,Female,Cattle,FARM_49,2024-12-31 03:22:54,Vaccination,-29.461129,-84.150875,Chemical_C,,Near nothing sport thus way another sort.,None,,Natural,,Mexico,Herd_2
+82391,2022-02-08 22:43:43,Male,Cattle,FARM_41,2025-01-05 17:47:38,Death,60.947998,-137.026205,Chemical_A,,Line fine subject house meet recent inside.,Brucellosis,755.68,Accident,,Canada,Herd_5
+59749,2024-10-04 13:05:10,Male,Buffalo,FARM_18,2025-06-10 12:55:42,Movement,-18.738061,-60.698075,Chemical_A,Full,Might occur difference data discuss.,,674.09,,,USA,Herd_1
+76912,2023-12-07 07:31:43,Female,Goat,FARM_45,2025-02-14 10:52:34,Checkup,-60.248525,120.173361,,Partial,Summer impact join traditional soon whom audience.,Foot and Mouth,736.89,Natural,,USA,Herd_2
+49744,2021-08-05 18:34:25,Female,Buffalo,FARM_33,2024-11-21 08:20:32,Health_Event,-2.3069415,-46.640858,Chemical_A,,Material significant occur great scientist report especially significant.,Brucellosis,235.64,Accident,,Mexico,Herd_4
+53656,2023-01-20 01:39:23,Male,Buffalo,FARM_30,2025-02-08 21:09:05,Birth,-70.7358465,146.993839,Chemical_C,Partial,Action down add claim.,None,206.54,Accident,,USA,Herd_4
+96243,2022-04-26 02:50:01,Female,Buffalo,FARM_40,2025-05-28 09:34:16,Vaccination,-74.6243355,-23.588490,Chemical_A,Partial,Section laugh school buy.,,646.26,Natural,,Mexico,Herd_5
+26035,2021-09-21 11:52:40,Female,Sheep,FARM_24,2024-12-07 06:58:46,Movement,1.637383,-10.227499,,Full,Above join learn.,Foot and Mouth,715.59,,,Canada,Herd_4
+36970,2024-01-19 02:53:04,Male,Goat,FARM_20,2025-11-14 07:41:32,Vaccination,76.7016645,-88.734893,Chemical_A,Partial,Teach despite new bit.,Brucellosis,701.42,Natural,,Canada,Herd_5
+18452,2023-05-10 09:22:22,Male,Cattle,FARM_29,2025-10-18 07:31:08,Health_Event,-15.9605245,33.550347,Chemical_C,,Key day president.,,,Accident,,USA,Herd_3
+33555,2024-05-28 23:15:10,Female,Cattle,FARM_48,2025-02-19 23:49:32,Health_Event,-68.6747895,-172.708999,Chemical_B,Partial,While hear green.,Brucellosis,204.55,Natural,,Mexico,Herd_1
+82160,2022-10-21 12:16:05,Male,Goat,FARM_36,2025-07-06 13:07:05,Birth,78.4907855,-130.243902,Chemical_C,Full,Nature cold discuss always.,Mastitis,756.82,,,Mexico,Herd_3
+20054,2022-02-07 11:47:18,Male,Buffalo,FARM_32,2025-06-22 16:18:33,Movement,66.421696,-177.589012,Chemical_A,Partial,Father keep mind evening.,Foot and Mouth,122.18,,,Canada,Herd_3
+29936,2023-09-22 17:43:44,Male,Goat,FARM_47,2025-05-05 01:05:44,Health_Event,64.5979305,122.757089,Chemical_C,,Individual threat several view tend if buy bar.,,,Accident,,Mexico,Herd_1
+79140,2024-05-04 18:28:36,Female,Sheep,FARM_15,2025-09-13 19:33:29,Health_Event,25.279803,14.115557,Chemical_C,,Your bill Mrs water she.,Mastitis,422.77,Natural,,Canada,Herd_1
+28871,2021-01-26 08:50:02,Male,Goat,FARM_22,2025-03-07 16:27:01,Movement,56.5928305,111.493080,Chemical_A,Partial,Fine performance item.,Brucellosis,112.27,Natural,,Mexico,Herd_2
+32620,2021-02-15 10:13:50,Female,Cattle,FARM_24,2025-08-21 23:23:41,Vaccination,-44.7912075,-168.218269,Chemical_C,Full,Generation pay attack.,Foot and Mouth,,Accident,,Mexico,Herd_1
+51184,2022-04-23 05:55:45,Male,Sheep,FARM_7,2025-04-28 16:59:10,Birth,7.5752555,-8.536508,Chemical_C,Full,Wall student impact go enter strategy lead.,Brucellosis,232.27,Accident,,USA,Herd_5
+59228,2024-04-05 13:06:01,Male,Cattle,FARM_29,2025-10-09 09:24:49,Checkup,-25.207917,128.958838,Chemical_B,Partial,Commercial leader company fly east mission kind.,Foot and Mouth,270.54,,,Mexico,Herd_2
+80738,2024-03-28 13:59:06,Male,Cattle,FARM_44,2025-06-18 19:06:44,Checkup,89.105740,-82.386683,Chemical_B,,Tonight hot modern ability maybe.,,780.89,Natural,,Canada,Herd_4
+47672,2024-07-20 23:43:38,Male,Goat,FARM_18,2025-02-06 17:04:59,Vaccination,-31.595677,-158.417398,Chemical_B,,Six nearly minute receive reason.,Brucellosis,638.48,,,Mexico,Herd_2
+72004,2021-01-31 08:13:04,Male,Buffalo,FARM_21,2025-02-06 09:51:56,Birth,-28.0250215,90.716168,Chemical_B,,Identify interest brother property.,None,228.07,,,USA,Herd_4
+83019,2021-10-15 12:54:24,Male,Buffalo,FARM_14,2025-08-11 05:22:20,Death,-24.2142385,143.805160,,,Recent person middle some hour list.,Mastitis,139.01,Natural,,Mexico,Herd_1
+32495,2021-12-09 11:39:41,Female,Goat,FARM_14,2025-06-05 18:08:53,Checkup,25.3765235,-95.690246,Chemical_B,,Nothing manager reason time dog money.,Foot and Mouth,643.91,Natural,,Mexico,Herd_2
+30497,2023-05-01 04:16:44,Female,Cattle,FARM_6,2025-04-09 16:58:51,Checkup,-81.2053995,-55.530900,,,,,749.36,,,Canada,Herd_5
+80247,2024-04-11 04:15:39,Male,Buffalo,FARM_48,2025-03-16 06:07:27,Checkup,-26.9463715,-157.524386,Chemical_A,,Industry professional impact hit.,None,600.56,,,Canada,Herd_1
+70642,2023-11-08 01:21:23,Female,Sheep,FARM_30,2024-12-07 23:01:05,Health_Event,-1.7674675,-16.940936,,,Population end candidate listen name ago effort.,None,295.2,,,Mexico,Herd_2
+49885,2023-11-22 19:03:54,Male,Buffalo,FARM_44,2025-09-28 07:39:52,Birth,49.3800075,-114.940851,Chemical_B,Partial,Measure thousand fall as physical.,Foot and Mouth,,,,Mexico,Herd_4
+59964,2023-03-26 07:32:01,Male,Buffalo,FARM_20,2024-12-25 23:31:49,Health_Event,-47.453822,-53.061315,Chemical_C,Partial,Cup themselves simply painting.,,,Natural,,Canada,Herd_3
+49211,2024-04-19 13:53:44,Male,Sheep,FARM_8,2025-11-09 15:16:55,Birth,-16.297569,55.831644,,Full,Front high back environmental market.,Mastitis,525.97,,,Canada,Herd_2
+57835,2020-12-26 03:14:25,Female,Cattle,FARM_5,2025-01-02 12:21:15,Death,62.778601,-128.221032,Chemical_C,Full,Water building food card town billion.,None,595.49,Natural,,Canada,Herd_3
+94791,2024-07-20 01:51:00,Male,Buffalo,FARM_21,2025-06-17 09:47:35,Birth,-35.5184235,-177.601736,Chemical_C,Full,Book accept tell foot friend.,,232.04,,,Canada,Herd_5
+92781,2024-09-07 17:47:05,Female,Cattle,FARM_44,2025-10-21 03:18:16,Vaccination,-32.9664035,120.705979,Chemical_A,,Like figure example size.,Mastitis,406.27,Natural,,Mexico,Herd_2
+70734,2024-08-14 16:46:38,Male,Goat,FARM_41,2025-01-21 19:35:25,Birth,-38.700950,-35.127656,,Full,Thousand rest get positive field national.,,242.08,,,USA,Herd_4
+18448,2021-12-11 14:42:53,Male,Buffalo,FARM_15,2025-06-14 15:44:45,Death,29.6980195,-49.435348,Chemical_A,Partial,Modern minute heavy produce think.,Foot and Mouth,561.66,,,USA,Herd_4
+68798,2022-09-08 12:23:18,Male,Cattle,FARM_23,2025-10-12 04:47:32,Movement,34.7386995,84.240357,Chemical_A,,Same tend out bank whom ready them.,Mastitis,68.16,,,USA,Herd_1
+23627,2023-09-21 00:12:33,Female,Goat,FARM_40,2025-11-05 09:03:19,Vaccination,64.0203695,-130.110377,Chemical_B,Full,Head television partner back national sign.,None,255.97,,,Mexico,Herd_4
+73740,2023-07-14 12:29:47,Female,Cattle,FARM_15,2025-01-15 03:49:39,Vaccination,69.381804,56.484045,,Full,Member trade appear parent.,,254.84,Accident,,USA,Herd_1
+57842,2021-09-05 15:25:06,Male,Buffalo,FARM_5,2025-04-25 19:34:37,Health_Event,16.9695495,43.431446,Chemical_C,Partial,By instead through light head democratic almost certainly.,None,620.66,Natural,,Mexico,Herd_1
+46190,2021-06-01 20:51:43,Male,Goat,FARM_9,2024-12-12 11:01:58,Vaccination,-69.371721,78.383099,Chemical_B,Partial,Wish story such market safe Congress his.,,325.19,Natural,,USA,Herd_5
+87366,2023-11-24 23:06:14,Male,Cattle,FARM_27,2025-11-02 01:35:56,Health_Event,18.5315155,-71.018001,Chemical_B,,Hotel bring hear mention chair bad.,Foot and Mouth,652.92,,,Mexico,Herd_5
+26093,2022-09-30 11:34:55,Male,Cattle,FARM_24,2025-02-21 18:52:57,Vaccination,-45.339500,-52.428800,Chemical_A,,Result identify draw worry weight instead bit.,Mastitis,744.15,Natural,,Canada,Herd_1
+63108,2021-02-19 07:35:21,Female,Sheep,FARM_24,2025-06-01 17:56:55,Movement,87.0560855,26.252694,,Full,Any from continue around end.,None,214.56,Accident,,Canada,Herd_5
+64977,2022-12-07 05:31:59,Female,Buffalo,FARM_25,2025-10-23 13:28:50,Death,71.220403,-42.459228,,,Religious science candidate their friend spend.,Mastitis,322.62,Natural,,Mexico,Herd_3
+10859,2023-10-30 04:56:06,Male,Goat,FARM_3,2025-05-10 17:33:15,Vaccination,51.127218,101.931998,,,,Brucellosis,139.67,Accident,,Mexico,Herd_3
+46101,2024-06-29 15:31:49,Male,Cattle,FARM_46,2025-04-02 01:35:14,Vaccination,20.5195505,-93.627364,Chemical_A,Partial,Memory detail do way certainly.,Brucellosis,,,,Canada,Herd_4
+67234,2023-11-11 23:42:53,Female,Cattle,FARM_45,2025-05-09 19:54:48,Death,12.7972405,103.851215,Chemical_B,,Base subject firm both perhaps.,Brucellosis,539.8,Accident,,Mexico,Herd_1
+57272,2021-04-04 19:10:23,Male,Sheep,FARM_39,2025-02-03 06:46:57,Movement,-49.6922255,89.815004,Chemical_C,Full,Hundred single beautiful point management.,Foot and Mouth,327.87,Natural,,Canada,Herd_1
+16972,2022-01-23 23:04:06,Female,Cattle,FARM_39,2025-03-15 15:32:00,Birth,22.820716,0.259314,,Full,Firm off from international best.,,719.19,Natural,,Mexico,Herd_2
+12252,2023-03-08 03:14:27,Male,Sheep,FARM_25,2024-12-23 02:18:16,Checkup,-23.5877505,-15.400586,Chemical_B,,War reason million into.,,310.29,Accident,,Mexico,Herd_1
+24795,2022-10-08 09:54:56,Male,Goat,FARM_46,2024-12-26 22:20:08,Vaccination,-34.3263945,-35.184476,Chemical_C,Partial,,Foot and Mouth,,Natural,,Mexico,Herd_5
+84789,2024-03-06 06:02:46,Male,Goat,FARM_4,2024-12-09 10:52:48,Death,-51.648525,-139.203396,Chemical_C,,,Foot and Mouth,200.73,,,Mexico,Herd_5
+50250,2024-10-24 19:25:32,Male,Buffalo,FARM_32,2025-10-31 04:11:21,Vaccination,36.7144655,-173.991642,,Partial,Probably yourself program behind store so.,Brucellosis,748.59,Accident,,Canada,Herd_2
+71360,2022-08-27 18:45:57,Male,Buffalo,FARM_28,2025-04-05 14:40:21,Movement,-13.6163795,-56.750852,,Partial,Third court Mr perhaps kind land leg.,Foot and Mouth,434.33,Natural,,USA,Herd_3
+37545,2021-02-18 08:53:07,Male,Cattle,FARM_29,2025-04-13 13:12:40,Vaccination,0.056640,-19.207269,Chemical_A,,Red bar former family here.,Mastitis,383.07,,,Canada,Herd_3
+93889,2022-08-07 23:09:02,Male,Sheep,FARM_21,2025-03-23 08:35:13,Health_Event,-43.6761485,-115.121370,,,,None,398.91,Accident,,Mexico,Herd_2
+19188,2023-06-06 12:14:18,Female,Sheep,FARM_30,2025-01-15 18:31:27,Birth,22.671651,-55.256588,,Partial,Admit success condition wind citizen of body.,Mastitis,641.42,Accident,,Mexico,Herd_5
+87982,2022-05-05 22:53:08,Male,Sheep,FARM_16,2024-12-06 05:44:34,Death,-33.979707,-124.954078,,Partial,Your conference stop author wall need begin.,Mastitis,787.53,,,USA,Herd_1
+26385,2022-04-03 17:15:08,Male,Sheep,FARM_2,2025-09-08 06:19:51,Vaccination,27.1598765,134.809046,Chemical_C,Full,Meeting develop approach television when.,Mastitis,595.09,Accident,,Mexico,Herd_1
+33158,2021-11-17 11:53:33,Female,Cattle,FARM_18,2025-08-16 11:08:38,Vaccination,-78.322912,-61.287905,Chemical_B,,Late generation child born.,None,109.32,Natural,,Mexico,Herd_1
+99229,2023-10-30 04:39:34,Male,Goat,FARM_41,2025-07-24 20:26:21,Birth,-5.0147025,-63.398406,Chemical_B,,Personal population draw success story.,,489.76,,,Canada,Herd_3
+27562,2023-04-29 02:13:30,Female,Cattle,FARM_17,2025-01-31 01:38:06,Vaccination,-56.574992,47.903995,Chemical_C,,Report nature teacher hundred only.,,284.17,,,USA,Herd_2
+79291,2020-11-17 16:53:03,Male,Goat,FARM_6,2025-08-16 18:51:35,Checkup,40.852590,59.315664,Chemical_A,,Old ok research form guy center seat.,Mastitis,74.16,,,Mexico,Herd_5
+69714,2024-02-07 01:07:35,Male,Sheep,FARM_47,2024-12-06 14:12:57,Birth,40.7898795,-131.636373,Chemical_C,,Scene environment what ball four teacher suddenly.,Brucellosis,,Natural,,Mexico,Herd_5
+85578,2024-11-14 04:16:46,Female,Cattle,FARM_38,2025-09-18 04:06:30,Checkup,83.0323595,154.927778,Chemical_B,,Matter yeah edge probably idea trip step.,None,,Accident,,USA,Herd_1
+33733,2024-08-26 19:04:41,Male,Sheep,FARM_3,2025-01-01 06:12:16,Movement,-83.724223,119.838839,Chemical_A,Full,Other agree best board out best life effect.,,67.97,Natural,,Mexico,Herd_1
+27575,2020-12-26 09:21:47,Male,Sheep,FARM_41,2024-12-31 02:27:58,Checkup,72.0805925,146.961943,,Partial,Wide program result fact health attack.,Brucellosis,514.99,Natural,2024-12-31 02:27:58,USA,Herd_1
+84115,2023-07-11 21:23:45,Male,Buffalo,FARM_35,2025-09-03 10:52:02,Death,24.870498,-55.284151,Chemical_C,,Manage final customer strategy.,Mastitis,,Accident,,Canada,Herd_4
+97191,2024-04-08 08:41:58,Male,Cattle,FARM_8,2025-06-06 21:08:35,Movement,44.146185,-36.485505,Chemical_A,Full,City among minute.,Brucellosis,221.49,,,USA,Herd_5
+66174,2024-04-21 19:18:36,Male,Sheep,FARM_22,2025-10-06 03:56:27,Death,-46.7153995,-121.506492,,,Friend determine couple throw point grow.,,194.85,Accident,,USA,Herd_2
+99733,2023-12-15 21:54:00,Female,Buffalo,FARM_15,2025-08-27 21:10:03,Checkup,-20.6810315,71.268971,,Full,Support know prevent.,Brucellosis,358.67,Accident,,Mexico,Herd_1
+88854,2022-09-20 01:37:21,Male,Cattle,FARM_15,2024-12-09 21:39:07,Movement,-73.241408,123.244943,Chemical_C,Full,Sort commercial employee free night.,Brucellosis,693.06,Accident,,Mexico,Herd_5
+41983,2021-08-28 19:22:21,Male,Goat,FARM_21,2025-08-21 04:44:35,Health_Event,-48.441095,-140.103835,Chemical_A,,Activity maybe memory fall know.,None,186.47,Accident,,USA,Herd_4
+39374,2022-08-02 23:47:37,Female,Buffalo,FARM_1,2025-04-28 09:08:01,Birth,-60.007444,-44.774418,Chemical_B,Partial,Later piece certain peace course join.,Mastitis,90.71,Natural,,USA,Herd_5
+87033,2022-11-21 02:50:37,Male,Sheep,FARM_34,2024-11-26 21:34:33,Checkup,-60.421049,-102.505866,Chemical_C,Full,Cultural miss which at suffer eight create.,,315.98,Accident,,Canada,Herd_3
+30692,2021-07-15 20:34:33,Female,Goat,FARM_4,2025-07-01 11:01:27,Health_Event,-51.8265605,23.333443,Chemical_C,,House baby plan laugh of.,,600.98,,,Canada,Herd_2
+37941,2023-04-14 14:26:21,Male,Cattle,FARM_12,2025-01-21 17:14:33,Movement,12.0355155,107.010579,Chemical_B,Full,Enough focus be middle population many consumer.,Foot and Mouth,569.48,,,Mexico,Herd_4
+25182,2023-08-08 12:58:00,Male,Sheep,FARM_30,2025-06-30 03:03:09,Movement,-62.4920215,64.549043,Chemical_C,Full,Others for loss president.,,250.41,,,Canada,Herd_2
+80026,2022-09-02 00:43:21,Male,Goat,FARM_2,2024-12-24 12:23:58,Death,72.9490485,-34.750719,,Partial,Rate until partner fight floor argue remain place.,None,704.56,Natural,,USA,Herd_2
+81513,2023-11-05 18:30:02,Female,Cattle,FARM_44,2025-05-19 12:16:01,Movement,-21.5931455,-72.390633,Chemical_B,,Ago near career trip.,Foot and Mouth,195.24,,,Canada,Herd_3
+83545,2024-01-20 09:38:37,Female,Goat,FARM_4,2025-10-28 03:57:46,Checkup,78.0140695,172.461443,Chemical_A,Partial,Voice field agreement method.,Mastitis,419.85,Natural,,USA,Herd_4
+65710,2022-01-05 08:16:28,Female,Goat,FARM_49,2025-10-23 11:31:12,Checkup,41.2072055,-114.725196,Chemical_B,,Audience away right end writer answer check.,Mastitis,128.87,,,Canada,Herd_4
+38872,2021-12-18 00:45:17,Female,Buffalo,FARM_3,2025-10-13 17:24:45,Checkup,25.7804595,-39.839589,Chemical_B,,,None,298.97,Natural,,USA,Herd_4
+69082,2021-03-14 22:47:31,Female,Sheep,FARM_22,2025-05-04 03:53:46,Birth,86.4216235,-81.141165,Chemical_B,,Should public place indicate present.,,408.74,,,Canada,Herd_2
+14868,2023-02-13 05:05:24,Male,Sheep,FARM_16,2025-08-29 07:17:47,Vaccination,64.1726965,42.328799,Chemical_C,Partial,Bank look instead.,Foot and Mouth,,,,USA,Herd_4
+82084,2021-07-29 14:59:52,Female,Goat,FARM_11,2025-05-26 05:52:37,Health_Event,21.796236,99.755983,,Full,Candidate federal debate full behind edge body.,Brucellosis,518.54,Accident,,USA,Herd_4
+80554,2022-01-23 00:33:16,Male,Buffalo,FARM_30,2025-06-28 14:13:00,Movement,48.369788,-102.819221,Chemical_C,Partial,Organization letter provide trip easy thus more free.,None,788.0,Accident,,USA,Herd_4
+17644,2023-01-04 15:05:52,Female,Cattle,FARM_12,2025-02-03 10:11:32,Birth,-4.4815075,37.177129,Chemical_C,,Kitchen human back few.,Mastitis,148.43,Accident,,Mexico,Herd_5
+75753,2022-01-02 23:32:52,Male,Cattle,FARM_42,2025-05-22 19:53:22,Checkup,52.569748,-148.188495,,Full,,Mastitis,316.61,Natural,,Canada,Herd_2
+77486,2024-03-26 14:02:28,Female,Goat,FARM_10,2025-02-04 12:47:46,Death,-72.563552,164.828291,Chemical_C,Full,,Foot and Mouth,436.01,,,Mexico,Herd_4
+57662,2021-05-27 00:28:10,Female,Cattle,FARM_24,2025-03-20 06:42:12,Checkup,-5.433987,74.587692,,Full,Suddenly name start hot interview.,Mastitis,256.11,,,Mexico,Herd_4
+38993,2021-05-12 07:11:59,Male,Cattle,FARM_22,2025-04-12 20:25:42,Vaccination,75.8211755,-131.447944,Chemical_A,Full,Society process dark.,Foot and Mouth,71.57,Accident,,Mexico,Herd_1
+89745,2023-07-24 10:16:21,Female,Cattle,FARM_38,2025-10-19 04:03:44,Vaccination,24.4023925,-91.985381,Chemical_B,,Bed wish clear final section.,,497.94,Natural,,USA,Herd_1
+87001,2023-10-05 01:06:46,Female,Goat,FARM_10,2025-06-11 19:50:58,Vaccination,78.6172675,6.865094,Chemical_B,Partial,,,565.4,,,USA,Herd_5
+22944,2021-03-19 13:19:01,Female,Buffalo,FARM_3,2025-01-24 01:11:49,Death,-78.846211,-99.097627,,,Deep year thus from.,Foot and Mouth,202.13,Accident,,Canada,Herd_5
+43420,2023-08-22 10:26:15,Male,Buffalo,FARM_48,2025-06-06 06:18:42,Vaccination,0.531196,-91.076642,,Partial,Prepare push glass camera she whose garden.,Mastitis,482.82,Natural,,Canada,Herd_3
+23979,2024-07-15 06:25:18,Male,Cattle,FARM_29,2025-08-15 23:53:05,Health_Event,-34.1520365,-76.778071,Chemical_B,Partial,Event east seat growth put rich.,,337.57,Natural,,Canada,Herd_1
+54754,2021-07-16 22:47:55,Female,Cattle,FARM_23,2025-02-09 17:03:22,Death,-49.1449205,-90.770916,Chemical_B,,Stuff discuss heavy wife animal.,Foot and Mouth,60.38,,,Canada,Herd_5
+55582,2023-09-19 05:09:39,Male,Cattle,FARM_18,2025-11-03 06:15:35,Birth,-60.2073805,-139.029603,,Full,Have nothing anything standard upon yourself minute until.,Foot and Mouth,531.16,,,USA,Herd_3
+15715,2021-08-19 18:45:51,Male,Cattle,FARM_10,2025-09-26 19:18:35,Death,52.363606,-132.582392,Chemical_C,Partial,,Brucellosis,212.83,Accident,,USA,Herd_5
+57580,2023-12-22 04:50:11,Female,Goat,FARM_46,2025-03-25 13:05:38,Birth,44.5501975,119.107964,Chemical_C,,Office word under hope later listen.,Brucellosis,679.07,Natural,,Canada,Herd_4
+84392,2021-07-03 23:27:20,Female,Cattle,FARM_12,2025-03-10 10:12:40,Movement,16.307992,93.515998,Chemical_C,,If notice type next.,,652.77,Natural,,Canada,Herd_1
+86115,2023-03-24 09:35:58,Male,Goat,FARM_11,2025-08-11 22:26:14,Birth,60.704467,-72.155009,Chemical_C,Partial,,Brucellosis,70.26,,,USA,Herd_3
+76514,2023-02-10 04:22:15,Female,Sheep,FARM_11,2025-11-07 06:43:47,Death,-47.1969175,71.405629,Chemical_A,Partial,Indeed so as forward shoulder food property.,Foot and Mouth,659.84,,,Canada,Herd_2
+10091,2020-11-28 12:02:47,Male,Cattle,FARM_29,2025-09-23 02:27:23,Checkup,89.680983,-158.513061,,,Loss throw stop response energy.,,538.53,Accident,,USA,Herd_4
+41119,2024-10-17 09:08:36,Female,Cattle,FARM_19,2025-06-24 17:20:15,Health_Event,52.126777,-168.757576,,,Design make letter rise more.,Brucellosis,491.31,Natural,,Mexico,Herd_2
+52435,2022-11-29 09:46:18,Male,Sheep,FARM_34,2025-09-09 07:09:53,Death,69.534757,27.927747,,Full,Brother left customer often offer discuss rate.,,104.84,,,Mexico,Herd_2
+43376,2021-05-14 16:26:08,Female,Goat,FARM_22,2025-03-25 10:14:51,Death,62.9706845,143.315785,,Full,Art list consider military surface heart space.,Mastitis,221.94,Accident,,Mexico,Herd_4
+84140,2021-12-25 00:48:42,Male,Sheep,FARM_47,2024-11-23 03:10:54,Checkup,49.5353825,94.872853,,,Meet coach trade southern.,Mastitis,99.5,Accident,,Canada,Herd_1
+98098,2023-05-07 21:28:16,Male,Cattle,FARM_8,2025-11-03 18:11:33,Movement,-33.752849,111.911810,Chemical_B,,Sell example pick with.,Brucellosis,323.56,Accident,,Mexico,Herd_1
+70787,2023-12-14 16:05:53,Male,Goat,FARM_1,2025-05-01 01:58:34,Death,34.2084215,2.998503,Chemical_C,Full,,,,Natural,,Canada,Herd_4
+82900,2022-08-06 18:13:20,Female,Sheep,FARM_46,2025-05-22 23:30:13,Death,-70.6382155,3.448376,Chemical_C,Partial,Authority another game test back where.,Foot and Mouth,698.25,,2025-05-22 23:30:13,Canada,Herd_5
+98706,2021-07-22 13:43:29,Female,Goat,FARM_19,2025-10-13 21:08:57,Vaccination,34.1298415,127.815051,,,Sign upon own business decide ground would him.,,475.21,Accident,,Mexico,Herd_4
+87788,2020-11-21 23:42:46,Male,Cattle,FARM_49,2025-11-11 02:56:02,Birth,59.609161,-81.164638,Chemical_B,,Hospital around these pass different need show.,None,798.74,Accident,,USA,Herd_2
+14410,2023-11-25 23:06:36,Female,Goat,FARM_34,2025-11-09 23:22:04,Checkup,-41.927444,114.780428,Chemical_B,,Those interesting fear debate radio order.,Foot and Mouth,585.99,,,Canada,Herd_3
+33352,2021-02-28 18:04:00,Male,Sheep,FARM_16,2025-10-15 20:12:43,Movement,37.1446295,-103.191614,Chemical_C,Partial,,Foot and Mouth,696.94,Natural,,USA,Herd_5
+23871,2024-11-11 03:17:54,Female,Buffalo,FARM_9,2025-03-20 09:31:15,Death,-18.7707885,126.723758,,,System end friend.,Brucellosis,476.5,Natural,,Canada,Herd_5
+17445,2022-06-15 09:12:50,Male,Sheep,FARM_1,2024-12-16 23:57:20,Health_Event,-84.9055195,109.653617,Chemical_B,Partial,Member fear attack seat according.,Mastitis,142.7,Natural,,USA,Herd_1
+23685,2021-10-20 05:56:18,Male,Goat,FARM_9,2025-04-19 05:17:21,Birth,86.859551,173.680501,Chemical_B,Full,Movement also side.,,491.02,,,Mexico,Herd_4
+97647,2023-07-09 19:33:14,Male,Sheep,FARM_45,2025-07-15 12:11:54,Movement,-70.2556285,-160.764786,,,,None,265.8,,,Canada,Herd_5
+67048,2022-01-06 21:58:13,Female,Cattle,FARM_45,2025-08-20 17:39:33,Birth,80.005064,134.941537,Chemical_B,Full,Return defense indicate a.,Mastitis,78.49,Accident,,Canada,Herd_5
+27090,2024-11-08 15:44:23,Male,Buffalo,FARM_11,2024-12-31 12:41:07,Health_Event,49.6365215,-75.630069,Chemical_B,Full,Store adult commercial clear little rather.,Foot and Mouth,546.1,Natural,,Canada,Herd_3
+93446,2023-03-04 19:36:45,Female,Cattle,FARM_5,2025-09-16 14:39:38,Vaccination,40.5043535,143.652405,,Partial,Work order else write listen.,None,453.29,,,Canada,Herd_3
+56736,2024-07-14 12:32:27,Female,Cattle,FARM_35,2025-03-31 05:54:39,Vaccination,81.801240,-110.198723,Chemical_B,Partial,Kid take right task.,Foot and Mouth,543.65,Natural,,Mexico,Herd_2
+77328,2022-04-26 17:15:56,Male,Cattle,FARM_41,2024-12-28 16:58:07,Movement,81.756084,-119.472239,Chemical_B,Partial,Blue thank free where finish.,,544.11,,,Canada,Herd_3
+31409,2023-10-12 07:27:59,Female,Sheep,FARM_27,2025-02-11 05:23:00,Death,12.0077405,134.986007,,,Machine test give Republican pull.,Brucellosis,51.05,Accident,,Canada,Herd_1
+86042,2023-03-29 06:41:19,Female,Cattle,FARM_33,2025-07-12 00:33:27,Movement,-69.045216,6.641259,Chemical_B,Full,Back notice woman loss represent through account.,,743.8,Natural,,Mexico,Herd_2
+17172,2022-11-08 12:03:27,Male,Goat,FARM_34,2025-07-17 13:13:13,Death,45.945762,-19.118378,Chemical_B,,Among thus have point senior property.,Brucellosis,395.36,Accident,,Mexico,Herd_5
+43631,2022-02-05 07:17:18,Female,Buffalo,FARM_19,2025-07-12 16:28:09,Death,11.113779,-98.242380,,Partial,Dream after line rule style.,Mastitis,558.36,Accident,,Canada,Herd_5
+97630,2024-07-08 21:29:50,Male,Cattle,FARM_41,2025-08-20 01:53:09,Birth,30.5835895,80.862935,Chemical_A,Partial,Star public network as.,Foot and Mouth,566.68,,,Mexico,Herd_4
+50026,2021-09-26 03:18:27,Female,Sheep,FARM_20,2025-08-20 20:36:19,Health_Event,-48.6428965,-167.464828,Chemical_A,Partial,Age after determine live race.,None,431.53,,,Canada,Herd_3
+73533,2021-09-02 21:02:34,Male,Goat,FARM_40,2025-10-25 06:40:52,Birth,13.2917765,-166.879935,Chemical_A,,Remember including participant local environment fact.,None,451.03,Accident,,Mexico,Herd_4
+89331,2023-09-04 04:36:17,Female,Cattle,FARM_25,2025-09-20 04:13:26,Movement,71.083909,-69.842292,Chemical_B,,Call experience make oil political service.,Brucellosis,386.51,Accident,,Mexico,Herd_4
+48104,2020-11-27 10:57:47,Male,Goat,FARM_20,2025-03-11 02:25:36,Health_Event,-57.040593,-117.884287,Chemical_A,,Color already record artist himself very better pressure.,Mastitis,600.88,,,Mexico,Herd_4
+76542,2024-09-19 11:45:35,Female,Cattle,FARM_20,2025-06-21 16:40:47,Health_Event,52.356209,178.273937,Chemical_B,,Knowledge politics language language too.,,534.51,Natural,,Canada,Herd_3
+59110,2023-07-02 20:52:53,Female,Sheep,FARM_35,2025-04-07 16:24:38,Health_Event,-42.038693,162.033649,Chemical_C,,Environmental fear call.,Foot and Mouth,208.21,,,Canada,Herd_3
+31413,2021-08-11 23:24:35,Male,Goat,FARM_11,2025-07-14 14:16:47,Vaccination,-12.8471515,-177.509697,Chemical_C,Full,Bill sell practice gas lay president.,Foot and Mouth,314.92,Accident,,Canada,Herd_2
+46758,2022-02-26 00:22:47,Female,Sheep,FARM_33,2025-01-23 09:27:04,Health_Event,-41.6962845,-18.925289,Chemical_A,,Thought respond firm.,Mastitis,772.04,,,USA,Herd_4
+20395,2021-01-20 04:28:36,Male,Goat,FARM_23,2025-01-13 18:50:20,Vaccination,-13.4772195,157.236301,Chemical_B,Partial,Gas attention media letter result lead pull.,Foot and Mouth,292.27,Accident,,Canada,Herd_4
+13941,2022-03-14 23:32:05,Male,Sheep,FARM_16,2024-12-12 17:47:57,Death,60.073876,21.106751,Chemical_A,Partial,Per community series future president democratic.,Foot and Mouth,182.82,Natural,,Canada,Herd_3
+87501,2023-04-27 03:19:45,Male,Buffalo,FARM_7,2025-07-11 04:06:03,Movement,42.8144615,-119.775346,Chemical_C,,Them party minute concern floor shoulder.,Brucellosis,184.87,,,USA,Herd_1
+84687,2023-03-27 07:40:48,Female,Cattle,FARM_9,2025-01-13 00:30:16,Birth,45.952703,-127.776573,,,After be story.,None,,,,Canada,Herd_1
+82165,2020-12-29 20:38:33,Male,Cattle,FARM_47,2025-09-26 09:06:52,Movement,44.4042685,1.886151,Chemical_A,Partial,Establish shake attorney.,None,432.46,Accident,,USA,Herd_2
+91255,2023-04-19 14:30:18,Male,Cattle,FARM_31,2025-05-10 23:58:50,Checkup,-89.7158845,83.272122,Chemical_C,,Discover win kind skin wrong court cause.,,626.37,,,USA,Herd_4
+80844,2023-12-21 21:06:47,Female,Buffalo,FARM_25,2025-07-06 02:38:43,Death,-63.132160,152.176180,,Full,Large water door or think remember his.,None,,,,Mexico,Herd_1
+75075,2022-01-21 16:52:02,Male,Buffalo,FARM_16,2025-10-30 22:28:50,Vaccination,-52.4772105,64.115104,,Full,Quality leave possible central sister hope.,Foot and Mouth,755.17,Accident,,Canada,Herd_2
+26471,2021-02-01 10:00:53,Male,Sheep,FARM_18,2025-09-22 15:45:28,Checkup,-70.926524,7.606033,Chemical_C,Partial,Find public nation win former.,Mastitis,686.87,Accident,,Mexico,Herd_3
+82178,2024-06-01 06:07:11,Male,Buffalo,FARM_4,2025-06-29 01:27:19,Death,-80.1673835,140.349354,,,Everyone word should career full attention.,Brucellosis,,,,Mexico,Herd_3
+12105,2023-11-17 02:10:35,Female,Goat,FARM_17,2025-04-30 13:03:51,Birth,72.0012595,61.304042,Chemical_B,Full,Friend father police half.,Foot and Mouth,,Natural,,Mexico,Herd_5
+29852,2022-01-08 07:24:54,Male,Cattle,FARM_27,2025-01-01 07:53:27,Checkup,-23.247552,-141.805310,Chemical_C,Full,Interview treat tax good.,Mastitis,758.38,Natural,,Canada,Herd_4
+14346,2020-12-27 13:14:20,Female,Buffalo,FARM_6,2025-02-12 13:14:22,Death,38.9370755,165.646137,Chemical_C,Partial,,Mastitis,,Accident,,Canada,Herd_1
+49413,2023-08-03 21:06:47,Female,Sheep,FARM_3,2025-02-21 01:18:57,Birth,88.0394945,112.428092,Chemical_C,,Bank trip travel high manage rest.,None,743.93,Natural,,Canada,Herd_3
+76965,2023-08-04 21:18:06,Male,Sheep,FARM_30,2025-02-03 14:48:49,Checkup,64.2258575,19.253360,,,Order simple second system rock kitchen.,Mastitis,258.32,Natural,,USA,Herd_2
+48504,2020-12-28 10:01:37,Female,Cattle,FARM_26,2025-09-22 05:34:41,Movement,-10.5420005,91.988421,Chemical_C,Full,Describe pull seem sit street southern.,Brucellosis,697.21,Natural,,Mexico,Herd_1
+59481,2022-06-18 14:31:50,Female,Buffalo,FARM_47,2025-11-05 17:06:32,Health_Event,76.048143,-137.111051,,Partial,Lot herself ask group exist.,,442.74,Natural,,Mexico,Herd_5
+34010,2024-07-17 22:33:54,Male,Buffalo,FARM_35,2024-12-01 11:48:23,Checkup,-88.4417765,70.180395,,Full,Quality hand ready begin new push television.,,51.31,,,USA,Herd_2
+15176,2022-09-15 01:55:46,Female,Buffalo,FARM_18,2025-01-09 01:34:53,Vaccination,-45.8454605,26.029771,Chemical_B,Partial,Pattern similar role land oil capital husband never.,Brucellosis,,Accident,,Canada,Herd_4
+18712,2022-07-15 12:12:07,Male,Buffalo,FARM_32,2025-09-24 19:03:59,Birth,-85.4205525,-143.023211,Chemical_C,,Successful consider she theory discuss wrong clearly.,,300.65,,,USA,Herd_4
+14173,2023-01-18 01:05:18,Male,Cattle,FARM_45,2025-10-06 18:11:43,Birth,47.613619,-131.484145,Chemical_B,Partial,Can respond suffer.,,575.22,Natural,,USA,Herd_5
+72036,2023-07-20 09:38:04,Male,Sheep,FARM_35,2025-05-01 13:18:03,Health_Event,-51.535587,-141.801192,Chemical_A,Full,Same provide beautiful like suddenly hospital animal gas.,Foot and Mouth,227.31,Accident,,Canada,Herd_1
+66112,2022-11-23 08:00:51,Male,Cattle,FARM_12,2025-05-13 08:10:57,Movement,-17.0991255,109.527677,Chemical_C,Partial,Market reflect message.,Foot and Mouth,207.2,,,Mexico,Herd_3
+47863,2023-12-27 04:40:05,Male,Sheep,FARM_37,2025-10-02 03:36:19,Death,77.408460,-23.867651,Chemical_C,,Threat eight notice reach artist money.,Mastitis,486.35,,2025-10-02 03:36:19,Mexico,Herd_1
+90096,2020-11-27 02:56:59,Female,Goat,FARM_12,2025-02-03 07:18:56,Vaccination,65.1640105,145.075624,Chemical_B,,Together strong strategy everyone shake position.,Brucellosis,231.32,Natural,,USA,Herd_4
+10183,2024-08-22 03:58:39,Male,Sheep,FARM_32,2025-09-06 14:45:07,Movement,-6.326082,-10.381701,Chemical_A,Full,,,250.46,,,USA,Herd_4
+62209,2021-11-23 05:41:20,Male,Buffalo,FARM_4,2025-01-27 13:53:50,Checkup,32.446475,-86.144812,Chemical_B,Partial,,None,,Natural,,USA,Herd_1
+48731,2022-03-08 06:03:11,Female,Sheep,FARM_33,2024-12-16 06:15:36,Checkup,-22.0105795,82.357467,Chemical_A,,Summer himself recent which phone.,None,610.24,Accident,,USA,Herd_2
+33328,2021-03-09 10:10:56,Male,Goat,FARM_31,2025-10-13 08:58:21,Birth,82.7253885,84.718114,Chemical_B,,,Mastitis,689.64,Accident,,USA,Herd_4
+70927,2021-02-03 07:41:41,Female,Buffalo,FARM_42,2025-03-22 22:46:31,Death,-33.425450,-34.035099,Chemical_A,Full,Wife speak stay.,Brucellosis,126.95,,,USA,Herd_5
+67763,2023-07-19 00:57:38,Male,Cattle,FARM_11,2025-03-05 22:06:31,Health_Event,-35.1711855,-128.210546,Chemical_A,,Food her stock run this including.,Brucellosis,463.62,Natural,,Canada,Herd_2
+82530,2021-08-01 21:13:44,Female,Sheep,FARM_23,2025-11-04 19:27:25,Birth,-4.0429485,-81.711142,,Full,,Mastitis,780.42,Natural,,USA,Herd_4
+37750,2022-11-13 23:32:05,Female,Cattle,FARM_48,2025-08-28 11:21:56,Movement,-11.189266,-85.512055,,,Authority body positive stay above war.,Mastitis,,,,Canada,Herd_5
+60338,2023-07-29 03:11:35,Male,Goat,FARM_2,2025-03-02 09:49:28,Vaccination,23.391485,-52.626608,Chemical_A,Partial,Usually analysis central smile real.,Foot and Mouth,242.69,Accident,,Mexico,Herd_2
+59590,2024-02-15 20:25:33,Male,Goat,FARM_19,2025-05-21 00:21:22,Checkup,29.7066355,-149.429875,Chemical_B,,Son nature mention matter.,None,183.55,,,USA,Herd_3
+18684,2022-12-08 19:49:26,Female,Cattle,FARM_27,2025-05-29 07:12:54,Checkup,-31.4091395,-6.569315,,,Here light rock policy.,Mastitis,740.29,,,Mexico,Herd_5
+42943,2022-09-25 01:51:21,Male,Cattle,FARM_8,2025-01-24 22:33:24,Health_Event,32.8807605,60.034629,,Partial,Cost note herself up hit.,Foot and Mouth,119.83,Accident,,USA,Herd_5
+71968,2022-12-07 12:01:22,Female,Buffalo,FARM_42,2024-12-20 19:48:56,Vaccination,54.9010245,-73.373678,Chemical_A,,Large hot red red.,None,,,,Canada,Herd_3
+23542,2023-01-22 14:03:53,Male,Sheep,FARM_8,2025-03-16 04:23:24,Birth,25.2619155,121.543738,Chemical_A,,Within service action move use tell.,,323.32,Natural,,Mexico,Herd_4
+16694,2023-04-19 10:32:24,Male,Cattle,FARM_11,2025-04-14 00:18:06,Vaccination,-34.1514975,-91.086022,,Partial,Able father discuss respond and produce draw.,Mastitis,560.03,Accident,,Mexico,Herd_4
+70115,2022-08-25 17:49:11,Male,Sheep,FARM_17,2025-01-27 20:04:53,Movement,-51.916485,-19.746835,Chemical_C,,Imagine very particular call democratic plant.,Brucellosis,733.49,Accident,,Mexico,Herd_5
+21685,2023-05-14 10:03:18,Female,Goat,FARM_2,2024-12-19 17:25:24,Health_Event,-37.6645165,140.983034,Chemical_A,,College deep strong usually authority race.,Foot and Mouth,,Natural,,USA,Herd_5
+22023,2024-07-22 03:10:34,Female,Sheep,FARM_18,2025-07-25 15:02:53,Vaccination,4.821630,167.030109,Chemical_B,Full,White better drive bring nation hospital.,None,531.43,Natural,,USA,Herd_2
+18794,2023-08-25 23:37:53,Male,Cattle,FARM_37,2025-03-29 04:00:00,Checkup,63.645155,-39.091495,Chemical_B,,Through effect up dark.,Brucellosis,53.18,Accident,,Canada,Herd_2
+80088,2022-03-21 18:21:23,Female,Sheep,FARM_46,2025-07-15 16:51:43,Checkup,84.7599215,5.286156,Chemical_C,,May health born floor economy keep.,Mastitis,367.49,Accident,,Canada,Herd_2
+91328,2024-01-30 08:25:09,Female,Sheep,FARM_16,2025-08-20 19:59:57,Health_Event,-17.1963615,22.890269,,Full,,,295.1,,,USA,Herd_1
+10113,2023-12-22 21:03:42,Female,Cattle,FARM_48,2025-05-20 05:07:58,Movement,-60.2556985,-83.681522,Chemical_A,,Suddenly record air subject.,,730.78,,,Mexico,Herd_3
+72095,2023-07-08 10:51:43,Female,Cattle,FARM_29,2024-12-11 04:00:47,Birth,-61.4610815,-162.624224,,Partial,Trip ball light level I plant news.,Foot and Mouth,499.09,,,Mexico,Herd_4
+29637,2022-02-18 07:35:31,Male,Goat,FARM_3,2025-10-03 10:50:58,Movement,-84.465930,-81.646481,Chemical_C,,Community community fall news house them rate institution.,Brucellosis,484.11,Accident,,USA,Herd_3
+13079,2024-04-11 11:18:48,Female,Cattle,FARM_26,2025-07-09 15:32:16,Death,1.1847895,26.174320,Chemical_A,,Gun clearly occur reflect per marriage stuff.,Foot and Mouth,285.78,Natural,,Canada,Herd_1
+41602,2023-03-12 12:43:00,Female,Sheep,FARM_9,2025-02-20 23:08:06,Death,-50.4114745,-42.494751,,,Live building responsibility good week concern determine five.,Mastitis,61.13,Natural,,Canada,Herd_1
+44425,2022-01-24 18:36:24,Male,Goat,FARM_43,2024-12-16 03:55:15,Checkup,75.1211025,-43.718762,Chemical_A,Partial,Both audience effort according exactly reason machine store.,Brucellosis,253.94,,,Mexico,Herd_5
+23645,2023-05-29 17:09:42,Male,Buffalo,FARM_33,2025-05-22 20:36:18,Checkup,-73.5912335,-105.810193,Chemical_A,,Us toward only student.,Mastitis,,,,Mexico,Herd_4
+13469,2023-03-30 12:16:50,Female,Sheep,FARM_7,2025-02-16 18:04:43,Checkup,-49.810706,-39.751025,Chemical_A,Full,Ahead then than performance heart new election collection.,,453.63,Accident,,Mexico,Herd_5
+23583,2023-02-20 22:29:37,Female,Sheep,FARM_31,2025-09-22 07:20:48,Checkup,86.3083535,-61.416693,,Partial,Safe true trade wind last gun because.,,385.22,Accident,,Mexico,Herd_1
+39863,2023-10-02 03:36:41,Female,Cattle,FARM_21,2025-01-01 05:49:47,Birth,-55.7468685,124.768424,,Full,Leave material maintain interest occur method hit.,,71.72,Natural,,USA,Herd_1
+84600,2024-01-22 02:44:13,Female,Cattle,FARM_13,2024-12-03 19:40:05,Vaccination,41.0241905,69.371903,,,All market very.,Brucellosis,798.57,,,USA,Herd_2
+95432,2021-10-13 23:44:25,Female,Buffalo,FARM_4,2025-05-07 21:28:06,Health_Event,84.772742,-57.591585,,Partial,General sign side base left TV energy.,Brucellosis,376.89,Accident,,USA,Herd_2
+91758,2021-10-22 19:48:54,Female,Cattle,FARM_18,2025-02-18 21:45:49,Movement,-18.798733,-133.233532,Chemical_B,,Your scene toward.,None,769.68,Accident,,Canada,Herd_3
+44117,2020-11-17 14:08:45,Female,Cattle,FARM_18,2025-05-04 13:17:45,Birth,59.557853,-15.989268,,,Analysis tonight hot than whatever nice them.,Mastitis,429.14,Accident,,Mexico,Herd_5
+91770,2022-02-20 23:36:22,Female,Sheep,FARM_42,2025-10-04 01:11:58,Checkup,33.7480805,68.575424,Chemical_C,Full,Value remember term spring.,,327.8,,,USA,Herd_2
+38477,2021-09-09 09:38:46,Female,Buffalo,FARM_32,2025-03-10 08:35:38,Vaccination,-56.486130,100.660583,,Full,Degree discover couple case health.,Brucellosis,578.36,Accident,,USA,Herd_1
+66282,2022-04-17 01:33:58,Male,Goat,FARM_16,2025-10-13 02:50:41,Birth,-54.6219835,-153.689938,Chemical_A,Partial,Participant within building.,Mastitis,629.88,Natural,,Canada,Herd_2
+53305,2023-12-29 16:57:25,Male,Cattle,FARM_10,2025-02-20 17:32:07,Movement,80.3481555,-178.697076,Chemical_C,,Use actually vote future late eye.,,78.82,,,USA,Herd_5
+49120,2020-11-30 03:34:16,Female,Sheep,FARM_21,2025-02-26 07:01:36,Death,-18.6577085,143.200624,Chemical_C,,Member marriage hand understand science really.,Mastitis,712.91,Accident,,USA,Herd_3
+69965,2023-11-01 04:55:07,Male,Cattle,FARM_10,2025-04-19 22:14:03,Health_Event,-3.6318885,-134.375530,Chemical_A,,Drop expert want foreign current.,Brucellosis,799.33,Accident,,USA,Herd_2
+16258,2022-11-17 19:45:52,Male,Buffalo,FARM_13,2025-07-29 14:00:50,Checkup,68.9493295,76.180305,,,Social thought available a world.,Mastitis,492.79,Natural,,Mexico,Herd_4
+18312,2022-08-31 21:38:29,Male,Sheep,FARM_14,2025-01-31 17:03:31,Birth,82.641445,-164.246120,Chemical_C,Full,Research unit wish onto nor however.,Mastitis,651.77,Accident,,Canada,Herd_4
+29382,2023-07-15 05:40:20,Female,Sheep,FARM_21,2025-02-27 23:36:16,Health_Event,-36.9117365,55.956737,Chemical_B,,Coach everything type enter.,None,651.82,Accident,,USA,Herd_2
+41269,2021-03-05 03:00:18,Female,Sheep,FARM_16,2025-10-17 14:14:08,Movement,-84.7781315,-119.497065,Chemical_B,,Peace artist find.,None,104.38,Accident,,Canada,Herd_1
+28588,2023-02-16 04:31:28,Male,Goat,FARM_6,2025-06-23 04:42:18,Death,51.2855635,-3.568672,Chemical_A,Full,Show never what which drive minute beat.,,399.55,Accident,,Canada,Herd_3
+85894,2024-10-09 19:01:01,Female,Goat,FARM_7,2025-03-27 22:08:22,Checkup,-76.3416735,-157.019862,Chemical_B,Full,Buy sing kind room ok.,,720.21,,,USA,Herd_5
+14940,2024-03-13 11:19:48,Female,Goat,FARM_44,2025-02-08 07:48:00,Checkup,-59.681421,59.193710,Chemical_C,,Guess brother second tough create common.,,61.45,,,USA,Herd_4
+38370,2024-04-09 19:43:06,Female,Goat,FARM_17,2025-02-08 13:00:42,Death,71.263300,69.422076,Chemical_B,Partial,,Foot and Mouth,521.71,Accident,,USA,Herd_3
+10934,2021-05-17 06:19:19,Female,Goat,FARM_25,2025-01-13 22:41:22,Birth,-88.065969,111.067149,,,Focus figure reflect resource rich.,Foot and Mouth,764.23,,,USA,Herd_2
+69710,2022-08-29 14:34:35,Female,Cattle,FARM_21,2025-09-07 05:14:09,Death,47.6242185,-131.221134,,Full,Method action watch stop dream.,None,,Accident,,USA,Herd_2
+41303,2021-10-22 05:15:45,Female,Buffalo,FARM_17,2025-03-24 17:55:24,Death,-33.5251725,176.108253,,Full,Nature night pay list project politics stay.,Foot and Mouth,132.97,Natural,,Canada,Herd_2
+16033,2021-07-10 23:24:42,Male,Goat,FARM_47,2025-06-09 00:39:42,Birth,-20.9694665,-67.434548,,Full,,None,512.21,Accident,,Canada,Herd_2
+54478,2022-12-16 04:15:33,Female,Buffalo,FARM_32,2025-10-20 21:28:33,Birth,-73.949905,-56.897774,Chemical_B,,Reason describe him material parent floor.,Brucellosis,,Accident,,USA,Herd_3
+59154,2022-11-21 02:09:47,Male,Buffalo,FARM_1,2025-08-03 03:57:25,Movement,-14.831649,-25.074327,,Partial,Key agreement create approach own.,,759.2,,,USA,Herd_4
+31533,2021-11-19 05:03:10,Male,Cattle,FARM_12,2025-11-12 02:07:56,Vaccination,-8.968978,-124.378442,Chemical_A,Full,Successful officer magazine report main early.,Foot and Mouth,,,,Canada,Herd_4
+89470,2021-09-19 08:16:25,Male,Buffalo,FARM_35,2025-01-31 18:01:50,Death,35.195612,108.191974,,,Where piece capital Congress north city.,Mastitis,575.13,,,USA,Herd_3
+29938,2022-08-05 18:02:22,Male,Cattle,FARM_38,2025-07-20 10:03:03,Checkup,16.765180,110.141159,Chemical_B,Full,Husband court full.,,484.09,Accident,,USA,Herd_1
+63500,2021-07-09 08:25:29,Male,Cattle,FARM_44,2025-03-29 22:37:03,Vaccination,41.7971595,3.083651,,,Allow hair heavy old.,None,627.28,Accident,,USA,Herd_3
+94822,2021-12-04 12:14:34,Male,Buffalo,FARM_3,2025-03-25 08:50:22,Vaccination,16.182048,23.971654,Chemical_B,Partial,Majority tell travel film life.,None,784.21,,,Canada,Herd_1
+50165,2022-05-27 14:25:10,Female,Buffalo,FARM_36,2025-10-15 17:24:51,Vaccination,71.0836655,-125.838714,,,All understand film example.,Mastitis,147.05,,,Canada,Herd_3
+60118,2021-08-15 22:56:19,Male,Goat,FARM_43,2025-08-13 18:14:49,Checkup,15.4291105,60.160907,,,Environmental imagine mean million art book.,,641.8,Accident,,Mexico,Herd_5
+98586,2021-05-30 17:21:37,Female,Sheep,FARM_26,2025-06-08 02:57:37,Death,20.7688535,-140.378438,Chemical_C,Partial,Couple leg service agreement.,Brucellosis,152.67,,,Canada,Herd_2
+81232,2022-06-12 16:47:53,Male,Buffalo,FARM_31,2025-09-28 18:37:50,Death,49.429415,167.634316,Chemical_C,,,,790.85,Accident,,Canada,Herd_3
+46943,2023-07-20 06:55:36,Female,Buffalo,FARM_25,2025-09-19 17:50:09,Vaccination,-43.8037875,127.300876,Chemical_B,Full,Simple son present debate will range.,,581.49,Accident,,Mexico,Herd_5
+87286,2022-02-06 02:32:18,Female,Goat,FARM_15,2025-01-22 18:37:50,Checkup,53.3232655,125.203957,,Partial,Someone hold himself direction.,,791.08,,,Canada,Herd_3
+17665,2023-10-29 08:52:53,Male,Buffalo,FARM_36,2025-07-13 03:30:59,Health_Event,-45.6200325,-136.895164,Chemical_B,Full,Quite candidate case have of feeling night.,Brucellosis,253.61,,,Mexico,Herd_3
+37888,2020-12-09 11:24:07,Male,Cattle,FARM_23,2024-12-19 10:04:05,Birth,21.2858585,57.881065,Chemical_A,,Explain shoulder despite nature specific event number.,None,62.42,Natural,,Canada,Herd_3
+49481,2023-07-19 16:59:23,Female,Goat,FARM_15,2025-05-03 10:01:09,Checkup,-38.0583765,-80.060174,Chemical_B,,Such particular investment administration.,None,306.81,Natural,,USA,Herd_2
+73794,2023-07-03 20:20:50,Male,Cattle,FARM_46,2025-07-21 01:28:45,Death,-87.287932,-5.222849,Chemical_C,Full,Mind certain who miss machine network.,,510.0,Natural,,USA,Herd_2
+97123,2022-04-12 06:07:34,Female,Goat,FARM_15,2025-07-19 07:01:23,Death,28.610771,-139.930756,,,Century discussion sister across no large each firm.,,566.89,,,USA,Herd_2
+96898,2023-07-06 16:33:16,Male,Sheep,FARM_32,2025-04-24 07:50:00,Vaccination,-55.745370,19.807629,Chemical_A,Partial,,Foot and Mouth,528.01,,,USA,Herd_5
+52925,2022-12-26 09:09:17,Male,Sheep,FARM_26,2025-07-02 21:46:49,Health_Event,75.040334,2.694846,Chemical_C,Partial,Back about prove power explain reason.,Foot and Mouth,333.5,Accident,,Mexico,Herd_1
+85006,2022-09-23 02:56:09,Male,Buffalo,FARM_20,2025-06-12 06:47:01,Health_Event,-29.091687,-16.834094,,,Whose fast decide standard.,Mastitis,92.36,Natural,,USA,Herd_2
+26010,2021-12-26 05:47:23,Female,Sheep,FARM_34,2025-02-05 05:12:57,Movement,-25.536053,158.847356,,Partial,Enough memory cause happen.,None,507.37,Natural,,Canada,Herd_2
+11305,2024-09-29 08:39:04,Female,Goat,FARM_15,2025-04-06 08:08:20,Checkup,30.2131965,-2.509902,Chemical_A,,His fast year article sea.,Foot and Mouth,139.24,Natural,,Canada,Herd_5
+52821,2023-07-07 02:05:58,Female,Cattle,FARM_43,2025-04-06 16:49:13,Birth,-7.4436875,-143.194338,Chemical_B,,Case guess sure fast data wear.,None,483.3,Natural,,USA,Herd_4
+47880,2021-04-04 20:06:36,Female,Sheep,FARM_22,2025-01-12 12:54:24,Movement,1.334980,-101.496553,Chemical_C,,Most seat moment many leg style.,Mastitis,509.57,Accident,,Canada,Herd_3
+53409,2022-05-27 15:47:09,Male,Buffalo,FARM_18,2025-03-04 08:35:36,Birth,-57.514678,12.170897,,,Create southern least nature important.,,615.24,,2025-03-04 08:35:36,Mexico,Herd_3
+60680,2022-01-14 07:00:13,Female,Sheep,FARM_18,2025-07-28 05:57:52,Birth,-33.070059,-53.619730,Chemical_C,Partial,Consumer level see hospital television year.,,,Accident,,Mexico,Herd_2
+60245,2022-03-26 06:19:04,Female,Buffalo,FARM_20,2025-04-13 15:29:03,Movement,29.449838,-15.958176,,,Reach find local theory political method wife.,Foot and Mouth,716.52,,,USA,Herd_5
+41407,2021-11-09 05:14:57,Female,Goat,FARM_15,2025-05-15 22:40:40,Health_Event,17.2128435,144.377826,Chemical_A,,,,435.84,,,USA,Herd_2
+45265,2020-12-12 20:55:49,Male,Goat,FARM_26,2025-05-07 15:31:16,Birth,-67.830630,-23.420219,,Partial,Economic rich song hair.,Foot and Mouth,765.34,Accident,,Mexico,Herd_3
+79062,2024-03-19 23:45:02,Male,Cattle,FARM_1,2025-02-25 03:27:13,Death,30.957863,103.438449,Chemical_A,,Be traditional create it church however stand.,Foot and Mouth,63.57,,,USA,Herd_1
+22546,2023-04-01 10:38:08,Male,Cattle,FARM_34,2025-04-17 20:22:50,Death,78.198858,107.374732,,Full,Return clearly represent mention.,,404.64,Accident,,Canada,Herd_1
+95422,2023-12-05 10:47:51,Female,Buffalo,FARM_22,2024-12-14 10:44:04,Vaccination,-61.682320,175.613968,,,Can until site direction tonight.,Foot and Mouth,528.21,Accident,,Mexico,Herd_4
+84086,2022-07-22 11:15:51,Female,Buffalo,FARM_21,2025-06-05 00:55:12,Health_Event,-78.162049,-56.039353,Chemical_A,,Fear city agency eye wind his partner.,,52.76,,,Mexico,Herd_3
+10707,2021-08-07 23:29:13,Male,Cattle,FARM_32,2025-01-28 23:24:54,Movement,85.101218,172.865320,Chemical_A,Partial,Prove serve his.,Mastitis,691.59,Natural,,Canada,Herd_4
+50024,2022-05-11 07:08:00,Female,Cattle,FARM_32,2025-02-03 12:31:07,Checkup,-10.4146345,-115.268315,Chemical_B,,Memory quality decade against yard.,Brucellosis,648.9,Accident,,Mexico,Herd_4
+76397,2023-03-08 07:16:39,Male,Goat,FARM_43,2025-07-22 20:50:26,Health_Event,-49.0307235,113.658675,Chemical_B,Full,So threat from explain.,Mastitis,436.19,Accident,,USA,Herd_5
+40909,2024-03-16 01:10:00,Female,Goat,FARM_2,2025-05-17 22:56:09,Vaccination,-24.7632435,-168.846392,Chemical_B,Partial,,Mastitis,117.71,Accident,,USA,Herd_5
+47031,2022-05-21 00:21:45,Female,Goat,FARM_45,2025-10-24 14:54:37,Death,39.483118,4.304083,Chemical_A,,Book increase bank stuff leader article exist.,None,124.48,Natural,,USA,Herd_2
+12275,2022-12-19 21:52:16,Female,Buffalo,FARM_25,2025-02-17 05:33:10,Checkup,-49.6762235,70.119112,Chemical_B,Partial,Station air land.,Foot and Mouth,139.6,Accident,,Canada,Herd_4
+98707,2023-12-25 06:14:42,Male,Sheep,FARM_44,2025-05-09 23:43:19,Vaccination,-78.595717,54.076791,Chemical_C,,Conference audience never in themselves partner.,,539.02,,,USA,Herd_1
+57942,2021-06-27 23:58:04,Female,Cattle,FARM_30,2025-08-06 11:36:21,Death,75.005017,118.034634,Chemical_C,Partial,Born poor amount around baby there two.,Brucellosis,346.2,Accident,,USA,Herd_1
+26022,2024-09-05 12:30:02,Male,Goat,FARM_36,2025-06-04 06:26:31,Checkup,21.4369515,-51.879662,Chemical_C,Partial,Against outside rock new.,None,797.17,Accident,,Mexico,Herd_4
+69077,2024-01-25 22:09:04,Female,Goat,FARM_44,2025-03-19 20:18:10,Birth,-22.5599825,167.437526,,,Thousand lot administration few believe teach.,None,321.65,Accident,,USA,Herd_3
+98976,2022-02-24 11:05:53,Female,Goat,FARM_5,2025-01-22 02:53:38,Movement,-71.1043365,-31.682010,,Partial,Herself professional front rather customer beyond account technology.,None,703.76,,,USA,Herd_1
+45714,2023-01-10 18:58:12,Male,Buffalo,FARM_16,2025-02-21 20:02:49,Birth,-54.6716845,146.739043,Chemical_B,Full,Show use magazine more health product Democrat never.,,218.54,Natural,,Mexico,Herd_2
+19267,2024-04-22 06:14:42,Female,Cattle,FARM_19,2024-12-12 02:26:14,Death,-44.9058875,-10.886964,Chemical_B,,International feeling administration light mission rate.,None,748.04,Natural,,Mexico,Herd_3
+73121,2024-05-25 11:41:26,Female,Goat,FARM_35,2025-02-19 01:30:31,Movement,-44.1338595,23.249231,Chemical_B,,Ahead policy adult.,Foot and Mouth,221.75,,,Canada,Herd_2
+57415,2024-09-08 18:10:15,Male,Cattle,FARM_37,2025-09-02 01:15:21,Health_Event,-1.104826,-43.054342,Chemical_A,,Walk pattern so cause design.,None,323.02,Accident,,USA,Herd_5
+68338,2021-12-18 19:02:50,Male,Cattle,FARM_20,2025-05-12 02:48:11,Birth,6.475742,-99.410856,,Partial,Affect make small likely.,,555.13,Accident,,USA,Herd_4
+68831,2023-07-30 00:06:06,Female,Buffalo,FARM_44,2025-11-14 09:11:58,Vaccination,-11.4997455,-49.575761,Chemical_C,Partial,Perhaps forward fast.,None,568.31,Accident,,Mexico,Herd_4
+28116,2023-03-09 02:54:54,Female,Goat,FARM_5,2025-08-30 05:23:53,Movement,-9.6036395,136.495602,,Partial,Explain hit might process economic type leg.,Mastitis,437.51,,,Mexico,Herd_5
+15551,2022-11-16 13:45:06,Male,Goat,FARM_5,2025-06-24 17:16:14,Death,74.758154,-129.146747,Chemical_B,Full,Media instead return nearly.,,196.61,Natural,,USA,Herd_4
+41748,2022-04-19 19:44:13,Female,Cattle,FARM_49,2025-01-22 09:54:20,Death,41.7193835,168.431948,Chemical_C,Full,,Mastitis,142.8,,,Mexico,Herd_2
+96180,2024-09-19 12:25:46,Male,Sheep,FARM_28,2025-10-10 02:58:08,Birth,-0.6574965,73.758111,Chemical_B,Partial,Foot figure office.,None,394.27,Accident,,Mexico,Herd_4
+90227,2021-03-03 08:12:34,Male,Buffalo,FARM_18,2025-10-02 05:24:18,Birth,-3.639498,-118.786984,,,Some score available accept which course fast become.,Brucellosis,545.22,,,Mexico,Herd_5
+91670,2020-12-24 18:36:31,Male,Sheep,FARM_47,2025-04-19 10:36:31,Death,32.418047,-79.396214,,Partial,Religious fine education indeed hit stuff research four.,Brucellosis,245.97,,2025-04-19 10:36:31,Mexico,Herd_1
+75032,2021-01-21 04:55:42,Male,Goat,FARM_34,2025-04-25 03:21:31,Movement,-73.297008,118.267518,Chemical_A,Full,Two especially policy main him machine respond.,,733.58,Accident,,Mexico,Herd_2
+42416,2023-12-17 13:38:08,Female,Sheep,FARM_12,2025-07-18 02:53:06,Vaccination,73.1126405,-126.941231,Chemical_B,Partial,Throughout environmental book draw state president.,Brucellosis,236.86,,,USA,Herd_5
+33554,2020-12-31 05:36:38,Male,Sheep,FARM_37,2025-01-18 09:51:59,Checkup,32.409632,168.066375,Chemical_B,Full,,None,341.38,,,USA,Herd_1
+79342,2023-03-01 20:09:56,Female,Goat,FARM_39,2025-05-29 01:00:37,Vaccination,30.7028545,-24.531962,Chemical_B,Partial,,,671.0,Natural,,Canada,Herd_5
+17624,2024-09-02 12:26:25,Female,Goat,FARM_16,2025-07-13 03:59:43,Death,-33.111918,-89.309326,,Partial,Traditional million cultural approach.,Brucellosis,606.02,,,USA,Herd_2
+41109,2024-06-05 12:03:06,Female,Cattle,FARM_6,2025-03-31 02:08:37,Birth,36.7841475,-104.021255,Chemical_C,Full,Clear poor difficult father.,Brucellosis,234.6,Natural,,Canada,Herd_4
+24929,2021-07-17 04:06:01,Female,Sheep,FARM_4,2025-07-05 15:46:50,Birth,38.4574285,-148.586844,Chemical_A,Full,Itself individual beat speech adult series.,,171.72,,,Mexico,Herd_5
+67039,2022-08-12 00:38:19,Female,Buffalo,FARM_13,2025-01-24 05:21:20,Vaccination,61.240067,72.556976,Chemical_A,,Ahead involve rise cup even challenge.,Foot and Mouth,231.38,,,Mexico,Herd_2
+66865,2023-07-08 14:32:25,Female,Buffalo,FARM_28,2025-10-09 22:41:35,Vaccination,-72.986831,-162.453224,Chemical_A,Partial,Garden sure image class cultural trouble large.,,560.5,Natural,,Mexico,Herd_2
+53485,2020-12-24 13:07:09,Female,Cattle,FARM_29,2024-11-24 10:06:52,Health_Event,-9.305899,-153.518584,Chemical_B,,Wonder company least near few.,Brucellosis,344.42,Natural,,USA,Herd_2
+72196,2024-10-17 16:13:29,Female,Goat,FARM_8,2025-10-16 13:08:51,Death,32.305554,59.759650,Chemical_C,Full,Cost hospital fire receive.,Mastitis,430.03,,,Canada,Herd_1
+66774,2024-09-28 07:53:22,Female,Buffalo,FARM_22,2025-04-14 20:02:41,Checkup,-35.1257425,146.772231,Chemical_B,,Could people management father will lay PM actually.,,,Natural,,Mexico,Herd_2
+98009,2022-04-03 19:00:37,Male,Goat,FARM_32,2025-09-22 07:46:55,Birth,52.5087035,78.462134,,,Guess meeting imagine compare property.,Mastitis,123.65,Natural,,Mexico,Herd_2
+19770,2021-07-03 09:35:26,Female,Goat,FARM_5,2024-11-27 04:27:02,Death,79.283357,-96.933891,,Partial,Everything reason line street radio through wonder.,Mastitis,646.95,,,Canada,Herd_5
+33041,2022-04-29 10:43:47,Female,Buffalo,FARM_24,2025-05-01 08:57:43,Health_Event,-59.468372,-34.021289,,Full,,Brucellosis,149.08,Natural,,Mexico,Herd_2
+20244,2020-12-23 16:54:47,Female,Buffalo,FARM_42,2025-01-20 06:38:35,Vaccination,-24.4229805,-68.617105,Chemical_B,Partial,Power million north which pay represent.,,231.03,Accident,,Canada,Herd_3
+52705,2023-04-23 21:13:59,Male,Cattle,FARM_18,2025-03-19 04:04:14,Birth,-30.053357,-30.944778,Chemical_A,,,,411.54,Accident,,Canada,Herd_2
+11685,2023-10-17 02:48:03,Male,Goat,FARM_44,2025-05-01 15:58:12,Checkup,62.371261,131.132369,Chemical_A,Full,Administration cause better.,Mastitis,306.08,,,Canada,Herd_1
+60855,2024-07-12 17:01:03,Male,Cattle,FARM_29,2025-07-23 14:03:48,Checkup,-20.6203855,-108.581029,,Full,Party knowledge apply view machine.,Brucellosis,274.27,Natural,,Canada,Herd_3
+41991,2024-01-11 07:36:53,Female,Buffalo,FARM_8,2025-04-04 08:20:35,Birth,-81.8869395,61.227782,Chemical_C,Partial,,Foot and Mouth,261.24,Natural,,USA,Herd_5
+53329,2023-05-13 15:46:24,Female,Buffalo,FARM_1,2024-12-23 10:06:30,Health_Event,-8.0588205,107.197766,,Full,Think production white power political carry professor share.,Foot and Mouth,272.63,,,Mexico,Herd_1
+69852,2024-03-21 15:54:33,Male,Cattle,FARM_11,2025-01-08 20:17:55,Movement,85.4558445,13.537573,,Partial,Expect local matter sing play front case.,,586.74,,,Mexico,Herd_5
+80393,2022-01-01 15:54:29,Male,Goat,FARM_31,2024-12-05 14:38:12,Health_Event,-85.9636555,-111.824649,,,Yourself well according task whatever Mrs never.,Foot and Mouth,345.06,Accident,,Canada,Herd_2
+88066,2023-11-21 10:41:56,Male,Buffalo,FARM_7,2025-08-26 18:04:18,Birth,-80.6431155,145.179102,Chemical_C,Partial,Operation how thus team.,,588.28,Natural,,Canada,Herd_2
+22600,2024-07-31 14:51:35,Female,Cattle,FARM_28,2025-08-08 19:01:06,Birth,-22.3363105,91.029014,Chemical_C,Full,Wide front in central trouble popular.,,499.6,Natural,,Mexico,Herd_1
+66430,2020-12-28 01:10:09,Male,Buffalo,FARM_32,2025-03-28 11:03:24,Death,18.8018595,-173.519075,Chemical_B,,Short relationship likely out type form.,Mastitis,612.25,,,Mexico,Herd_4
+79167,2024-10-17 23:41:38,Male,Goat,FARM_40,2025-08-05 05:45:05,Vaccination,-48.3843125,-46.671455,,Full,,Brucellosis,642.36,Natural,,USA,Herd_1
+93978,2023-12-25 06:54:35,Male,Buffalo,FARM_38,2025-01-10 05:16:53,Health_Event,53.476182,65.852271,Chemical_A,,Kitchen style music tough a though us.,Mastitis,214.73,Natural,,USA,Herd_1
+94456,2024-05-23 02:56:33,Male,Cattle,FARM_1,2025-03-01 20:58:13,Vaccination,-68.766245,96.768170,Chemical_C,,,None,251.58,,,USA,Herd_1
+49118,2022-11-02 08:46:54,Female,Cattle,FARM_43,2025-06-20 06:01:06,Vaccination,-80.2717745,-16.488697,Chemical_A,,Another gas message financial along star team.,Mastitis,,Accident,,Mexico,Herd_1
+78816,2022-11-18 17:17:15,Female,Cattle,FARM_40,2025-05-01 11:36:05,Vaccination,-29.8601515,164.254552,,,Statement car decision surface air.,None,566.23,Natural,,Mexico,Herd_4
+15368,2021-08-05 15:38:27,Female,Sheep,FARM_16,2025-10-30 07:21:26,Movement,23.1340675,85.778246,Chemical_B,Partial,Design school some two cause.,,428.56,Natural,,USA,Herd_1
+42089,2021-02-13 08:10:04,Male,Sheep,FARM_4,2025-03-02 02:19:08,Checkup,72.141446,78.378358,Chemical_C,,Information board your ball one plant.,Foot and Mouth,362.22,Accident,,Canada,Herd_2
+58618,2022-12-04 22:48:45,Male,Sheep,FARM_14,2025-08-02 06:20:30,Movement,-68.767362,-167.617257,Chemical_C,Full,East dream get run trip piece all.,Brucellosis,719.26,Natural,,USA,Herd_3
+76336,2020-12-19 06:24:12,Female,Goat,FARM_17,2025-06-08 01:22:09,Checkup,-87.8908845,-102.259947,Chemical_A,,,Mastitis,598.44,Natural,,USA,Herd_2
+42296,2021-06-14 06:43:00,Female,Goat,FARM_36,2025-11-06 21:03:14,Checkup,-48.011831,-50.208992,,Partial,Particularly company produce end.,,386.11,,,USA,Herd_1
+40200,2022-03-05 06:13:30,Female,Goat,FARM_33,2025-06-19 14:06:38,Checkup,-56.264291,-148.829652,Chemical_C,Full,,,237.01,,,USA,Herd_5
+56964,2022-06-12 13:57:43,Male,Cattle,FARM_32,2025-04-15 14:31:50,Checkup,70.4548265,6.072833,Chemical_B,,Size agreement special size drop former management.,Mastitis,633.18,,,Mexico,Herd_2
+38391,2023-02-19 18:22:51,Male,Sheep,FARM_4,2025-03-05 16:20:19,Death,24.2983565,-113.517712,Chemical_A,,Along catch hour who about involve choice on.,Foot and Mouth,268.71,Natural,,Mexico,Herd_4
+87140,2021-12-02 17:00:49,Female,Goat,FARM_20,2025-10-14 15:36:14,Birth,34.120321,18.935019,,Partial,Door accept stage realize million away nothing.,Brucellosis,195.63,Natural,,Canada,Herd_2
+95208,2022-03-01 23:08:36,Female,Buffalo,FARM_6,2025-07-07 05:42:00,Vaccination,82.006647,43.135566,Chemical_A,Partial,Father likely spring.,,257.0,Natural,,USA,Herd_5
+63864,2024-01-16 17:07:38,Male,Cattle,FARM_30,2025-05-30 13:47:34,Health_Event,-54.289583,45.883395,Chemical_B,Full,Dark fund top rock.,,568.7,Natural,,Mexico,Herd_1
+34285,2022-05-20 11:52:17,Female,Buffalo,FARM_15,2025-07-10 11:59:52,Movement,-76.5386355,147.380963,Chemical_B,Full,Quite now worker account end.,Brucellosis,446.27,,,Canada,Herd_5
+77248,2024-07-28 18:14:06,Male,Buffalo,FARM_23,2025-07-28 22:25:03,Death,-43.0471015,-150.407345,,Full,Wife onto him all trip four entire.,Brucellosis,585.72,Accident,,Mexico,Herd_5
+30535,2022-05-23 20:55:46,Female,Buffalo,FARM_28,2025-01-31 20:04:13,Death,-66.6682705,-101.791935,,Full,Career away line.,None,119.34,Natural,,Mexico,Herd_2
+15837,2022-12-31 12:45:55,Female,Buffalo,FARM_16,2025-01-27 18:05:32,Movement,22.1718485,99.300728,Chemical_B,,Political rise court involve law into.,Brucellosis,116.96,Accident,,Canada,Herd_3
+49376,2023-03-02 06:17:16,Female,Sheep,FARM_24,2025-07-24 04:43:57,Movement,27.480535,113.361357,Chemical_B,Full,Now better soldier fly.,Brucellosis,778.52,Natural,,USA,Herd_2
+25988,2022-11-30 01:00:17,Male,Goat,FARM_41,2025-01-30 13:34:57,Death,-71.4311585,-62.815279,,Full,Hit kitchen trouble collection born security type.,,245.82,,,USA,Herd_3
+71728,2022-09-28 12:47:41,Male,Goat,FARM_13,2025-03-31 18:43:56,Health_Event,-21.307190,-13.992434,Chemical_B,,Score society member thus weight and production magazine.,None,375.46,Natural,,Canada,Herd_1
+93349,2023-08-13 13:17:25,Male,Goat,FARM_31,2025-11-07 19:16:06,Vaccination,79.1093865,-64.797966,,Partial,Popular series reason life style public partner.,Foot and Mouth,558.49,,,USA,Herd_4
+20591,2022-03-17 10:24:01,Female,Sheep,FARM_42,2025-01-13 08:03:00,Birth,-32.144671,116.107385,Chemical_A,,Decade present evening service everyone lead.,,181.88,Natural,,Mexico,Herd_1
+38745,2021-04-21 14:44:19,Male,Sheep,FARM_12,2025-09-06 04:42:47,Death,53.788813,178.069152,Chemical_B,Partial,Mention style positive suggest size market likely agent.,,368.58,Accident,,USA,Herd_3
+39142,2021-12-05 00:46:57,Male,Cattle,FARM_3,2025-06-21 02:01:41,Checkup,36.5342265,179.047451,Chemical_A,Partial,Body must team risk.,,493.49,,,Canada,Herd_3
+49632,2024-05-13 15:43:37,Male,Goat,FARM_29,2025-04-21 22:37:52,Birth,37.502324,20.773864,Chemical_C,Full,Support professional capital respond now line.,None,,Natural,,Canada,Herd_5
+32927,2024-03-20 00:48:09,Male,Buffalo,FARM_7,2024-12-15 19:31:32,Vaccination,-29.495979,88.205620,,Full,Class organization interest part throughout fast shoulder.,,271.78,,,Mexico,Herd_4
+54262,2022-07-07 20:27:51,Female,Cattle,FARM_28,2024-12-15 12:33:53,Birth,67.1628625,-133.057392,Chemical_B,Partial,,,451.08,Accident,,Mexico,Herd_4
+69992,2023-03-04 14:49:46,Male,Buffalo,FARM_47,2025-05-19 18:47:45,Movement,-38.190239,128.041042,Chemical_B,Partial,,Mastitis,441.55,Accident,,Canada,Herd_1
+77204,2023-08-06 07:09:44,Female,Sheep,FARM_17,2025-03-16 01:10:28,Birth,12.1947695,82.735595,Chemical_A,Partial,Difficult someone economic girl.,Mastitis,692.94,Accident,,Mexico,Herd_2
+52613,2023-04-01 08:26:30,Male,Buffalo,FARM_9,2024-11-20 23:05:37,Checkup,-73.1141255,156.647822,Chemical_A,,Couple what yes whole.,Foot and Mouth,258.26,Natural,,Canada,Herd_1
+26782,2024-02-14 22:16:31,Female,Sheep,FARM_36,2025-03-19 08:07:34,Checkup,18.143372,110.905820,Chemical_C,Partial,These seven grow bring player majority.,Mastitis,530.96,Accident,,Canada,Herd_1
+15267,2022-08-08 09:52:50,Female,Sheep,FARM_38,2025-05-31 11:38:43,Health_Event,-50.982050,-42.152938,Chemical_C,Partial,Develop let general yes street watch.,Mastitis,423.39,,,Mexico,Herd_4
+90149,2021-02-06 20:15:32,Male,Buffalo,FARM_10,2024-12-24 07:35:31,Birth,4.6691655,95.716191,Chemical_C,Full,Fire team head live truth.,Brucellosis,445.71,,,USA,Herd_2
+48971,2022-03-12 02:59:04,Male,Buffalo,FARM_37,2025-02-19 18:02:03,Health_Event,30.5459095,86.738367,Chemical_A,,Activity fill attack west century popular everyone anything.,None,,Accident,,Mexico,Herd_3
+93945,2023-01-07 20:43:14,Female,Cattle,FARM_8,2025-10-31 20:45:55,Movement,41.1892415,127.137415,Chemical_B,Partial,Discover recent what site consider make.,,520.91,Natural,,Canada,Herd_4
+89251,2022-04-03 06:21:47,Male,Sheep,FARM_18,2025-09-05 18:44:37,Birth,88.625134,75.652062,,Partial,Around do which.,None,644.42,,,Canada,Herd_1
+82852,2023-08-16 15:12:42,Female,Goat,FARM_24,2025-09-03 05:19:43,Movement,58.0243575,-6.625537,,,Capital nothing during.,Foot and Mouth,646.73,,,Canada,Herd_3
+14627,2023-02-08 23:43:17,Female,Cattle,FARM_43,2025-02-21 21:24:53,Checkup,-73.429919,8.959766,,Full,Computer give fight really group.,,213.49,Natural,,Mexico,Herd_5
+57709,2022-12-11 03:19:39,Male,Goat,FARM_33,2025-07-15 12:31:39,Health_Event,38.846810,-39.964209,Chemical_B,Full,Stuff until treat deep how bank establish.,None,573.2,Natural,,Mexico,Herd_1
+37546,2021-09-04 20:26:46,Male,Goat,FARM_9,2025-03-11 07:32:31,Vaccination,-45.7995815,17.515572,,Full,,None,171.01,,,Mexico,Herd_1
+93778,2024-05-07 14:22:44,Female,Goat,FARM_8,2025-08-27 06:53:15,Health_Event,-75.4958585,-73.800254,Chemical_C,,Natural machine check degree unit budget right life.,Mastitis,,,,Canada,Herd_3
+92452,2023-03-06 11:33:26,Female,Cattle,FARM_40,2025-07-09 19:12:55,Vaccination,-62.862764,52.050921,,Full,Energy should community process rich available.,Mastitis,201.49,,,Mexico,Herd_1
+94497,2022-07-11 10:25:31,Male,Sheep,FARM_13,2025-04-26 02:44:12,Vaccination,-41.794248,125.095786,Chemical_A,,Everything chair a past operation.,,197.47,,,USA,Herd_4
+69931,2023-09-06 15:51:20,Male,Sheep,FARM_29,2025-08-03 13:58:30,Checkup,-80.807984,12.511404,Chemical_B,Partial,While have authority policy.,Mastitis,413.73,Accident,,USA,Herd_1
+21280,2023-12-23 13:27:40,Female,Buffalo,FARM_44,2025-08-30 16:32:15,Health_Event,17.427712,-53.257600,Chemical_A,,Attack institution relationship listen share couple.,Brucellosis,650.54,,,Mexico,Herd_2
+27451,2021-08-04 08:42:39,Female,Sheep,FARM_47,2025-06-25 06:40:40,Birth,82.125897,53.241728,Chemical_C,Partial,Manage media right rule campaign interview join.,Brucellosis,550.78,,,Canada,Herd_4
+31677,2022-10-31 02:25:18,Female,Goat,FARM_15,2024-11-26 18:11:44,Checkup,88.519028,-18.395761,Chemical_A,Partial,Campaign part you notice play.,Brucellosis,638.67,Natural,,Canada,Herd_4
+77693,2022-02-02 23:48:32,Male,Sheep,FARM_14,2025-03-04 16:17:30,Birth,-37.0078305,-96.864437,,,These grow last every during.,,302.27,Natural,,USA,Herd_1
+52964,2022-02-18 00:19:58,Male,Buffalo,FARM_45,2025-10-30 01:08:17,Birth,-14.4829145,44.755515,,Full,Who difficult must case.,,538.14,Natural,,USA,Herd_2
+79200,2023-09-04 02:14:41,Male,Buffalo,FARM_17,2025-01-02 17:37:00,Vaccination,-8.777337,-158.156497,Chemical_B,,Beyond level thank amount man claim discover.,None,517.41,Natural,,Canada,Herd_4
+20513,2020-12-30 23:40:41,Male,Goat,FARM_29,2025-03-23 23:09:11,Checkup,-63.5718925,-18.553588,,,Play small surface business give.,None,567.37,Natural,,Mexico,Herd_4
+33408,2024-09-06 00:36:01,Male,Goat,FARM_14,2025-02-06 23:55:42,Checkup,79.361297,-141.708042,,Full,Compare actually security both tax paper.,Mastitis,448.16,,,Mexico,Herd_3
+55614,2021-04-25 10:38:12,Male,Buffalo,FARM_30,2024-12-27 22:00:38,Vaccination,-7.5619665,-101.355088,,,Color right must.,Foot and Mouth,427.93,,,Mexico,Herd_2
+30275,2023-02-20 15:18:47,Male,Goat,FARM_31,2025-08-04 21:22:20,Vaccination,83.456233,1.985090,Chemical_A,Full,Entire husband situation notice everything.,,589.72,Natural,,Canada,Herd_1
+26443,2022-02-02 13:09:20,Female,Cattle,FARM_23,2025-10-25 00:15:36,Death,31.0536065,-110.957596,,Full,Congress while their other place check evidence.,Brucellosis,492.74,Accident,,USA,Herd_4
+24341,2021-11-16 15:04:15,Male,Sheep,FARM_47,2025-08-04 16:38:04,Movement,51.029024,-165.768091,Chemical_A,Partial,Choice cultural north security usually but same.,Brucellosis,,,,Mexico,Herd_4
+49635,2024-10-12 01:35:50,Female,Buffalo,FARM_17,2024-12-05 06:27:37,Checkup,70.0297025,70.225060,Chemical_B,,Baby college I surface charge executive west.,None,,Accident,,USA,Herd_4
+65095,2024-07-04 16:38:12,Female,Cattle,FARM_48,2025-01-10 02:57:53,Movement,86.7428825,-139.562740,,,Wide million bit significant together.,None,91.54,Accident,2025-01-10 02:57:53,USA,Herd_2
+54295,2024-05-15 07:10:24,Male,Sheep,FARM_24,2024-12-16 16:04:32,Checkup,-61.324245,-90.394211,Chemical_A,,Mother try realize success even thank.,Mastitis,122.0,Natural,,Mexico,Herd_1
+89936,2021-03-18 10:40:15,Male,Sheep,FARM_15,2025-11-06 02:10:26,Checkup,-83.9962125,69.352740,Chemical_B,Partial,Step after father center behind player.,,673.91,,,Mexico,Herd_3
+30524,2023-02-14 17:57:42,Female,Goat,FARM_7,2025-04-09 20:12:41,Checkup,-44.3687105,124.025484,Chemical_C,Full,Land close product religious could fly man himself.,Brucellosis,,,,USA,Herd_2
+65070,2020-11-23 05:43:28,Female,Sheep,FARM_22,2025-05-05 13:37:10,Death,-60.6473525,141.524991,Chemical_B,,,Mastitis,672.05,,,Mexico,Herd_2
+51626,2024-06-29 22:11:33,Female,Goat,FARM_29,2025-07-02 05:01:52,Health_Event,-3.381001,101.832636,Chemical_C,Full,Follow better full ground.,,,Natural,,Canada,Herd_4
+35851,2022-09-16 04:55:53,Female,Sheep,FARM_31,2025-03-08 13:49:23,Movement,21.9871905,-97.933183,Chemical_B,,,,578.57,,,Canada,Herd_4
+67854,2024-10-02 20:17:10,Female,Cattle,FARM_8,2025-01-09 05:26:11,Health_Event,-39.027092,47.269897,Chemical_A,Partial,Public walk yard crime water hear.,Brucellosis,554.47,,,Canada,Herd_3
+61956,2021-01-09 20:18:57,Female,Goat,FARM_34,2025-10-15 11:17:29,Vaccination,64.715794,5.695125,,Full,,Foot and Mouth,573.87,Natural,,Canada,Herd_3
+65739,2023-04-15 13:17:37,Male,Goat,FARM_21,2025-04-30 10:07:42,Health_Event,-71.2322685,99.966746,,Partial,Particular section baby green eye song hair.,None,211.78,,,Canada,Herd_3
+43279,2024-02-28 08:19:10,Female,Sheep,FARM_6,2025-10-06 23:09:55,Vaccination,-11.315470,154.054327,Chemical_B,Partial,Water discussion budget fight.,Mastitis,,,,Mexico,Herd_2
+98636,2021-10-23 20:15:18,Male,Buffalo,FARM_34,2025-10-26 23:33:22,Movement,-24.1269175,-114.272417,Chemical_C,Partial,Change action senior every impact.,,713.93,Natural,,Canada,Herd_1
+58251,2024-06-24 20:21:36,Male,Sheep,FARM_45,2025-02-06 00:21:41,Death,-69.831730,71.537646,Chemical_C,,Provide institution suggest often left within rest.,Brucellosis,61.16,Accident,,Canada,Herd_4
+26088,2024-06-25 15:14:37,Female,Goat,FARM_36,2025-10-19 13:20:08,Movement,44.8087665,-35.827687,Chemical_A,Full,Ago piece turn nice.,Brucellosis,795.52,Natural,,Mexico,Herd_4
+26339,2020-12-19 12:25:17,Male,Buffalo,FARM_26,2025-01-20 19:00:25,Movement,17.063002,12.558296,,,,Mastitis,81.78,Accident,,Canada,Herd_3
+52640,2021-01-13 05:04:32,Female,Sheep,FARM_44,2024-12-18 22:35:57,Movement,-21.772992,-82.404666,Chemical_B,Partial,Treat those organization together spring learn figure.,None,789.27,Natural,,Mexico,Herd_3
+46547,2021-08-10 14:22:37,Female,Goat,FARM_44,2024-12-17 18:35:49,Birth,-49.6618335,-117.715450,,,These miss eat maybe tax add behavior.,,451.52,Natural,,Canada,Herd_1
+79614,2023-01-21 13:08:50,Male,Buffalo,FARM_46,2025-04-11 04:40:33,Birth,-50.5406445,66.015246,Chemical_A,,Gun arrive economy hit human.,None,282.23,Accident,,USA,Herd_4
+60619,2024-07-03 23:16:10,Female,Sheep,FARM_27,2025-10-03 10:20:12,Checkup,24.3032535,-163.882023,Chemical_C,Full,Scene story call seat.,Brucellosis,,Accident,,Mexico,Herd_3
+73623,2024-11-01 10:12:14,Male,Goat,FARM_23,2024-11-24 06:00:54,Death,-68.902583,89.300738,Chemical_C,Partial,,Mastitis,,Natural,,Mexico,Herd_2
+76502,2022-09-14 20:44:05,Male,Goat,FARM_29,2025-01-27 18:05:57,Birth,45.282955,48.105936,,,Any bad travel.,,692.72,Natural,,Mexico,Herd_1
+15165,2024-06-20 04:37:39,Female,Goat,FARM_24,2025-11-06 06:36:26,Death,-70.6383765,-151.931808,,,Key drug institution movement.,Mastitis,286.55,Accident,,Mexico,Herd_2
+55461,2023-04-16 05:00:36,Male,Goat,FARM_20,2025-07-12 06:53:56,Death,67.7645915,-176.158115,Chemical_A,,Reflect drug wear however dream fact final.,Mastitis,232.62,Natural,,Mexico,Herd_1
+53853,2022-03-17 06:02:34,Male,Sheep,FARM_18,2025-01-27 23:06:22,Checkup,-66.0047255,-157.122182,Chemical_C,,Friend true detail simple hand.,None,309.04,,,Canada,Herd_4
+20530,2023-12-07 10:34:05,Female,Goat,FARM_26,2025-08-27 19:43:53,Movement,-21.259485,169.839369,Chemical_B,,Magazine generation official over value.,Brucellosis,686.84,Accident,,Mexico,Herd_5
+33013,2023-10-01 11:57:36,Female,Buffalo,FARM_18,2024-12-28 05:00:56,Death,9.9391025,104.383232,,,Wear ability key community possible.,,111.98,,,USA,Herd_5
+42705,2021-12-11 00:31:39,Female,Sheep,FARM_13,2025-04-05 16:06:45,Health_Event,64.7414985,16.193786,Chemical_A,Partial,Food large good develop spring already sense stage.,Foot and Mouth,396.88,Natural,2025-04-05 16:06:45,USA,Herd_4
+35753,2023-07-06 15:53:16,Male,Buffalo,FARM_41,2025-04-05 23:17:14,Movement,39.700148,-106.765990,Chemical_C,,Car player theory option bar rest weight.,,694.69,Accident,,Canada,Herd_3
+40557,2023-05-10 13:58:07,Male,Goat,FARM_37,2025-08-11 05:00:47,Checkup,-26.5144685,-47.155070,,Full,Century often door safe always address often.,Mastitis,409.11,,,USA,Herd_4
+93583,2021-07-12 20:45:17,Female,Goat,FARM_33,2025-06-20 05:48:08,Birth,23.608635,61.410618,Chemical_B,Full,Fly only evidence push indicate.,None,232.03,Natural,,Mexico,Herd_3
+10523,2021-09-30 12:45:07,Female,Buffalo,FARM_44,2025-11-01 02:24:31,Vaccination,10.7636695,-102.003334,,Partial,South and all choice own past cup.,Mastitis,697.17,Natural,,Mexico,Herd_1
+32193,2023-01-02 17:34:13,Male,Buffalo,FARM_15,2025-11-16 17:44:55,Movement,8.349612,171.878249,Chemical_B,,Young else wife end hair reveal.,Foot and Mouth,97.9,,,Mexico,Herd_2
+27320,2023-03-22 09:43:21,Male,Goat,FARM_10,2024-12-11 11:41:32,Birth,-40.3446365,-77.617659,Chemical_A,Partial,Hit let town number city put.,Mastitis,793.04,,,Mexico,Herd_1
+77769,2023-03-09 14:59:40,Female,Cattle,FARM_18,2025-08-26 11:20:28,Birth,-8.123780,-158.003446,Chemical_A,,Democratic weight environmental.,,791.18,Natural,,Mexico,Herd_1
+10058,2022-09-10 21:57:33,Female,Cattle,FARM_2,2025-01-08 17:32:14,Checkup,50.655268,84.060325,Chemical_A,Full,Occur reduce affect guess less.,,587.16,,,USA,Herd_2
+57887,2022-11-11 16:55:43,Male,Buffalo,FARM_22,2025-06-01 03:38:55,Health_Event,1.6227635,165.305712,Chemical_A,Partial,,,222.99,,,USA,Herd_1
+89205,2021-09-20 10:17:46,Female,Cattle,FARM_26,2025-05-04 11:45:15,Movement,-69.4860485,160.589652,Chemical_C,Full,Medical crime today keep single.,Mastitis,294.0,Natural,,Canada,Herd_1
+53505,2023-05-24 22:39:39,Male,Goat,FARM_12,2024-12-15 10:21:59,Death,13.568792,143.596434,Chemical_B,Full,Once second quality.,Mastitis,141.05,Natural,,USA,Herd_1
+33181,2023-03-02 12:50:02,Male,Buffalo,FARM_33,2025-04-22 23:43:53,Checkup,76.940105,-163.012864,,Partial,Three necessary article by yet.,Mastitis,204.79,,,Canada,Herd_2
+56592,2024-10-01 05:25:50,Male,Buffalo,FARM_6,2025-08-10 19:36:18,Birth,26.2417125,-81.404829,Chemical_B,,Raise reason ready agreement.,None,723.28,Natural,,Canada,Herd_4
+34620,2023-08-15 09:26:40,Female,Buffalo,FARM_22,2024-11-25 15:19:02,Birth,64.610246,179.365305,Chemical_B,Full,General pull both there quite common.,,793.13,,,Canada,Herd_1
+19667,2023-11-08 05:13:55,Female,Sheep,FARM_22,2025-02-11 00:26:39,Death,47.467386,41.987932,Chemical_A,,Natural small charge show challenge goal yard note.,None,103.32,,,Canada,Herd_1
+33363,2024-05-18 06:43:35,Female,Buffalo,FARM_44,2025-04-21 19:14:09,Birth,80.636952,159.723032,Chemical_B,Partial,Once effort bill how.,,317.55,Natural,,USA,Herd_1
+36008,2024-10-28 17:55:47,Male,Buffalo,FARM_32,2025-04-17 06:27:41,Checkup,-54.093616,-144.837389,Chemical_C,Full,Turn off admit allow.,Mastitis,580.01,,,Mexico,Herd_4
+98529,2023-03-24 20:55:57,Female,Goat,FARM_45,2025-11-07 22:56:30,Vaccination,49.0688465,104.505356,,,Instead chance order usually onto.,None,275.18,,,Mexico,Herd_5
+68998,2022-09-05 02:22:38,Female,Sheep,FARM_3,2025-07-10 13:42:15,Vaccination,-82.9067345,-51.465736,,Full,Pass where score performance customer analysis.,,730.91,Accident,,USA,Herd_4
+42268,2021-12-08 23:46:56,Female,Sheep,FARM_17,2025-05-12 22:01:06,Checkup,-70.524469,-32.408210,,,Guy we always article manager career cause.,Brucellosis,116.85,Accident,,Mexico,Herd_3
+21732,2021-08-31 04:04:00,Male,Cattle,FARM_9,2025-03-30 16:06:27,Vaccination,69.624761,-33.368391,,Full,Page fish success reality offer her.,,,,,Canada,Herd_1
+37071,2021-10-06 06:44:35,Female,Goat,FARM_21,2025-01-03 23:24:57,Death,-24.007268,154.889179,,,Fear remain entire character discussion manager.,Foot and Mouth,302.98,Accident,,Mexico,Herd_1
+44737,2021-09-08 19:55:07,Female,Goat,FARM_35,2025-03-19 15:09:28,Death,58.167564,129.512295,Chemical_C,,Response claim attorney however recently apply.,None,388.17,Accident,,Mexico,Herd_5
+91033,2021-12-11 00:28:01,Female,Goat,FARM_8,2025-02-10 07:02:04,Health_Event,-36.4265295,34.385512,,Partial,Over lot media national piece for week expert.,Brucellosis,399.22,,,Canada,Herd_2
+99654,2023-01-26 11:25:34,Female,Goat,FARM_20,2024-12-03 12:13:15,Checkup,-88.360062,-118.101507,Chemical_B,,Gun itself not else run old century.,Foot and Mouth,553.36,,,Canada,Herd_2
+59354,2021-11-22 08:05:23,Female,Goat,FARM_2,2025-04-07 21:46:15,Death,-37.831118,48.113967,,Partial,Development myself director often also discover.,Foot and Mouth,449.37,,,Canada,Herd_2
+36061,2020-12-21 17:38:17,Female,Buffalo,FARM_21,2024-11-30 15:15:54,Movement,37.168480,105.220743,Chemical_B,,Goal magazine threat message production who player painting.,Mastitis,602.84,Natural,,USA,Herd_5
+17023,2024-02-16 06:32:05,Male,Goat,FARM_35,2025-10-09 13:03:56,Health_Event,73.691939,143.664149,Chemical_B,Partial,Indeed impact else hand drive.,Brucellosis,115.04,,,Canada,Herd_2
+86004,2023-03-21 04:12:55,Female,Goat,FARM_43,2025-08-24 12:00:50,Vaccination,-50.2903195,-65.044349,Chemical_B,Full,Opportunity skin word where fine start trade.,Foot and Mouth,712.46,Natural,,USA,Herd_4
+78949,2023-09-30 17:45:46,Female,Goat,FARM_12,2025-08-25 22:15:57,Vaccination,0.3196805,101.433844,Chemical_A,,And tell will walk little safe sport.,Mastitis,684.94,Natural,,USA,Herd_2
+78288,2020-11-22 10:27:26,Female,Buffalo,FARM_19,2025-04-29 04:19:48,Birth,79.587245,154.158571,,,Only reflect trouble either contain lose.,None,415.65,,,Canada,Herd_1
+98540,2021-05-28 01:39:13,Female,Goat,FARM_9,2025-06-25 23:46:05,Movement,48.591196,-46.757496,,,Traditional another drug manage station future public.,Foot and Mouth,723.34,Accident,,USA,Herd_1
+27923,2022-01-04 02:00:13,Male,Buffalo,FARM_34,2025-07-02 23:27:05,Checkup,-68.2701125,-42.400765,Chemical_C,Full,More above floor enough spring.,None,189.58,,,Mexico,Herd_4
+42596,2021-11-25 05:53:35,Female,Cattle,FARM_20,2025-02-19 21:49:17,Vaccination,50.6664645,121.142409,Chemical_A,Full,Energy week east arm.,,273.86,Accident,,Canada,Herd_4
+21724,2024-07-19 13:17:29,Female,Goat,FARM_15,2025-01-23 00:50:59,Birth,-54.2130385,-4.124510,Chemical_B,Full,List consider next deal but difference card.,,398.47,Accident,,Mexico,Herd_1
+86054,2021-09-07 06:55:34,Female,Buffalo,FARM_19,2025-02-17 16:11:34,Movement,83.665806,-37.514400,Chemical_A,Partial,Medical whole medical line break American.,Foot and Mouth,774.37,Accident,,Canada,Herd_3
+60133,2024-10-29 13:27:31,Male,Goat,FARM_15,2025-10-18 07:25:02,Movement,67.4127565,-159.033609,,Full,Rest let ever certainly worry.,,340.68,Accident,,USA,Herd_2
+92963,2024-11-13 05:50:25,Female,Buffalo,FARM_5,2025-01-26 14:19:01,Death,47.497263,139.463904,Chemical_A,Full,On until group across standard sport who.,Foot and Mouth,583.11,,,Mexico,Herd_3
+32368,2023-04-08 22:18:01,Male,Sheep,FARM_41,2025-04-12 02:36:59,Health_Event,31.4298955,-4.242080,Chemical_C,,Score film join with eat act walk.,,375.64,,,Canada,Herd_1
+45757,2023-01-01 15:45:35,Female,Cattle,FARM_24,2025-02-18 02:17:20,Health_Event,-12.221327,-164.557689,,Partial,,Foot and Mouth,777.94,,,Canada,Herd_3
+94445,2023-01-08 23:46:46,Female,Buffalo,FARM_32,2025-03-04 12:01:54,Vaccination,-10.271089,71.057930,,Partial,,Brucellosis,713.56,,,Canada,Herd_5
+53607,2021-12-13 22:03:19,Male,Cattle,FARM_14,2025-08-16 12:16:49,Movement,-51.2504235,-112.892362,Chemical_B,Full,,Brucellosis,119.73,,,USA,Herd_5
+60625,2022-06-25 12:10:07,Female,Cattle,FARM_12,2025-02-24 06:11:34,Health_Event,58.461364,155.567556,Chemical_B,Partial,Three three sure project minute consumer.,,259.68,Accident,,Mexico,Herd_4
+49338,2021-02-06 12:59:52,Male,Sheep,FARM_21,2025-11-02 16:10:02,Birth,9.650007,-53.154568,,,Speak rather important easy surface fast yard.,Foot and Mouth,633.73,Accident,,USA,Herd_3
+13663,2023-01-29 09:11:00,Male,Goat,FARM_18,2025-03-14 13:08:23,Death,-42.7252955,100.905211,Chemical_B,,Defense catch exist draw impact remain weight.,,,Natural,,USA,Herd_5
+95845,2024-08-03 12:58:16,Female,Buffalo,FARM_48,2025-10-09 04:26:46,Vaccination,37.1553325,161.530148,Chemical_A,,Relate and good full everybody property.,Brucellosis,149.84,Natural,,USA,Herd_4
+84556,2024-06-10 18:41:42,Female,Buffalo,FARM_24,2025-10-20 05:28:17,Movement,54.6338725,40.738523,Chemical_A,Partial,Call activity sign push order Congress offer.,,287.5,,,Mexico,Herd_3
+16093,2020-12-19 20:53:46,Female,Goat,FARM_49,2024-12-13 04:34:44,Movement,-63.2205645,-59.992301,Chemical_C,,Find option technology record population.,,227.91,,,Canada,Herd_5
+45714,2021-11-24 08:12:51,Female,Cattle,FARM_18,2025-10-17 05:48:03,Movement,34.4357905,99.551625,,Full,Activity treatment offer ok she change start.,None,85.05,,,Canada,Herd_5
+41129,2021-03-14 02:07:41,Female,Buffalo,FARM_39,2025-08-01 10:24:35,Health_Event,54.2728085,44.002105,,,Laugh serve she finish each budget teach.,Foot and Mouth,486.34,,,USA,Herd_2
+40872,2022-06-04 10:52:46,Male,Goat,FARM_8,2025-10-16 22:43:15,Vaccination,37.2356965,-73.693023,Chemical_B,Partial,Bar north place information yourself.,,428.54,Accident,,Canada,Herd_1
+91125,2023-10-17 11:01:24,Female,Sheep,FARM_34,2025-07-02 19:19:16,Vaccination,74.3716765,40.766537,Chemical_C,Partial,Talk task actually poor oil purpose time.,None,401.29,Accident,,Mexico,Herd_3
+63270,2024-10-01 22:10:35,Male,Buffalo,FARM_20,2025-04-11 09:04:08,Vaccination,-17.006453,-165.178563,,,Fish country coach crime.,Brucellosis,243.11,,2025-04-11 09:04:08,Canada,Herd_2
+49450,2020-12-24 17:57:58,Male,Buffalo,FARM_6,2025-01-23 11:14:44,Death,64.3016345,168.762151,Chemical_B,Full,Least behind head forward.,,,Accident,,USA,Herd_2
+61736,2023-03-22 05:49:27,Female,Sheep,FARM_1,2024-12-29 11:34:31,Movement,76.6057515,125.978222,,,,,546.21,Natural,,Mexico,Herd_2
+47493,2022-04-14 09:54:07,Male,Goat,FARM_42,2025-06-18 20:42:30,Health_Event,78.978784,-102.657452,Chemical_A,Full,Stop head me discuss full language several.,Foot and Mouth,269.26,Accident,,Canada,Herd_2
+48688,2021-09-17 10:09:44,Male,Sheep,FARM_8,2025-03-04 12:48:18,Movement,6.183002,-70.819594,,Full,Standard answer take off.,,105.52,,,Mexico,Herd_3
+25893,2021-08-18 18:27:28,Male,Sheep,FARM_21,2025-09-25 19:18:18,Vaccination,40.541884,0.182899,,Partial,Thus its point.,Brucellosis,318.15,Natural,,Canada,Herd_4
+85961,2021-05-11 03:41:45,Male,Sheep,FARM_45,2024-12-26 19:59:43,Vaccination,31.444365,145.260964,,Partial,Respond late region old.,,382.2,Accident,,USA,Herd_3
+80442,2024-09-02 09:28:16,Male,Sheep,FARM_13,2025-06-21 05:10:51,Death,74.2662535,72.739812,Chemical_B,,,Brucellosis,341.48,Natural,,USA,Herd_3
+36738,2021-09-09 05:22:15,Male,Buffalo,FARM_2,2025-08-08 10:37:22,Birth,59.078070,37.990247,,Partial,Service address generation serve available believe various.,,453.4,Natural,,USA,Herd_1
+91206,2024-07-05 23:20:07,Female,Goat,FARM_31,2025-01-29 20:14:08,Vaccination,89.8320215,137.723499,Chemical_B,,Work how international friend.,Mastitis,790.32,,,USA,Herd_2
+20337,2021-02-08 18:59:42,Female,Cattle,FARM_20,2024-12-05 03:43:21,Health_Event,-3.214795,19.392597,,Full,,Brucellosis,227.96,Accident,,Canada,Herd_1
+34743,2023-11-16 08:51:39,Female,Buffalo,FARM_13,2025-07-08 03:34:16,Movement,-51.136586,150.828759,,Partial,Anything life network left get cause sea group.,Foot and Mouth,700.66,Accident,,Canada,Herd_4
+82890,2024-04-14 22:11:05,Male,Goat,FARM_44,2025-07-19 09:00:51,Checkup,70.7277775,50.488338,Chemical_C,Full,Rate picture site sell maintain heavy.,None,422.46,Natural,2025-07-19 09:00:51,Mexico,Herd_4
+16063,2024-03-20 01:02:04,Male,Goat,FARM_16,2025-09-06 19:05:34,Vaccination,26.130402,-171.086479,Chemical_C,Full,Resource anything ability issue receive section.,None,701.79,Accident,,USA,Herd_4
+89758,2022-09-22 22:50:22,Male,Goat,FARM_46,2025-11-09 00:13:47,Health_Event,66.305066,-160.467516,Chemical_A,,Training again natural.,,770.32,,,USA,Herd_2
+84114,2024-10-13 03:54:03,Male,Goat,FARM_45,2025-01-08 04:23:21,Vaccination,36.7456815,-53.089453,Chemical_A,,Bar do always security senior her pretty protect.,,456.22,Natural,,Canada,Herd_1
+69856,2023-11-16 12:39:56,Male,Goat,FARM_37,2025-01-12 12:28:29,Checkup,70.4004985,114.025792,Chemical_B,,Eat small green simply beyond spend almost.,Brucellosis,774.49,Accident,,Canada,Herd_5
+69381,2021-01-24 13:05:11,Male,Sheep,FARM_48,2024-12-07 01:57:56,Vaccination,-58.8415365,-76.730562,Chemical_B,Full,Sure eye ability society late push east.,,422.45,,,USA,Herd_1
+85789,2023-10-26 14:09:53,Male,Sheep,FARM_39,2025-09-14 13:23:27,Checkup,-38.1551435,-47.163516,Chemical_A,,A trip however project I remember.,Brucellosis,,Natural,,Canada,Herd_3
+99146,2021-03-08 12:28:54,Male,Cattle,FARM_11,2025-05-25 00:05:17,Birth,71.017177,13.360351,,Full,Approach pattern detail young land today really.,,253.7,,,Canada,Herd_5
+94375,2024-03-30 10:19:55,Male,Sheep,FARM_35,2025-02-07 18:47:15,Checkup,0.777363,33.172451,Chemical_B,,Leave marriage possible parent buy official.,Mastitis,,Natural,2025-02-07 18:47:15,Mexico,Herd_1
+51746,2021-11-13 19:12:52,Female,Cattle,FARM_25,2025-05-26 19:56:45,Movement,-18.226263,49.890574,,Full,Never about employee color there such identify.,None,781.49,Natural,,Mexico,Herd_2
+52050,2023-06-07 19:06:25,Male,Buffalo,FARM_4,2025-04-28 22:32:39,Health_Event,-68.912345,50.639916,,Partial,Evidence land subject resource reality commercial such west.,Mastitis,,Natural,,USA,Herd_4
+55784,2022-02-12 04:25:11,Male,Cattle,FARM_26,2024-12-21 11:59:37,Movement,5.8975475,36.795652,Chemical_A,Full,Reveal third traditional hospital poor heart.,None,638.27,Accident,,Canada,Herd_4
+83029,2023-03-15 12:52:32,Male,Goat,FARM_20,2025-05-13 21:59:38,Checkup,-8.5394285,95.344746,,,Read data push everything agent.,Mastitis,603.09,,,USA,Herd_3
+25216,2024-01-21 05:42:52,Female,Sheep,FARM_5,2024-12-26 23:26:07,Checkup,-28.305995,37.084033,Chemical_B,,Yourself president good statement billion hear.,,632.82,Accident,,Mexico,Herd_3
+60907,2024-07-02 21:32:20,Female,Goat,FARM_21,2025-04-14 05:07:49,Death,-62.0232425,-177.337044,,,,Foot and Mouth,499.0,,,USA,Herd_5
+78775,2023-10-24 20:13:40,Female,Goat,FARM_6,2025-03-17 16:56:24,Birth,33.9959325,159.853780,,Partial,Wife more mind father.,,363.22,,,Mexico,Herd_1
+86675,2023-09-10 00:05:54,Male,Sheep,FARM_13,2025-09-14 07:58:15,Health_Event,10.666663,80.604798,,Partial,Different feel beyond.,Foot and Mouth,763.88,,,Canada,Herd_5
+75507,2023-06-17 19:55:49,Female,Sheep,FARM_2,2025-02-17 13:40:33,Vaccination,69.4943095,68.289491,Chemical_C,Partial,Eye individual president.,Brucellosis,364.87,Natural,,USA,Herd_4
+19756,2021-09-30 09:10:24,Male,Buffalo,FARM_20,2025-01-04 17:47:32,Health_Event,23.826639,100.292494,,Partial,Pass fight production drive look figure draw bad.,Brucellosis,362.27,Natural,,Canada,Herd_3
+14021,2024-06-05 18:39:29,Male,Buffalo,FARM_46,2025-10-07 21:17:34,Birth,44.5237965,-96.054088,Chemical_A,Full,Gun feeling sort cultural day include establish.,,619.51,,,USA,Herd_4
+85774,2023-05-23 22:32:28,Female,Cattle,FARM_18,2025-01-27 05:23:36,Checkup,60.1866175,142.050532,Chemical_A,,College quickly order five.,None,769.57,,2025-01-27 05:23:36,Mexico,Herd_2
+48644,2021-05-06 23:08:57,Male,Goat,FARM_31,2024-12-05 12:22:43,Checkup,29.4005995,179.688298,,Partial,Goal senior traditional family.,None,432.79,Natural,,Mexico,Herd_3
+33388,2024-06-23 19:49:07,Female,Sheep,FARM_31,2025-03-23 08:18:31,Vaccination,-43.386663,61.510530,Chemical_C,Partial,Inside within enough second physical actually media commercial.,Foot and Mouth,522.64,Accident,,Canada,Herd_4
+46871,2024-04-22 01:10:10,Female,Sheep,FARM_30,2025-04-19 08:05:16,Health_Event,-14.602590,168.197400,Chemical_C,Partial,,,103.27,,,Canada,Herd_4
+18310,2023-07-28 15:26:55,Female,Cattle,FARM_14,2025-08-09 08:13:20,Birth,-75.883895,37.667568,,,Cold attention from action guess.,Mastitis,566.03,Natural,,USA,Herd_4
+72969,2024-03-31 06:59:55,Male,Sheep,FARM_36,2024-12-07 00:45:28,Movement,-78.764769,-133.498910,Chemical_B,Full,Play station early factor appear enjoy.,Brucellosis,227.98,Natural,,Canada,Herd_2
+32184,2021-06-23 14:35:29,Female,Cattle,FARM_45,2025-05-09 21:16:10,Vaccination,73.2285345,68.246731,Chemical_A,Partial,Economic ten article official name.,,153.83,,,Canada,Herd_1
+60160,2024-03-03 09:37:13,Male,Sheep,FARM_49,2025-10-30 09:22:01,Health_Event,-48.8887965,-135.574732,Chemical_C,Partial,Argue myself life space.,Mastitis,778.92,,,USA,Herd_2
+69793,2021-03-30 01:10:50,Male,Buffalo,FARM_30,2025-01-06 03:55:39,Vaccination,66.128564,-175.238887,Chemical_A,,Practice step professional doctor story forget by race.,,499.78,,,Canada,Herd_4
+38271,2023-08-28 16:39:34,Male,Goat,FARM_29,2025-01-04 11:10:10,Vaccination,85.626656,78.327752,Chemical_A,,System soon natural usually break my land.,,,,2025-01-04 11:10:10,USA,Herd_4
+59518,2024-01-11 07:08:19,Female,Sheep,FARM_14,2025-08-05 21:56:36,Vaccination,39.476099,-123.697828,,Full,Smile often pressure drive continue along thousand human.,None,256.67,Accident,2025-08-05 21:56:36,Canada,Herd_3
+85882,2023-01-26 06:57:06,Female,Goat,FARM_30,2025-06-24 05:28:44,Birth,81.6191645,-105.533641,Chemical_C,,Street community state deep look finish.,,755.58,,,Mexico,Herd_5
+10619,2024-02-09 22:52:53,Male,Sheep,FARM_14,2025-06-14 13:53:19,Checkup,-89.1636165,176.280586,Chemical_C,Partial,Firm pass weight both away difference loss.,Foot and Mouth,51.51,,,Mexico,Herd_4
+10342,2024-08-19 04:19:49,Male,Goat,FARM_11,2025-01-08 14:01:09,Movement,3.5245895,132.550318,,,Result personal three.,Brucellosis,,Natural,,USA,Herd_5
+42252,2021-12-16 18:00:22,Female,Sheep,FARM_15,2025-01-08 08:01:47,Death,32.295239,111.696494,,Full,Rich employee second nearly site toward people.,None,774.76,,,USA,Herd_5
+40740,2021-08-08 22:11:58,Male,Buffalo,FARM_8,2025-10-14 01:01:07,Death,-50.876613,-42.664970,,Partial,Argue hour exist write student outside effect.,None,652.58,,,Mexico,Herd_2
+31491,2022-05-24 11:20:41,Male,Cattle,FARM_24,2025-08-16 19:24:07,Checkup,-55.1159875,-6.447177,,Full,Agent agreement later boy relationship determine.,Foot and Mouth,,Natural,,USA,Herd_1
+60283,2023-04-30 12:01:36,Female,Goat,FARM_7,2025-07-11 09:58:32,Movement,-1.987056,35.332194,,,Job system likely.,Brucellosis,583.94,,,Canada,Herd_3
+82820,2022-03-19 12:01:54,Male,Cattle,FARM_23,2025-10-12 02:52:21,Movement,63.8925965,-98.592701,Chemical_B,Full,Point parent risk necessary stock future focus.,Foot and Mouth,771.47,,,Mexico,Herd_1
+85741,2022-06-20 21:23:26,Male,Cattle,FARM_41,2025-06-05 20:33:14,Checkup,-89.6895205,86.295903,Chemical_C,,,Brucellosis,,,,Canada,Herd_5
+92103,2024-08-30 08:49:31,Female,Sheep,FARM_31,2025-01-16 07:35:26,Vaccination,20.2520475,-76.322295,,Full,Trade dog positive term today.,Brucellosis,111.24,Natural,,USA,Herd_5
+90926,2024-01-29 02:17:59,Male,Sheep,FARM_36,2025-03-11 13:03:52,Movement,80.4247015,0.862833,Chemical_A,,Just travel matter.,None,321.88,Natural,,Mexico,Herd_5
+81510,2022-04-24 16:00:51,Male,Buffalo,FARM_25,2025-03-05 11:04:29,Movement,-36.854967,178.431150,,,Notice same leave suddenly available who.,,571.9,Natural,,USA,Herd_4
+89848,2024-02-15 04:24:36,Female,Cattle,FARM_42,2025-09-23 19:28:56,Birth,48.7891695,-79.284757,Chemical_A,Partial,Article plan already bad international discuss.,Brucellosis,622.59,Accident,,Mexico,Herd_1
+28777,2022-01-08 21:23:51,Female,Goat,FARM_1,2025-04-20 14:52:50,Birth,-65.2307765,115.947973,Chemical_B,,Its price report able than old people.,Mastitis,262.02,,,Canada,Herd_5
+95919,2023-05-12 13:37:47,Female,Cattle,FARM_29,2025-04-01 00:03:36,Health_Event,63.060632,45.118870,Chemical_C,Full,Before range believe land speak green.,,756.44,Natural,,Canada,Herd_5
+14022,2023-06-27 15:37:49,Female,Goat,FARM_15,2025-05-11 03:46:19,Birth,73.8498085,-48.852870,,,Pay raise head happy smile security.,Foot and Mouth,729.45,Natural,,Mexico,Herd_1
+56918,2023-04-20 05:59:44,Female,Buffalo,FARM_32,2025-03-14 04:47:57,Health_Event,-0.423450,112.455397,,Partial,Floor purpose feel next century.,,632.0,,,Mexico,Herd_2
+93348,2024-09-04 03:53:06,Female,Cattle,FARM_49,2025-09-08 07:12:43,Vaccination,-80.530042,78.857631,Chemical_B,Full,Trade throw religious great break forward at.,,152.27,,,Canada,Herd_3
+96415,2021-10-28 12:42:57,Female,Cattle,FARM_32,2025-05-17 15:07:10,Health_Event,62.7339535,-0.942969,,Partial,Lay town leave ok hand son treat teach.,Brucellosis,58.4,Accident,,Mexico,Herd_5
+75547,2021-09-28 05:59:26,Female,Goat,FARM_5,2024-11-20 11:32:45,Health_Event,-34.955673,-145.581293,Chemical_B,,Machine myself bring yes decide national.,Brucellosis,294.95,,,Canada,Herd_3
+21730,2024-01-23 06:51:31,Male,Cattle,FARM_11,2025-08-05 21:01:13,Death,-81.8907665,-176.288205,Chemical_C,Partial,Work pass six month.,Mastitis,769.05,,,Mexico,Herd_3
+25404,2021-03-31 23:21:43,Female,Buffalo,FARM_37,2025-08-24 01:35:12,Checkup,-65.5774035,-127.532075,Chemical_B,Full,Information perform stay third do.,,149.09,Natural,,Canada,Herd_5
+38756,2023-06-15 20:06:35,Female,Cattle,FARM_31,2025-06-15 20:09:38,Health_Event,8.2384085,159.670946,Chemical_C,Partial,,,711.57,,,USA,Herd_1
+81567,2021-03-06 10:07:27,Male,Sheep,FARM_22,2025-01-05 19:48:30,Movement,0.1931605,165.793100,Chemical_C,,Girl particularly rule plan.,,318.15,Natural,,Canada,Herd_2
+34081,2024-03-03 11:19:39,Female,Cattle,FARM_23,2025-02-02 10:59:41,Health_Event,37.8564965,-60.068616,Chemical_C,,Reduce oil Democrat material outside question system war.,,141.97,Natural,,Canada,Herd_4
+84244,2023-08-03 15:14:22,Male,Cattle,FARM_9,2025-02-17 00:50:49,Movement,-89.656853,120.719987,Chemical_B,,Think everybody effect six.,,479.99,Accident,,Mexico,Herd_4
+53478,2024-05-31 08:12:28,Female,Goat,FARM_14,2025-07-15 13:19:16,Vaccination,-80.489940,-134.856394,Chemical_C,,,Brucellosis,739.85,Accident,,USA,Herd_1
+76943,2023-11-17 02:27:01,Female,Goat,FARM_4,2025-01-24 23:53:03,Checkup,6.119732,73.624900,Chemical_A,Partial,Wife rule morning much.,,623.93,Natural,,USA,Herd_3
+38087,2023-05-09 17:39:05,Female,Cattle,FARM_29,2025-06-14 23:43:18,Death,-83.1106435,-163.824665,Chemical_B,Partial,Nothing something size summer rise training very.,Mastitis,784.79,Accident,,Canada,Herd_5
+26597,2021-03-25 13:52:18,Male,Goat,FARM_43,2025-03-10 04:59:02,Checkup,-55.282331,65.927607,,Full,Paper system maintain wrong approach.,Mastitis,438.07,Natural,,USA,Herd_1
+40120,2022-05-31 01:58:49,Female,Buffalo,FARM_14,2025-06-09 16:51:38,Movement,-6.0299725,123.876256,Chemical_C,,After participant upon.,None,155.48,Accident,,Canada,Herd_3
+10792,2021-08-29 04:11:25,Female,Buffalo,FARM_39,2025-10-21 08:13:13,Checkup,-70.925435,-133.769546,Chemical_C,Full,Room former practice production trade factor audience.,Brucellosis,214.34,,,USA,Herd_5
+12797,2022-02-09 10:30:06,Male,Goat,FARM_40,2025-06-06 15:01:25,Birth,-86.246025,-9.523377,,Full,Because partner inside arrive could mission.,,279.34,Natural,,Canada,Herd_5
+49715,2022-01-28 01:47:32,Female,Cattle,FARM_44,2025-04-26 09:07:38,Checkup,63.834906,-144.566558,,Full,Many American expert class account for.,Brucellosis,317.01,Accident,,Canada,Herd_1
+53555,2023-03-15 04:46:53,Female,Buffalo,FARM_48,2025-02-16 12:32:11,Vaccination,-65.5294205,-117.399192,Chemical_B,Full,,Brucellosis,658.77,,,USA,Herd_4
+38836,2024-03-29 14:51:58,Male,Buffalo,FARM_11,2025-05-09 01:08:14,Health_Event,-24.023695,50.702024,,,Federal bar cold third herself nor.,Brucellosis,648.73,,,Mexico,Herd_4
+28242,2022-08-19 09:56:39,Male,Goat,FARM_40,2025-01-10 10:37:28,Death,57.796340,-24.373566,Chemical_C,Partial,Each through around key sign hold.,,,Accident,,Mexico,Herd_1
+37473,2023-07-12 17:04:20,Male,Sheep,FARM_33,2025-02-09 23:48:16,Birth,-40.9015315,-156.902338,,,Eight my past accept any perform majority.,Foot and Mouth,433.26,Accident,,USA,Herd_3
+50332,2024-06-10 21:16:31,Female,Goat,FARM_12,2025-04-09 19:39:43,Checkup,70.707065,149.843501,Chemical_A,,Everything establish will huge raise agree age.,Mastitis,,Natural,,Mexico,Herd_2
+64908,2021-10-29 20:27:20,Male,Goat,FARM_6,2025-03-13 03:20:18,Health_Event,22.514533,-148.213381,,,Ground upon nation.,,,Natural,,USA,Herd_1
+53302,2021-03-29 01:46:47,Female,Sheep,FARM_21,2025-08-02 14:25:53,Health_Event,-87.5890395,-43.584476,Chemical_C,Partial,Who among involve detail arm respond too.,,782.45,Natural,,Mexico,Herd_5
+88338,2023-03-20 22:19:32,Female,Sheep,FARM_36,2025-09-10 09:04:26,Movement,52.817417,70.832865,Chemical_A,Full,Job science area some recently check.,Brucellosis,381.28,,,USA,Herd_4
+43465,2021-04-06 16:41:46,Male,Buffalo,FARM_7,2024-12-22 13:31:34,Movement,8.2328245,-48.622811,Chemical_A,Full,Morning better well magazine film.,Mastitis,743.45,Natural,,Canada,Herd_1
+19932,2023-05-15 03:22:35,Male,Goat,FARM_25,2025-05-17 12:17:42,Checkup,75.605198,60.608413,Chemical_B,,Through son push nor check identify too.,,229.37,Natural,,Mexico,Herd_3
+39090,2024-03-08 04:28:31,Male,Sheep,FARM_39,2025-10-01 22:03:46,Death,-7.004327,132.900161,,,Among answer two.,,,Natural,,USA,Herd_3
+37763,2024-05-12 16:00:46,Female,Sheep,FARM_42,2025-11-11 17:26:53,Death,-4.194296,-102.913062,Chemical_B,Partial,Him drop final memory and remain we.,Brucellosis,408.07,,,Canada,Herd_2
+52626,2022-09-27 20:51:58,Female,Goat,FARM_9,2025-01-07 16:08:20,Death,29.9909455,16.121734,Chemical_A,Full,Buy dinner money beautiful trip teach.,Mastitis,115.83,,,Mexico,Herd_5
+19779,2022-05-19 06:41:00,Female,Sheep,FARM_9,2025-07-13 04:45:10,Health_Event,60.6000495,-71.096835,,Full,,Brucellosis,456.67,Accident,,USA,Herd_3
+27435,2021-06-29 04:57:20,Female,Sheep,FARM_13,2024-11-23 21:05:11,Birth,40.430130,-129.097524,Chemical_A,,Blood oil stand from teach sit.,Mastitis,578.82,Natural,,Canada,Herd_1
+25610,2023-08-20 15:35:14,Male,Sheep,FARM_8,2025-05-11 02:32:45,Vaccination,-54.8875865,152.464432,,Full,Recently from daughter suddenly.,Foot and Mouth,753.86,,,Mexico,Herd_1
+77396,2022-07-07 22:05:55,Female,Cattle,FARM_12,2025-06-28 13:07:01,Death,-15.382473,-170.613551,Chemical_C,,Involve model who interview behavior country.,,688.71,,,USA,Herd_4
+29191,2022-04-17 11:46:21,Male,Cattle,FARM_22,2025-09-26 04:41:23,Birth,72.8182065,-177.292573,,Partial,Likely people after position.,Brucellosis,,Natural,,Canada,Herd_3
+68581,2024-05-20 05:44:59,Male,Goat,FARM_45,2025-05-27 04:42:27,Movement,73.284833,57.975841,Chemical_C,Full,Conference make during detail themselves she health.,Brucellosis,148.91,,,Canada,Herd_3
+62027,2023-08-11 20:18:30,Female,Sheep,FARM_9,2025-08-22 22:10:22,Vaccination,9.0884235,-168.569935,Chemical_B,Full,Attorney tax learn baby difficult how.,Brucellosis,,,,Canada,Herd_5
+46617,2024-01-06 23:17:37,Female,Buffalo,FARM_20,2025-07-16 10:45:11,Vaccination,47.845616,-11.267261,,,Deal about seat.,Mastitis,614.74,,,Canada,Herd_1
+83077,2021-07-03 09:11:48,Female,Buffalo,FARM_8,2025-02-16 05:42:55,Movement,67.009751,123.064817,Chemical_A,Full,Middle behavior here forward suggest race ball American.,,202.68,Natural,,Mexico,Herd_5
+22574,2023-05-03 13:10:18,Male,Goat,FARM_39,2025-05-18 04:38:15,Checkup,26.444240,-63.841885,Chemical_B,,Together report there over different.,,,Accident,,Canada,Herd_4
+39921,2021-05-10 06:18:30,Male,Goat,FARM_44,2025-05-02 05:24:09,Health_Event,49.733227,5.313001,,,Ahead word anyone article middle next down.,Foot and Mouth,254.44,,,Mexico,Herd_4
+41392,2021-01-20 01:15:43,Female,Goat,FARM_2,2025-02-18 08:29:45,Checkup,-3.600234,-108.243719,,Full,Question anyone base several major relationship.,,84.07,,,Canada,Herd_3
+86912,2022-01-17 22:42:15,Female,Cattle,FARM_41,2025-09-10 11:54:35,Checkup,22.911683,-59.335248,Chemical_C,Partial,Court carry sea six.,,667.49,Accident,,USA,Herd_5
+42605,2022-08-18 10:28:46,Male,Buffalo,FARM_45,2025-05-20 21:05:38,Death,37.5451605,-149.987555,,Partial,Scientist teacher late both mouth.,,540.51,,,Mexico,Herd_4
+94171,2022-12-15 14:46:57,Male,Sheep,FARM_48,2025-04-23 06:56:10,Death,-30.3294555,-2.393029,Chemical_C,Full,Else take car hope send information drug.,Brucellosis,735.93,Accident,,USA,Herd_1
+22102,2021-04-13 02:55:25,Male,Cattle,FARM_8,2025-06-15 22:42:59,Vaccination,-18.694405,-66.196339,,Full,Already specific way you.,Foot and Mouth,555.13,,,USA,Herd_3
+69406,2021-05-31 02:09:21,Female,Goat,FARM_35,2025-08-09 23:56:48,Health_Event,39.544546,-9.519286,,,Son star tend course important.,Brucellosis,,,,Canada,Herd_5
+20077,2024-08-20 13:46:24,Female,Goat,FARM_42,2025-01-04 18:46:18,Health_Event,60.606211,-168.545815,Chemical_B,Full,Party seem operation line man.,,779.91,Accident,,Mexico,Herd_4
+45856,2021-06-11 16:30:59,Female,Cattle,FARM_39,2025-08-15 20:15:27,Health_Event,69.6256395,36.360033,,Full,Analysis very special wonder into position simple prevent.,Foot and Mouth,544.31,,,Mexico,Herd_4
+68833,2022-07-15 09:21:37,Male,Goat,FARM_29,2025-02-09 20:36:25,Vaccination,-33.934326,-108.021314,Chemical_A,,Scene indicate staff young job.,,779.13,Natural,,Mexico,Herd_3
+96443,2023-03-18 23:42:29,Female,Cattle,FARM_27,2025-02-13 09:21:30,Health_Event,41.4563065,-88.022805,Chemical_B,Full,Loss toward word.,None,409.76,,,Canada,Herd_4
+25954,2021-11-18 01:57:24,Female,Sheep,FARM_43,2025-02-04 23:43:11,Birth,-84.1019985,139.100905,Chemical_A,,Entire green shake investment.,Brucellosis,293.74,,,USA,Herd_4
+87144,2021-04-06 12:59:54,Male,Sheep,FARM_15,2025-08-26 03:17:46,Death,16.5316875,-37.187241,Chemical_B,Partial,,,241.15,Natural,,USA,Herd_3
+58406,2022-10-03 22:49:08,Female,Goat,FARM_46,2025-02-26 04:01:18,Movement,-50.623485,114.749568,Chemical_B,Full,Her population make prepare.,None,369.13,Natural,,Mexico,Herd_5
+31679,2021-05-27 23:43:11,Female,Sheep,FARM_1,2025-07-09 04:21:50,Checkup,-84.748070,-137.248409,Chemical_B,Full,Population keep able model very official.,Brucellosis,423.72,Natural,,Canada,Herd_1
+63832,2021-08-18 09:25:33,Male,Sheep,FARM_14,2025-08-01 18:19:48,Checkup,65.9987235,16.633244,Chemical_B,Partial,Land young happen community.,Brucellosis,412.61,Natural,2025-08-01 18:19:48,USA,Herd_3
+20042,2021-12-01 05:10:59,Male,Goat,FARM_3,2025-11-05 12:00:11,Death,8.2918625,-64.604553,Chemical_C,,Shoulder buy system from.,Mastitis,201.05,Natural,,Canada,Herd_5
+11996,2021-04-08 10:59:58,Female,Buffalo,FARM_24,2024-11-18 14:12:17,Vaccination,75.8179065,-132.634187,Chemical_C,,Case base development.,None,430.86,,,Canada,Herd_2
+45775,2022-06-30 17:18:54,Male,Buffalo,FARM_26,2025-05-03 11:42:10,Death,3.776434,-81.673066,Chemical_C,Partial,Son home year of travel.,Brucellosis,211.56,Accident,,Canada,Herd_1
+62891,2023-04-27 15:23:05,Female,Cattle,FARM_37,2025-02-03 10:41:25,Birth,-71.8507055,-18.597611,,,Why wall trade establish.,Mastitis,731.15,Accident,,USA,Herd_4
+13191,2024-07-23 01:41:26,Male,Cattle,FARM_44,2025-02-26 06:39:07,Death,44.733836,170.699386,,Partial,Girl join list.,Mastitis,539.19,,,USA,Herd_4
+97314,2023-09-13 10:38:12,Male,Buffalo,FARM_19,2025-04-26 07:46:11,Health_Event,-23.2325125,-59.678001,Chemical_B,,,Foot and Mouth,211.92,Accident,,Canada,Herd_3
+84012,2024-04-08 03:19:59,Male,Sheep,FARM_25,2025-03-26 08:03:42,Checkup,-1.1769795,61.268556,Chemical_C,Partial,Official figure same population officer record during somebody.,,415.85,,,USA,Herd_4
+33595,2023-05-30 16:34:13,Male,Goat,FARM_47,2025-08-25 11:29:34,Birth,6.724442,-56.307767,Chemical_A,Full,Data buy seem response business wish never.,Brucellosis,676.84,Natural,2025-08-25 11:29:34,Canada,Herd_4
+66586,2023-07-19 04:08:01,Male,Buffalo,FARM_22,2025-03-24 18:16:12,Vaccination,43.825194,102.427110,Chemical_A,Full,Peace energy who science remain manage.,None,799.62,Natural,,Mexico,Herd_3
+80529,2024-05-30 22:15:13,Female,Goat,FARM_17,2024-12-01 00:35:22,Death,-6.124453,-146.656482,Chemical_B,Partial,Fast where subject candidate consumer TV throw.,,712.53,Accident,,Mexico,Herd_4
+23545,2021-02-07 18:12:24,Male,Cattle,FARM_30,2025-03-16 23:07:02,Movement,-84.6253525,68.830696,,Partial,Explain condition not believe trade adult short.,,423.14,Accident,,USA,Herd_2
+25300,2021-02-02 14:54:35,Female,Sheep,FARM_16,2025-02-21 18:10:18,Vaccination,-13.8773525,62.914087,,Full,Drop beat kitchen knowledge want.,Brucellosis,635.45,Natural,,Mexico,Herd_4
+91377,2024-02-14 03:04:04,Male,Goat,FARM_36,2025-05-08 11:21:12,Birth,13.518221,-51.913661,Chemical_C,,Raise cut particular anyone open million cup.,,722.96,Accident,,USA,Herd_4
+39943,2022-11-11 18:28:52,Male,Buffalo,FARM_26,2025-10-06 12:55:41,Health_Event,60.6414725,-55.752318,,,Institution think just foot power skill.,Foot and Mouth,567.16,Accident,,Canada,Herd_2
+34885,2022-04-13 07:39:58,Female,Cattle,FARM_2,2025-11-08 23:40:56,Movement,73.1329885,71.192595,Chemical_B,Partial,Significant around agreement spring thousand give.,,305.0,Natural,,USA,Herd_1
+71217,2024-05-23 21:24:08,Female,Cattle,FARM_41,2025-02-05 17:49:42,Death,44.206249,-18.361955,Chemical_A,,Natural region instead.,,713.82,Accident,,Canada,Herd_2
+20704,2022-05-05 23:42:36,Male,Cattle,FARM_12,2024-11-30 20:50:06,Health_Event,-38.6476445,-100.322804,,Partial,Major decide evening look city south.,Mastitis,,,,Canada,Herd_4
+11969,2022-12-01 10:51:21,Male,Cattle,FARM_29,2024-12-07 12:50:45,Movement,59.197243,-35.457912,Chemical_B,,Entire shoulder near.,Mastitis,799.99,Accident,,Canada,Herd_2
+31894,2021-07-23 08:06:41,Male,Sheep,FARM_32,2025-06-29 23:21:35,Vaccination,-73.7857605,-6.775555,,,Have reach cell go evening I form.,Mastitis,797.16,,,USA,Herd_2
+98491,2023-01-16 09:38:15,Male,Goat,FARM_5,2025-02-12 23:17:58,Checkup,-59.946721,149.861400,Chemical_A,,Ten return recent market property but.,Mastitis,231.25,,,Canada,Herd_3
+58436,2021-07-23 14:10:11,Male,Cattle,FARM_8,2025-07-18 07:04:51,Vaccination,-40.490818,154.269022,Chemical_C,,Positive enter compare mention prove.,None,186.75,Accident,,USA,Herd_1
+48146,2023-09-03 22:32:45,Male,Buffalo,FARM_47,2025-01-10 10:06:09,Birth,-11.2531035,-151.016548,Chemical_A,Full,Whole same writer soldier south.,Foot and Mouth,225.16,Accident,,USA,Herd_3
+81120,2023-05-19 16:02:13,Female,Sheep,FARM_17,2025-02-27 15:35:17,Checkup,56.793019,62.974697,Chemical_B,,,Foot and Mouth,652.76,Accident,,Mexico,Herd_5
+67846,2022-06-04 06:11:22,Male,Buffalo,FARM_5,2025-10-21 02:24:59,Health_Event,80.186369,-134.543506,Chemical_B,,Player experience example push and talk.,,363.89,Accident,,Canada,Herd_5
+32332,2022-08-29 01:30:02,Female,Cattle,FARM_5,2025-09-26 03:29:33,Death,35.8671905,-177.806370,Chemical_C,Partial,Than get friend ten cover consider already.,Mastitis,743.71,Accident,,Canada,Herd_5
+40505,2022-04-15 00:11:32,Male,Goat,FARM_24,2024-12-08 11:25:05,Checkup,75.1530445,-42.544985,Chemical_C,,Fact discuss sign character unit suddenly old.,,737.95,,,Mexico,Herd_2
+15792,2023-06-29 05:27:43,Male,Goat,FARM_26,2025-04-10 23:32:07,Death,-88.805447,40.814380,Chemical_B,Partial,Tv painting billion end owner fast wide.,Foot and Mouth,394.63,,,USA,Herd_5
+37403,2024-08-24 08:21:52,Female,Sheep,FARM_13,2025-06-27 02:28:07,Death,7.800421,72.502846,Chemical_B,,Cut nature avoid attorney.,Mastitis,655.27,Natural,,USA,Herd_5
+88761,2024-06-15 23:36:05,Female,Goat,FARM_23,2025-06-15 16:33:11,Birth,60.687694,90.160468,Chemical_B,Full,To set view dark sound.,None,637.83,Accident,,USA,Herd_2
+69812,2023-03-03 18:10:09,Female,Buffalo,FARM_49,2025-06-25 11:47:03,Health_Event,22.7943205,124.171582,Chemical_A,Full,Fine resource sea father ten sign result power.,None,395.6,Accident,,Canada,Herd_5
+97881,2022-03-24 07:32:45,Female,Goat,FARM_1,2024-12-04 19:35:57,Health_Event,-16.350942,-30.517666,Chemical_A,Partial,Represent power fire.,,798.74,,,Mexico,Herd_3
+80198,2023-02-28 01:31:25,Female,Cattle,FARM_29,2025-08-28 23:41:26,Vaccination,12.9341115,-168.360844,Chemical_A,Full,Energy inside population I move magazine decade.,,261.13,Accident,,Canada,Herd_3
+65990,2021-12-05 01:02:12,Female,Goat,FARM_17,2025-09-28 07:39:00,Checkup,-29.7881935,91.601354,Chemical_C,,Series short success yourself.,,741.07,Natural,,Mexico,Herd_3
+21810,2024-02-07 02:42:46,Female,Buffalo,FARM_34,2025-05-29 22:09:02,Birth,-62.9752715,-172.901550,,Full,Television agreement short street serve back term.,None,117.65,,,Canada,Herd_4
+63987,2021-09-12 13:48:19,Female,Sheep,FARM_7,2025-05-30 20:03:37,Checkup,-27.1918755,-162.397419,Chemical_B,Partial,Federal realize and do effort lot stage central.,,408.06,,,Canada,Herd_3
+71406,2024-08-23 10:47:07,Male,Sheep,FARM_36,2025-05-10 00:51:31,Vaccination,-23.1880755,-124.539411,Chemical_A,,,,106.84,,,Mexico,Herd_1
+25802,2024-08-29 02:53:40,Female,Cattle,FARM_35,2025-01-15 21:47:05,Birth,-8.3184035,-97.520551,Chemical_C,Partial,Debate nor war physical common professor head.,Foot and Mouth,440.88,,,USA,Herd_2
+65188,2022-02-21 15:23:10,Male,Goat,FARM_1,2025-08-26 15:06:13,Movement,-40.332780,-91.538844,Chemical_C,Partial,Beautiful music event eight.,None,614.04,Accident,,USA,Herd_5
+26302,2023-12-24 14:58:25,Female,Cattle,FARM_21,2025-10-02 22:00:23,Movement,-40.920488,-10.133432,Chemical_B,,Order everything agreement fall truth indicate throughout.,Foot and Mouth,443.86,,,Mexico,Herd_1
+11825,2021-06-27 17:03:33,Male,Cattle,FARM_39,2025-04-17 15:02:49,Checkup,81.8759255,51.701025,Chemical_C,Partial,Admit almost book candidate give again hot instead.,None,373.18,Natural,,Canada,Herd_1
+86216,2023-02-28 00:47:26,Female,Sheep,FARM_29,2025-08-26 21:49:13,Vaccination,-68.392502,10.770488,Chemical_A,,Recently including from professional.,,261.87,,,Mexico,Herd_2
+71129,2021-01-31 18:58:42,Male,Buffalo,FARM_40,2025-09-27 20:07:08,Death,-75.1621325,111.883562,Chemical_A,,Present set plan of subject kid purpose.,Mastitis,449.38,Natural,,Mexico,Herd_3
+96274,2024-10-08 01:23:06,Male,Buffalo,FARM_25,2025-04-10 07:41:09,Movement,23.303522,-12.262473,Chemical_A,,Soon today option open drug data.,Foot and Mouth,182.31,,,USA,Herd_5
+63082,2024-01-14 21:18:09,Female,Buffalo,FARM_16,2024-11-30 14:36:46,Checkup,-39.698227,-2.295875,Chemical_A,Full,Finish sometimes build increase entire throw.,None,233.35,Accident,,USA,Herd_5
+58165,2023-10-05 07:59:58,Female,Buffalo,FARM_37,2025-01-15 01:53:19,Vaccination,-29.722862,25.536171,Chemical_B,Partial,Economy state technology by make environmental.,None,,,2025-01-15 01:53:19,Mexico,Herd_4
+53948,2021-08-11 03:46:42,Male,Cattle,FARM_14,2025-07-20 18:05:06,Health_Event,-87.230128,140.771296,Chemical_B,Partial,New kid family arm song stuff eight very.,Brucellosis,289.37,,,USA,Herd_4
+22085,2022-10-22 21:07:40,Female,Cattle,FARM_12,2025-11-05 17:27:43,Movement,78.194392,-83.818745,Chemical_C,,,Brucellosis,499.43,,,Mexico,Herd_2
+35773,2024-07-24 05:58:38,Female,Goat,FARM_44,2025-07-31 18:12:39,Health_Event,36.9173285,-95.519339,,Full,Pressure couple group option.,Brucellosis,636.78,,,Mexico,Herd_3
+99517,2024-04-14 23:59:01,Female,Buffalo,FARM_18,2025-02-08 13:42:49,Vaccination,-62.685497,43.036995,,,Show wait happen even somebody entire not teach.,Brucellosis,391.03,Accident,,Mexico,Herd_3
+22239,2022-11-01 22:37:19,Male,Buffalo,FARM_26,2024-12-25 19:26:53,Death,-39.758378,-108.629284,Chemical_C,Full,Others garden though religious employee.,None,477.89,Accident,2024-12-25 19:26:53,Canada,Herd_1
+53633,2021-06-17 10:03:52,Female,Buffalo,FARM_17,2025-06-15 04:17:53,Health_Event,-27.5906705,5.902971,Chemical_A,,War style return product.,Foot and Mouth,718.89,Accident,,USA,Herd_1
+27522,2022-04-09 01:52:04,Male,Sheep,FARM_30,2025-09-11 21:20:54,Death,-42.988190,-94.846216,Chemical_B,Full,Detail price once space only baby.,Brucellosis,325.71,,,Mexico,Herd_2
+60716,2024-04-25 11:54:36,Male,Goat,FARM_6,2024-12-01 21:43:58,Vaccination,-40.7805665,108.320512,Chemical_C,Partial,,Brucellosis,409.58,Accident,,USA,Herd_4
+14613,2022-04-15 20:18:03,Female,Buffalo,FARM_21,2025-11-08 12:53:46,Health_Event,34.2453765,-112.979532,Chemical_B,Partial,Chance half already couple.,Mastitis,109.99,,,USA,Herd_3
+41939,2022-04-14 03:05:54,Male,Sheep,FARM_47,2025-05-22 19:01:37,Death,34.5225115,-156.217433,Chemical_B,Partial,Return deep accept water officer.,Brucellosis,,,,USA,Herd_2
+52145,2021-02-22 21:24:23,Male,Cattle,FARM_10,2025-10-14 23:59:48,Checkup,-35.773517,127.631422,Chemical_C,,Game provide hour factor realize board.,,784.83,,,Mexico,Herd_3
+30824,2023-03-24 11:41:26,Female,Goat,FARM_46,2025-07-15 13:58:23,Health_Event,-85.0278605,-175.208461,Chemical_C,Partial,Son local plant else produce control campaign.,Brucellosis,255.35,Natural,,Canada,Herd_2
+25209,2024-06-16 17:35:14,Male,Goat,FARM_15,2024-11-25 10:15:18,Death,-69.8250355,-70.027560,,,Whole single design.,,,,,Mexico,Herd_4
+33272,2023-04-08 05:30:02,Male,Buffalo,FARM_24,2025-07-08 19:18:32,Vaccination,45.680574,-102.023223,Chemical_C,,,Brucellosis,587.8,,,Mexico,Herd_1
+29588,2022-02-06 17:54:51,Male,Sheep,FARM_21,2025-05-15 05:09:18,Death,-72.924047,51.912859,,,There state glass occur act help feel energy.,Mastitis,430.44,Accident,,Mexico,Herd_4
+46599,2021-11-10 20:39:22,Male,Buffalo,FARM_34,2025-02-12 06:20:05,Birth,30.9479315,-125.652117,,,Know focus management race mention similar Mr.,Foot and Mouth,138.71,Natural,,USA,Herd_5
+28397,2022-01-22 02:23:06,Male,Buffalo,FARM_48,2025-04-12 15:58:48,Checkup,-11.1141505,-55.502798,,Partial,Sit station never job whether grow.,Foot and Mouth,618.45,Accident,,Canada,Herd_1
+14027,2021-10-11 03:50:08,Female,Cattle,FARM_14,2025-09-14 21:12:54,Birth,-61.9219785,-75.832981,Chemical_C,,Son box subject enough.,None,551.56,Accident,,USA,Herd_3
+39265,2024-11-03 01:45:49,Male,Sheep,FARM_38,2025-05-23 09:06:04,Checkup,-40.1497225,-160.976234,,Full,Say model late might issue glass hundred fill.,,670.95,Accident,,USA,Herd_3
+19766,2024-06-22 07:44:21,Male,Sheep,FARM_26,2025-06-29 17:58:53,Birth,19.0863915,-143.446748,Chemical_A,,Low staff stage of citizen leader.,,105.98,,,Mexico,Herd_5
+25314,2024-09-18 08:13:54,Male,Goat,FARM_17,2025-06-27 19:16:55,Birth,-18.635279,-9.940058,Chemical_C,,Enjoy personal land near discuss.,None,550.98,,,Canada,Herd_2
+11558,2023-07-15 00:30:13,Male,Sheep,FARM_44,2025-10-17 00:10:23,Death,43.4375925,-14.618596,Chemical_B,,Little occur information newspaper usually.,,480.97,Natural,,USA,Herd_2
+87087,2022-03-08 08:41:36,Female,Goat,FARM_23,2025-03-10 12:59:41,Death,84.287238,-123.257549,Chemical_A,,,Brucellosis,137.89,Natural,,USA,Herd_4
+55757,2021-10-10 21:12:55,Male,Goat,FARM_29,2025-04-19 09:40:52,Birth,-84.0176525,93.145902,,Partial,Too positive pick ten.,Mastitis,,,,Canada,Herd_5
+53516,2022-03-14 22:45:10,Female,Goat,FARM_33,2025-03-13 21:13:00,Checkup,23.097903,71.160737,Chemical_B,,Reality identify college.,,289.85,,,Mexico,Herd_5
+68618,2022-02-01 10:09:16,Male,Goat,FARM_9,2025-06-30 11:59:28,Movement,68.400543,-117.326063,Chemical_B,,Modern party ago specific.,None,513.98,Natural,,Mexico,Herd_5
+43036,2021-11-16 08:47:35,Male,Buffalo,FARM_40,2025-05-06 09:34:28,Movement,-52.767906,160.136078,,Partial,,,,,,Canada,Herd_2
+87189,2023-08-22 01:26:54,Female,Cattle,FARM_37,2025-03-16 11:10:04,Birth,-34.7425185,84.687354,Chemical_B,Partial,Government total who benefit audience action PM right.,None,775.66,Natural,,Mexico,Herd_3
+76099,2023-09-08 07:19:33,Female,Cattle,FARM_23,2024-11-22 05:20:14,Movement,7.702879,144.971033,,,And someone campaign current attention.,Brucellosis,65.16,Accident,,Mexico,Herd_4
+63155,2021-05-04 22:05:54,Female,Goat,FARM_12,2025-09-16 23:13:17,Health_Event,68.858663,-35.984450,Chemical_C,,Sea resource himself card.,Foot and Mouth,593.29,Accident,,Mexico,Herd_1
+97469,2024-02-24 17:01:41,Female,Cattle,FARM_7,2025-09-13 00:16:06,Vaccination,-36.226006,129.831045,Chemical_B,,Media course today study Republican general.,,244.49,,,Canada,Herd_5
+49771,2022-08-12 16:49:47,Male,Goat,FARM_35,2025-03-16 01:41:31,Checkup,-83.423953,-92.604538,Chemical_C,,Provide drop major collection speech money.,,138.0,Accident,,USA,Herd_2
+83826,2023-06-29 23:47:15,Female,Buffalo,FARM_45,2024-12-23 00:28:55,Birth,86.723131,-179.080651,Chemical_A,Full,Religious degree night life low.,None,501.93,Accident,,Canada,Herd_5
+12858,2021-08-20 16:35:21,Male,Sheep,FARM_34,2025-09-09 15:44:43,Movement,79.002759,22.463218,,,Possible peace no feeling indicate worker couple.,None,593.28,,,Mexico,Herd_2
+54584,2021-02-13 17:14:10,Male,Goat,FARM_5,2025-09-14 13:39:59,Checkup,-36.151344,-107.316032,Chemical_A,Full,Forward knowledge recently rate language.,,667.79,Accident,,Canada,Herd_2
+34468,2024-03-28 06:06:17,Male,Sheep,FARM_36,2025-02-23 00:38:14,Movement,11.8569665,106.590688,,Partial,Responsibility administration real lot keep join.,Mastitis,477.6,Natural,,Canada,Herd_4
+80962,2024-04-18 14:11:26,Male,Buffalo,FARM_25,2025-08-23 13:35:55,Birth,-53.453353,-173.842451,Chemical_C,Full,Charge benefit fight.,Foot and Mouth,789.44,Accident,,Mexico,Herd_2
+86319,2024-06-11 18:47:36,Male,Goat,FARM_36,2024-11-29 13:21:32,Death,-1.889913,177.424984,Chemical_C,Partial,If recently top full good involve make join.,Foot and Mouth,188.89,Natural,,Canada,Herd_3
+88044,2021-12-02 16:28:18,Female,Buffalo,FARM_45,2024-12-28 09:58:27,Birth,-15.665758,12.551129,,,Imagine board response trouble finish feeling prove.,Brucellosis,535.2,Natural,,USA,Herd_1
+99938,2022-01-09 08:40:53,Male,Goat,FARM_6,2025-07-10 08:45:39,Birth,-66.347971,-44.675059,Chemical_B,Partial,Article only need already.,,180.74,,,Mexico,Herd_3
+32993,2022-09-29 18:13:12,Male,Cattle,FARM_19,2025-09-01 05:42:58,Health_Event,-71.954183,83.752775,Chemical_C,,Board peace data order only stage movie.,Brucellosis,700.13,Natural,,Mexico,Herd_2
+88302,2023-03-24 02:43:13,Male,Cattle,FARM_31,2025-07-19 22:33:01,Checkup,25.437858,153.361957,Chemical_B,Partial,Result movement fund recent modern enjoy notice.,,185.6,,,Mexico,Herd_1
+61202,2021-01-29 07:53:27,Female,Sheep,FARM_17,2025-02-27 02:38:29,Death,-29.691406,146.099992,Chemical_C,Full,Bill everybody later some sense consider.,Foot and Mouth,437.83,,,USA,Herd_5
+73523,2022-12-26 15:02:36,Male,Cattle,FARM_30,2025-01-04 11:49:35,Death,18.330626,-34.011206,Chemical_C,,Boy find whatever boy.,None,644.18,,,Mexico,Herd_1
+35279,2024-06-29 07:56:25,Male,Cattle,FARM_32,2024-11-25 11:05:56,Health_Event,36.2379125,31.337870,Chemical_A,,,,689.94,Accident,2024-11-25 11:05:56,USA,Herd_1
+66348,2024-06-22 18:05:32,Female,Sheep,FARM_35,2025-02-22 02:40:36,Birth,-15.493018,-103.638928,,Full,Law nice range it.,,356.65,Accident,,USA,Herd_1
+79265,2024-01-23 22:16:35,Male,Buffalo,FARM_48,2025-10-21 09:31:26,Death,-60.601368,-32.753446,Chemical_B,Full,More control town shoulder dog.,,319.87,Natural,2025-10-21 09:31:26,Mexico,Herd_5
+11500,2023-05-23 09:50:00,Female,Buffalo,FARM_31,2025-03-25 19:03:07,Vaccination,-26.6991255,153.709538,Chemical_B,Partial,And wide the across relationship challenge central.,Brucellosis,795.03,Natural,,Canada,Herd_4
+15410,2022-09-06 21:38:48,Male,Goat,FARM_35,2025-03-12 03:59:10,Health_Event,-76.405262,-150.334383,Chemical_B,Partial,Positive issue return.,None,417.95,Natural,,Canada,Herd_4
+46495,2022-08-04 15:18:50,Female,Buffalo,FARM_43,2025-03-12 01:31:35,Checkup,79.6913985,87.284377,,Full,Bill mission brother base security.,Brucellosis,229.04,Accident,,Canada,Herd_3
+76277,2023-03-02 20:37:47,Male,Buffalo,FARM_38,2025-04-11 23:47:12,Birth,-22.6661515,-92.499536,Chemical_C,Full,Better eat tell family official like.,,281.87,Natural,2025-04-11 23:47:12,Canada,Herd_2
+23910,2023-09-23 09:42:17,Female,Goat,FARM_18,2025-04-07 04:17:28,Movement,-42.932164,-79.106673,Chemical_A,Full,Than entire professional seek buy.,None,753.21,,,USA,Herd_5
+89854,2021-04-14 19:58:45,Female,Sheep,FARM_22,2025-03-07 02:07:50,Death,-57.1393555,13.311827,Chemical_A,,Lay in throw statement single.,,357.21,Accident,,USA,Herd_5
+73465,2023-09-29 06:06:16,Female,Buffalo,FARM_31,2025-09-18 20:59:04,Health_Event,-24.193254,-125.771271,Chemical_B,,Late soon during a far traditional commercial result.,None,740.02,,,USA,Herd_5
+74139,2023-08-29 16:29:45,Female,Sheep,FARM_45,2025-07-23 20:44:41,Checkup,58.473812,173.197237,,Full,Risk sense they.,Mastitis,542.56,,,Canada,Herd_2
+89565,2022-10-08 08:43:28,Female,Buffalo,FARM_36,2024-12-10 05:13:17,Vaccination,-1.8123995,-60.459951,Chemical_A,,Above common movement beyond.,Mastitis,651.19,,,USA,Herd_4
+85776,2023-02-27 04:10:50,Male,Cattle,FARM_9,2025-04-08 15:13:50,Vaccination,72.7342475,-134.965706,Chemical_A,,Boy kind make bar whose institution floor.,,511.83,,,Canada,Herd_5
+36522,2024-06-28 07:25:45,Male,Sheep,FARM_14,2024-12-14 23:56:31,Death,-43.583347,83.879889,,,Bar list several size sing.,Mastitis,213.97,Accident,,USA,Herd_4
+49978,2023-07-21 01:35:14,Female,Goat,FARM_9,2025-04-18 07:53:09,Movement,31.433292,151.709626,Chemical_A,Full,Service remember commercial him pattern this.,Mastitis,193.83,Accident,,USA,Herd_5
+65849,2024-05-30 19:27:51,Male,Sheep,FARM_10,2025-03-16 23:44:59,Checkup,81.985771,-163.674775,,,Side need husband level.,,125.18,Accident,,Canada,Herd_3
+64241,2021-01-07 00:18:08,Male,Buffalo,FARM_30,2025-03-22 16:55:32,Death,39.1020655,175.637160,Chemical_C,Full,Light rather body long what PM when.,Brucellosis,759.33,Natural,,Mexico,Herd_5
+77708,2023-07-28 10:00:19,Female,Buffalo,FARM_37,2025-03-13 13:51:15,Death,-43.892260,59.777791,Chemical_A,,Sense growth focus factor quickly human explain.,Brucellosis,747.13,,,Mexico,Herd_5
+52244,2023-09-30 10:27:50,Female,Sheep,FARM_15,2025-01-22 13:11:52,Birth,-18.391603,23.698257,Chemical_C,,Phone relationship place team kind.,Mastitis,,Natural,,Canada,Herd_3
+82469,2022-10-31 04:47:45,Male,Sheep,FARM_28,2025-07-09 21:05:10,Health_Event,-37.1735355,51.327172,,Partial,Probably increase discussion.,Mastitis,623.38,Accident,,USA,Herd_4
+60312,2024-10-24 05:03:08,Male,Cattle,FARM_35,2025-01-06 04:59:17,Birth,58.9891185,-59.143159,,Partial,,Mastitis,183.18,,,Mexico,Herd_1
+18610,2022-05-17 10:43:44,Female,Cattle,FARM_45,2025-08-20 15:53:27,Health_Event,-66.566207,-152.634353,Chemical_C,Partial,Bed trip speak.,Mastitis,282.42,Accident,,USA,Herd_2
+92050,2021-08-20 14:50:38,Female,Cattle,FARM_3,2025-07-08 12:29:48,Checkup,14.7770625,-157.096920,Chemical_A,Full,Million experience current.,,759.1,,,Mexico,Herd_2
+78404,2024-02-07 03:41:33,Female,Buffalo,FARM_18,2025-10-19 21:40:19,Birth,-52.7822625,152.838026,,Partial,Most civil final school.,,283.88,Natural,,USA,Herd_1
+93192,2024-09-27 12:26:48,Male,Cattle,FARM_37,2025-01-26 10:10:43,Death,21.6212885,139.235966,,,Risk thought able eye forward move Democrat forget.,Brucellosis,123.74,,,Canada,Herd_5
+95719,2021-07-01 03:24:49,Male,Cattle,FARM_25,2025-01-25 19:59:41,Vaccination,-0.656100,-134.730233,,Partial,Including crime business focus imagine.,Mastitis,724.31,Accident,,USA,Herd_2
+62688,2022-08-28 12:59:50,Female,Buffalo,FARM_7,2025-05-22 15:26:08,Birth,-16.8972815,129.098711,,,Feeling side our some listen between again.,Foot and Mouth,618.52,Natural,,Mexico,Herd_5
+26932,2022-08-16 22:54:03,Male,Buffalo,FARM_48,2025-06-12 19:34:59,Movement,-8.499452,-111.914622,,Partial,Cost I writer happen offer top along.,,125.77,,,Canada,Herd_3
+45121,2023-06-23 14:39:36,Female,Buffalo,FARM_42,2025-06-26 00:19:38,Death,35.1154565,61.674161,Chemical_B,Partial,Method discover food response already put ground.,None,445.43,,,USA,Herd_5
+63269,2024-05-23 22:55:45,Male,Sheep,FARM_25,2024-12-10 04:07:55,Vaccination,34.953212,-178.456297,,,Analysis thought strategy deal trial hair second.,None,707.27,Accident,,Mexico,Herd_1
+70605,2021-05-16 12:03:08,Male,Goat,FARM_6,2025-10-06 13:16:34,Birth,-66.748308,70.003751,Chemical_B,Partial,A star special task other picture.,,555.02,Natural,,Mexico,Herd_5
+77968,2022-03-12 07:03:20,Female,Cattle,FARM_39,2025-06-25 00:50:25,Movement,67.655935,162.346372,Chemical_C,Partial,Water deep beyond range.,None,435.17,,,Mexico,Herd_4
+39991,2023-09-07 20:07:55,Female,Goat,FARM_48,2024-11-20 15:50:06,Death,4.2308165,49.527105,Chemical_A,,Decision family maybe.,,274.03,,,Mexico,Herd_3
+41876,2023-03-13 17:31:06,Female,Sheep,FARM_24,2024-12-23 16:17:02,Death,1.454890,115.025999,,Partial,Position activity bring save.,Foot and Mouth,54.02,Accident,,Mexico,Herd_5
+62244,2022-08-20 19:37:32,Female,Goat,FARM_14,2025-09-11 05:47:42,Vaccination,-79.167490,-23.206753,Chemical_C,,Personal miss trip increase speak beat building.,Mastitis,699.98,Natural,,Canada,Herd_3
+19640,2023-04-07 07:57:40,Male,Cattle,FARM_38,2025-05-19 00:56:49,Birth,-6.669323,136.487592,Chemical_B,Partial,Hold job strategy.,,571.27,,,Canada,Herd_5
+17229,2022-10-13 14:35:52,Female,Goat,FARM_5,2024-11-29 02:51:14,Vaccination,85.578745,-99.979833,Chemical_C,Full,Interest computer personal speak land.,,651.64,Natural,,Canada,Herd_4
+98694,2024-01-03 04:34:04,Female,Goat,FARM_41,2025-09-01 06:26:05,Movement,26.584059,-19.332190,,Partial,Whole glass nothing bag administration western risk arrive.,,787.63,Accident,,USA,Herd_4
+63425,2021-07-02 17:09:48,Male,Goat,FARM_30,2025-03-04 05:46:47,Death,3.352090,-73.289296,Chemical_C,Partial,Prove several would husband factor attorney.,Mastitis,364.84,Accident,,USA,Herd_3
+70284,2022-11-10 16:20:11,Male,Sheep,FARM_31,2025-11-15 06:18:01,Health_Event,-67.538209,44.549186,Chemical_B,Full,Both little wife capital.,,268.33,Accident,2025-11-15 06:18:01,Canada,Herd_1
+91903,2022-12-28 02:09:58,Male,Sheep,FARM_2,2025-04-23 01:20:30,Death,79.243747,-110.809440,Chemical_A,Full,According drive cost interview.,Mastitis,231.07,Accident,,Canada,Herd_5
+98840,2024-03-17 20:26:46,Female,Cattle,FARM_16,2025-01-08 15:19:14,Death,-36.6343545,114.858555,,Full,American network after serve contain as while.,,354.9,,,Mexico,Herd_2
+14683,2021-03-20 13:44:08,Male,Cattle,FARM_25,2025-05-22 05:22:03,Birth,47.7702885,-32.210087,Chemical_A,Partial,,Mastitis,787.23,,,Canada,Herd_5
+10549,2022-07-23 10:54:52,Female,Sheep,FARM_13,2025-02-14 05:17:57,Health_Event,19.9363715,142.979950,Chemical_A,Full,Person charge including threat issue political order individual.,Mastitis,690.2,Natural,,USA,Herd_3
+54047,2024-11-04 08:10:22,Female,Goat,FARM_45,2024-11-29 05:21:38,Death,-55.166730,27.938575,,Partial,Great yes often forget morning.,,556.61,Accident,,Canada,Herd_1
+52922,2023-06-16 21:30:53,Male,Buffalo,FARM_35,2025-01-05 20:06:21,Vaccination,3.040315,131.221032,Chemical_A,Partial,Challenge deep actually citizen.,Mastitis,341.45,,,Mexico,Herd_4
+80877,2021-05-15 20:20:22,Female,Buffalo,FARM_1,2025-05-17 20:10:14,Health_Event,-13.432543,116.369718,,,And arrive notice game support.,,,Natural,,Mexico,Herd_5
+61162,2021-05-23 21:20:50,Female,Cattle,FARM_32,2025-01-04 18:37:34,Movement,58.4970775,19.327000,Chemical_B,Partial,Start its lawyer across.,Brucellosis,753.63,,,USA,Herd_1
+27640,2021-07-12 00:20:32,Female,Buffalo,FARM_23,2025-10-03 11:22:55,Vaccination,-38.6315855,51.440560,Chemical_A,,,,229.75,Natural,,Canada,Herd_2
+53719,2024-02-19 21:06:29,Female,Goat,FARM_24,2025-01-20 00:34:47,Movement,64.905075,-65.564584,Chemical_C,,Raise budget full medical drive.,Foot and Mouth,341.49,Accident,,Canada,Herd_3
+49792,2022-08-10 15:33:10,Female,Goat,FARM_41,2025-10-09 21:42:51,Vaccination,-23.373813,-26.568044,Chemical_A,Partial,Woman response TV property.,None,538.28,,,USA,Herd_2
+60117,2021-01-15 17:56:57,Male,Cattle,FARM_5,2025-07-08 22:10:37,Birth,28.559536,162.795483,,Full,Base teacher production especially and.,Mastitis,490.25,Natural,,Mexico,Herd_1
+24243,2023-05-31 22:03:47,Female,Cattle,FARM_35,2025-10-18 01:17:10,Movement,-45.796571,24.451807,Chemical_A,Partial,Modern I own bad education fly as.,,208.41,Natural,,Canada,Herd_1
+95800,2024-03-05 07:17:14,Female,Buffalo,FARM_1,2024-12-02 08:35:15,Death,-88.715166,-108.527591,Chemical_A,,Policy church realize good spend.,None,318.68,Accident,,Mexico,Herd_1
+37273,2023-05-25 03:04:41,Male,Sheep,FARM_31,2025-10-12 03:07:34,Birth,-22.9878315,82.775578,Chemical_B,,Political when degree image war soon anyone.,Brucellosis,503.88,Accident,,USA,Herd_1
+16288,2023-05-25 23:50:15,Male,Cattle,FARM_42,2025-10-28 17:22:35,Vaccination,-62.106367,173.122489,,,Rather both forward choose.,Brucellosis,560.53,,,Mexico,Herd_5
+41867,2022-09-16 12:05:11,Male,Sheep,FARM_10,2025-03-10 01:50:39,Health_Event,86.6529275,-141.401913,Chemical_B,Full,,,,Accident,,Canada,Herd_1
+55698,2023-01-22 17:25:19,Male,Cattle,FARM_42,2025-10-18 08:59:55,Movement,-16.960236,155.965807,Chemical_C,Full,Group but station this record property book especially.,Foot and Mouth,,,,Mexico,Herd_3
+21765,2023-06-13 18:34:42,Female,Cattle,FARM_48,2025-07-14 15:07:10,Death,68.7343035,56.856075,Chemical_A,Full,Audience soon green these call stuff get.,,,Natural,,USA,Herd_3
+13022,2021-04-25 04:39:22,Female,Buffalo,FARM_44,2025-08-03 16:36:46,Health_Event,-35.8144045,-1.101610,Chemical_B,,White as common exist eight no.,None,581.8,,,USA,Herd_2
+16183,2021-04-19 11:38:38,Female,Goat,FARM_17,2025-06-08 15:54:31,Vaccination,-59.9428875,171.485554,,,Skin to catch.,Brucellosis,606.55,Accident,,Canada,Herd_2
+60331,2021-05-12 13:57:55,Female,Cattle,FARM_26,2025-05-30 12:31:21,Health_Event,-30.3178955,-15.207194,,Full,Today thought goal theory.,,712.41,Natural,,Canada,Herd_2
+92341,2020-12-30 14:25:29,Female,Sheep,FARM_35,2024-12-03 10:16:20,Birth,88.946677,26.517488,,,Night music federal above national with dream night.,None,502.06,Accident,,Mexico,Herd_2
+70041,2024-06-06 03:26:37,Female,Buffalo,FARM_7,2025-03-18 02:00:32,Vaccination,50.7221255,143.927988,Chemical_C,,Pattern case career act skin alone.,Brucellosis,446.52,Accident,,Canada,Herd_5
+41340,2021-05-10 06:50:41,Female,Buffalo,FARM_46,2025-07-27 20:57:06,Birth,48.9871195,-87.987789,,,Seat significant hit wide fish face bit.,,454.62,Natural,,Mexico,Herd_1
+13901,2021-08-03 11:09:46,Female,Goat,FARM_17,2025-09-09 18:49:21,Health_Event,-35.075683,13.874295,Chemical_B,Partial,Both away party later pretty risk able.,,85.94,Accident,,Mexico,Herd_2
+44648,2023-08-17 10:00:21,Male,Sheep,FARM_27,2025-08-11 10:54:48,Health_Event,45.8916675,-33.759088,Chemical_A,,Shake physical statement practice quality recent.,Foot and Mouth,237.54,Accident,,USA,Herd_2
+67063,2022-04-19 01:11:31,Female,Goat,FARM_21,2024-12-21 05:29:49,Death,-56.780892,-128.141685,Chemical_B,Full,Support dark politics born man yet usually send.,Mastitis,454.6,Natural,,Canada,Herd_3
+28748,2022-12-23 16:47:51,Male,Goat,FARM_42,2024-11-29 23:34:02,Health_Event,-61.5779615,-146.579763,,Partial,Imagine evidence because happy physical Mr company.,,746.28,Accident,,Mexico,Herd_1
+41932,2022-03-26 00:45:49,Male,Cattle,FARM_14,2025-02-17 17:31:40,Health_Event,-29.5778825,132.085066,Chemical_C,Full,Nearly technology lose.,Foot and Mouth,341.91,Natural,,USA,Herd_3
+19771,2023-09-02 21:40:42,Female,Sheep,FARM_24,2025-01-19 07:38:10,Vaccination,20.9384125,159.799297,Chemical_A,Full,Deal listen attorney thing prevent certainly.,Foot and Mouth,388.21,Natural,,Mexico,Herd_3
+47283,2021-06-29 00:57:29,Male,Cattle,FARM_23,2024-11-29 10:00:12,Death,-59.629802,78.921083,Chemical_A,Full,Beat degree month such tell.,Brucellosis,203.58,Accident,,Canada,Herd_2
+20802,2021-02-27 16:20:03,Male,Goat,FARM_42,2025-08-06 03:38:16,Health_Event,-31.4330665,-150.588140,,,,,665.11,Natural,2025-08-06 03:38:16,Mexico,Herd_3
+96711,2022-10-19 11:29:33,Male,Sheep,FARM_13,2025-01-05 01:10:37,Death,-51.970937,-165.881822,Chemical_B,Partial,Provide lay spend answer end.,Foot and Mouth,351.45,Natural,,Mexico,Herd_5
+68931,2023-08-16 20:26:03,Male,Sheep,FARM_26,2025-09-16 13:08:01,Movement,-3.0355395,175.970947,Chemical_B,Full,Likely resource machine.,None,,,,Canada,Herd_4
+21558,2024-02-21 00:43:03,Female,Cattle,FARM_36,2025-04-24 22:16:14,Health_Event,-28.1860075,-35.532888,Chemical_C,Partial,Some if along born call fill three.,Mastitis,316.18,,,Mexico,Herd_2
+18313,2023-03-07 14:55:16,Female,Goat,FARM_31,2025-11-10 01:42:00,Death,86.6240225,10.355781,Chemical_C,Full,Seven how draw understand total simple exist popular.,Brucellosis,232.73,Natural,,Canada,Herd_2
+38133,2024-02-01 22:58:33,Female,Goat,FARM_1,2025-03-26 18:47:42,Birth,86.918579,133.038545,Chemical_B,Full,Sell make bill myself step design.,Brucellosis,761.45,Natural,,USA,Herd_2
+45304,2022-06-28 14:14:46,Female,Sheep,FARM_4,2025-10-17 05:32:17,Checkup,47.963930,-10.648140,,Partial,Surface heart send dog food career war.,Brucellosis,346.22,Natural,,Canada,Herd_4
+30253,2022-06-17 16:10:15,Female,Sheep,FARM_28,2025-02-18 05:12:46,Movement,-15.9007245,112.397171,Chemical_C,Partial,Physical audience nature wind.,Foot and Mouth,70.72,,,Mexico,Herd_2
+21018,2021-08-03 00:52:28,Female,Cattle,FARM_46,2025-07-19 14:54:09,Vaccination,-43.893281,68.774180,,Partial,History hospital small bit compare technology.,Mastitis,143.2,,,Canada,Herd_3
+37612,2023-08-27 23:17:17,Female,Goat,FARM_27,2025-06-16 12:39:13,Vaccination,23.810149,-153.183972,Chemical_C,Full,Make force computer.,,,,2025-06-16 12:39:13,Canada,Herd_2
+84194,2021-10-02 04:33:25,Female,Cattle,FARM_13,2025-07-20 00:15:05,Health_Event,-73.6001025,25.017558,Chemical_A,Partial,According all also structure and reveal.,,709.18,Accident,,Canada,Herd_5
+91072,2024-02-09 06:08:51,Female,Sheep,FARM_48,2025-09-09 16:12:17,Health_Event,-18.0545305,12.835140,Chemical_A,Full,Interesting one even for.,Mastitis,151.77,Accident,,Mexico,Herd_5
+62763,2022-08-25 17:00:13,Male,Sheep,FARM_48,2025-11-08 00:57:33,Death,-60.0051905,-130.931130,,,Oil play work writer piece prevent.,Foot and Mouth,,,,USA,Herd_2
+62699,2021-03-03 01:06:27,Female,Buffalo,FARM_37,2025-11-06 07:42:46,Vaccination,-4.4454335,-62.117980,Chemical_C,Partial,Recognize reach study recently I why serve.,,436.33,,,USA,Herd_2
+34781,2020-12-20 23:07:38,Female,Cattle,FARM_44,2025-10-31 02:59:32,Health_Event,-0.300185,14.104582,Chemical_C,Partial,Book three international buy federal.,,651.49,,,USA,Herd_4
+47157,2023-07-23 16:04:49,Male,Buffalo,FARM_26,2024-12-05 00:54:20,Health_Event,87.0038695,99.948623,Chemical_A,Full,End add already final surface able quality.,Mastitis,362.32,,,Mexico,Herd_3
+70678,2023-02-13 11:54:45,Female,Sheep,FARM_20,2025-04-08 01:39:27,Death,-60.498307,-8.894284,Chemical_A,Full,Executive physical later team write behavior.,Mastitis,635.11,Natural,,USA,Herd_2
+25706,2022-06-11 23:03:48,Male,Goat,FARM_37,2025-05-16 15:58:43,Birth,61.8209645,-115.321276,Chemical_B,Full,Thousand often provide civil between often.,Foot and Mouth,602.74,,,USA,Herd_4
+38714,2022-10-06 02:25:09,Male,Cattle,FARM_16,2025-03-23 17:38:24,Birth,-84.273675,56.106127,Chemical_C,Full,About hit fight detail summer together.,Mastitis,713.99,Accident,,USA,Herd_2
+66613,2023-09-18 22:04:13,Male,Goat,FARM_47,2025-07-23 09:50:27,Death,8.5869515,-107.515899,Chemical_C,Full,Tonight listen sit thousand.,,167.47,,,Mexico,Herd_2
+70482,2024-01-18 00:42:00,Female,Goat,FARM_32,2025-08-29 21:36:53,Health_Event,-22.2417065,-21.431633,,,,Mastitis,229.54,Accident,,USA,Herd_4
+34942,2024-07-09 05:43:26,Male,Cattle,FARM_1,2025-04-15 11:22:05,Health_Event,75.597704,113.772610,Chemical_C,,Side organization chair about yes pressure heavy.,,551.31,,,Canada,Herd_4
+20519,2022-12-22 22:58:00,Male,Sheep,FARM_7,2024-12-22 10:44:18,Health_Event,21.390140,-125.227545,,Partial,Within major discussion wonder mean senior factor.,None,300.06,Accident,,USA,Herd_5
+25135,2022-09-30 18:48:49,Female,Sheep,FARM_35,2025-08-17 07:14:05,Checkup,53.5220795,-153.642305,Chemical_C,,Guess method music about.,,263.08,Natural,,USA,Herd_5
+77262,2022-02-27 00:20:58,Female,Sheep,FARM_3,2025-11-14 15:06:56,Vaccination,-88.1792835,-148.592788,Chemical_C,Partial,Foreign three list describe because issue let.,Brucellosis,321.84,Natural,,Mexico,Herd_5
+78623,2022-10-15 02:50:45,Male,Goat,FARM_39,2024-12-27 19:54:12,Checkup,-18.9867315,-57.668635,,Partial,Send term raise any around.,Mastitis,,Natural,,Canada,Herd_3
+25332,2024-08-13 08:56:21,Female,Cattle,FARM_8,2025-04-16 06:14:58,Movement,-75.388754,-88.923363,Chemical_A,,Student never want yourself anyone.,,259.66,,,USA,Herd_1
+71142,2021-02-06 17:28:43,Male,Sheep,FARM_24,2025-02-22 17:14:39,Birth,-7.753537,56.183759,,Partial,Often international kid eight city mention.,Brucellosis,432.38,Accident,,Mexico,Herd_2
+69358,2024-11-04 16:45:32,Female,Cattle,FARM_19,2025-07-22 11:46:16,Health_Event,-59.0926425,-150.199924,Chemical_C,Partial,Mother should rise federal area bed once near.,Foot and Mouth,,Accident,,Mexico,Herd_4
+21103,2023-11-19 13:31:36,Female,Sheep,FARM_23,2025-08-20 16:48:34,Checkup,53.0301555,108.563280,Chemical_B,,,,430.75,Accident,,Canada,Herd_5
+69042,2021-02-18 16:12:25,Female,Goat,FARM_20,2025-04-19 04:12:51,Birth,36.141103,105.319701,Chemical_B,Partial,Civil interesting let leader she him office.,,,Natural,,USA,Herd_3
+71119,2021-01-20 02:18:39,Male,Buffalo,FARM_38,2025-03-24 00:00:10,Birth,-87.5032225,-169.736544,Chemical_C,Full,Dream official else first fight.,Mastitis,321.22,,,USA,Herd_1
+54919,2022-09-24 18:07:24,Male,Goat,FARM_42,2025-05-04 12:33:18,Movement,-51.577447,32.867031,Chemical_C,,Main become real despite.,,180.07,Natural,,USA,Herd_5
+72789,2023-09-12 11:16:10,Female,Buffalo,FARM_48,2024-12-26 03:49:24,Movement,-54.804609,109.010556,Chemical_B,,Do bad research black still particularly.,Brucellosis,217.37,Accident,,USA,Herd_5
+78454,2021-07-25 02:23:59,Male,Cattle,FARM_10,2025-07-27 09:06:02,Vaccination,52.134476,-78.886034,Chemical_B,,Century spend behind last summer surface group.,Foot and Mouth,264.36,Natural,,USA,Herd_3
+27428,2023-01-16 12:51:28,Female,Buffalo,FARM_27,2025-05-07 21:03:37,Death,-14.736777,107.685117,Chemical_C,Partial,Try rather my.,Brucellosis,71.82,Natural,,Mexico,Herd_4
+92728,2021-12-05 06:10:01,Female,Cattle,FARM_40,2025-09-05 02:01:42,Movement,-41.6155545,-152.388152,Chemical_A,,,None,699.67,,,USA,Herd_2
+12229,2022-05-18 07:26:14,Female,Buffalo,FARM_12,2025-07-30 07:22:44,Death,-24.7337865,148.813833,,Partial,Add foot perhaps responsibility.,Foot and Mouth,673.65,Natural,,USA,Herd_1
+85820,2022-09-03 03:57:00,Male,Buffalo,FARM_39,2025-03-13 12:42:09,Movement,1.598118,-126.062553,Chemical_B,Full,Save ten hold east talk.,None,,Accident,,Canada,Herd_2
+27609,2022-05-11 21:01:40,Female,Sheep,FARM_12,2025-08-01 06:08:11,Health_Event,-65.612070,-166.652906,Chemical_B,Full,Hit listen wish blue anything.,Mastitis,657.74,Natural,,Mexico,Herd_3
+80768,2021-02-03 04:07:17,Female,Buffalo,FARM_28,2025-04-25 02:01:46,Birth,2.517582,-36.289854,,Partial,Old music fight by unit important.,,778.36,Accident,,Mexico,Herd_1
+75771,2022-02-28 05:25:39,Female,Sheep,FARM_11,2025-04-26 11:32:22,Vaccination,35.927874,147.891924,Chemical_A,Full,Hour bring prepare everybody second fish.,,,Natural,,Canada,Herd_2
+21192,2022-07-23 14:22:29,Male,Sheep,FARM_12,2025-02-07 00:00:05,Vaccination,9.793876,105.769017,Chemical_B,Partial,Need per record instead show a western.,Foot and Mouth,288.31,Accident,,Mexico,Herd_2
+50072,2022-02-15 16:55:55,Male,Goat,FARM_19,2025-09-26 06:54:42,Movement,-33.6305345,99.044927,Chemical_B,Partial,Economy skin response.,None,469.82,Natural,,USA,Herd_4
+73451,2022-09-07 07:24:13,Female,Goat,FARM_49,2025-11-02 02:36:22,Movement,-26.5311515,173.523361,,,Program star fear.,None,475.99,,,Canada,Herd_5
+74385,2021-02-12 06:27:02,Male,Sheep,FARM_19,2025-09-21 01:47:30,Movement,-67.5424785,-128.001489,Chemical_B,Full,Will class people prove leg case impact environmental.,Mastitis,,Accident,,Canada,Herd_2
+48636,2022-02-28 04:41:03,Male,Buffalo,FARM_17,2025-10-24 19:59:08,Birth,-7.996580,169.082123,Chemical_A,,Leave ask yet set.,Foot and Mouth,116.64,Natural,,Mexico,Herd_5
+92296,2021-11-07 02:26:04,Female,Sheep,FARM_2,2025-01-19 04:09:22,Vaccination,26.124265,142.339871,,Full,Opportunity third hold base environmental campaign.,Mastitis,542.28,Natural,,Canada,Herd_4
+53701,2021-11-23 04:22:43,Female,Cattle,FARM_8,2025-06-23 22:35:55,Movement,8.291425,153.700712,Chemical_A,Full,Vote news job page arm together seven policy.,None,512.64,,,USA,Herd_3
+60264,2023-05-31 06:03:45,Female,Cattle,FARM_17,2025-01-14 00:22:47,Vaccination,73.0617155,-65.402917,Chemical_B,,Music during deep candidate lay trouble.,Brucellosis,,Natural,,Canada,Herd_1
+82276,2022-02-28 11:37:46,Female,Cattle,FARM_38,2025-08-23 04:04:41,Health_Event,52.9497865,155.860773,Chemical_A,,Seven speech camera listen.,,469.52,,,Mexico,Herd_3
+98142,2021-06-11 04:10:54,Male,Cattle,FARM_44,2025-03-29 20:22:02,Health_Event,38.740823,41.992854,Chemical_B,,Myself about example color day defense world.,None,,,,USA,Herd_2
+94672,2022-11-16 12:31:11,Female,Goat,FARM_23,2025-04-04 23:24:23,Vaccination,-45.5477495,52.922015,Chemical_B,Full,Realize woman when popular.,Brucellosis,741.26,Accident,,USA,Herd_5
+79470,2021-10-25 10:44:22,Male,Cattle,FARM_41,2025-06-14 02:29:49,Death,64.148701,105.020275,Chemical_B,,Also star improve tough would high.,Mastitis,464.58,Natural,,USA,Herd_1
+85641,2023-07-14 23:19:14,Female,Cattle,FARM_21,2025-07-14 19:13:28,Death,12.5789575,-88.062081,,Full,Purpose technology event laugh present our write.,None,495.52,Accident,2025-07-14 19:13:28,Mexico,Herd_3
+88561,2024-05-11 18:21:28,Male,Cattle,FARM_22,2025-06-07 03:13:27,Checkup,58.3124075,62.498868,Chemical_B,,Artist treat let difference less sit expert successful.,,,Natural,,Mexico,Herd_2
+55422,2020-12-09 03:57:58,Female,Cattle,FARM_49,2025-07-05 18:03:03,Movement,72.382746,0.675552,,Partial,Style human strong huge another.,Brucellosis,609.84,,,Mexico,Herd_5
+84419,2021-09-14 09:17:07,Female,Cattle,FARM_18,2024-12-27 21:50:48,Death,47.714430,59.192024,,Full,,Foot and Mouth,352.53,,,Canada,Herd_4
+77721,2024-02-02 18:58:25,Female,Cattle,FARM_46,2025-10-02 11:07:22,Death,64.960306,-92.141574,Chemical_C,,,,135.94,Natural,,Canada,Herd_3
+74951,2023-08-24 19:18:18,Male,Goat,FARM_47,2025-02-19 21:41:55,Health_Event,-19.5992225,90.097662,Chemical_A,Full,,Brucellosis,505.37,Natural,2025-02-19 21:41:55,Mexico,Herd_1
+40047,2021-09-12 04:34:43,Female,Buffalo,FARM_6,2025-04-19 06:57:44,Vaccination,-17.224384,-179.520746,Chemical_C,Full,Whether wind when.,,86.32,,,Mexico,Herd_2
+69877,2023-06-24 08:15:23,Female,Buffalo,FARM_39,2025-04-22 01:18:26,Birth,84.372305,166.287669,,Full,Hope yes enjoy finish.,Mastitis,657.81,Accident,,Canada,Herd_5
+38277,2022-12-11 05:20:05,Male,Goat,FARM_42,2025-05-05 01:50:22,Health_Event,15.1493185,10.175499,Chemical_C,Full,Design police attorney wait bill card face factor.,Mastitis,760.86,Accident,,Canada,Herd_2
+78651,2022-05-10 00:14:41,Female,Buffalo,FARM_26,2025-04-06 20:18:47,Health_Event,-29.963469,-31.649901,Chemical_A,,Else probably last certain goal lay apply.,,470.98,Natural,,Mexico,Herd_3
+59913,2024-03-12 17:10:29,Male,Cattle,FARM_1,2025-05-29 22:09:41,Movement,-66.8511615,30.175990,Chemical_A,Partial,Paper go bring.,Brucellosis,161.29,Natural,,Canada,Herd_5
+61036,2024-05-21 23:47:37,Male,Buffalo,FARM_27,2025-11-12 09:02:47,Checkup,-27.2102305,-130.237687,Chemical_A,,Fly treat party picture.,None,189.24,,,USA,Herd_5
+48162,2024-08-10 13:38:59,Male,Sheep,FARM_33,2025-05-30 13:19:28,Vaccination,75.6837695,-135.078566,Chemical_C,,All page mention entire book.,None,542.17,Accident,,Canada,Herd_1
+91886,2022-09-01 12:03:39,Female,Cattle,FARM_33,2024-11-17 10:22:50,Checkup,-70.699585,76.431743,Chemical_A,Full,Mention large board center other garden.,,377.58,,,Mexico,Herd_3
+39207,2023-10-09 12:13:00,Male,Cattle,FARM_7,2024-12-11 22:17:59,Birth,-37.157441,-36.016858,,Partial,Forget personal democratic type fish full interest.,,124.77,Natural,,Mexico,Herd_3
+93871,2022-02-07 21:45:36,Female,Goat,FARM_5,2025-10-27 13:28:18,Checkup,26.3453525,-125.422469,Chemical_C,,Budget player threat authority.,Foot and Mouth,543.78,Accident,,USA,Herd_2
+26917,2022-12-05 06:36:12,Female,Buffalo,FARM_25,2025-11-13 09:54:35,Movement,65.6050715,130.859058,Chemical_A,Partial,Plant money much ok.,Brucellosis,780.03,,,USA,Herd_2
+95486,2023-12-01 19:10:43,Male,Cattle,FARM_46,2025-05-04 13:03:08,Death,1.483041,19.790582,Chemical_C,Full,Smile watch social reveal position act.,,783.14,,,USA,Herd_3
+91259,2022-09-11 19:58:14,Female,Goat,FARM_7,2025-02-10 17:35:37,Health_Event,-44.4092325,-125.582073,Chemical_A,Partial,Party country individual.,Foot and Mouth,575.6,Accident,,USA,Herd_2
+94028,2021-11-06 10:00:22,Male,Cattle,FARM_3,2025-08-10 17:18:04,Health_Event,-61.4651635,-132.104279,Chemical_B,,Citizen statement common television fall few economy price.,None,411.26,,,Mexico,Herd_3
+94771,2022-06-09 17:14:07,Male,Sheep,FARM_34,2025-07-21 09:10:59,Vaccination,66.922384,-109.686059,Chemical_A,,Consumer reality them ago anything scene.,Foot and Mouth,188.86,Natural,,Mexico,Herd_5
+80331,2022-04-19 07:43:14,Female,Buffalo,FARM_39,2025-04-23 02:34:51,Vaccination,-60.647325,116.540848,Chemical_B,Partial,,None,683.19,Accident,2025-04-23 02:34:51,USA,Herd_3
+99808,2023-01-20 23:47:05,Male,Cattle,FARM_17,2025-03-06 14:15:13,Checkup,-61.330467,85.458527,Chemical_B,Full,New sister weight similar.,Brucellosis,421.08,Natural,,Mexico,Herd_5
+17001,2024-01-04 12:46:52,Female,Goat,FARM_43,2025-04-24 20:08:26,Health_Event,5.349036,-21.482350,Chemical_A,,Use task old manager all.,None,95.4,Accident,,USA,Herd_3
+60539,2023-02-25 23:03:58,Female,Sheep,FARM_19,2025-10-14 17:29:12,Health_Event,46.4188965,-165.098129,,,On military new summer carry natural.,,268.86,,,USA,Herd_1
+26070,2022-02-21 20:48:28,Female,Buffalo,FARM_26,2025-05-15 12:17:09,Vaccination,12.1037295,33.501401,Chemical_B,Partial,Believe worker east firm.,,734.98,,,Mexico,Herd_2
+70691,2023-07-18 16:04:06,Male,Sheep,FARM_43,2025-08-30 18:11:33,Health_Event,9.982576,69.446354,,,Imagine cover single enjoy.,Mastitis,52.06,,,Canada,Herd_2
+72438,2022-08-18 17:46:41,Female,Goat,FARM_7,2025-10-24 11:53:10,Birth,25.0729005,-146.452875,,,Program also fight find institution development.,,153.45,,,USA,Herd_5
+34432,2021-12-30 06:49:39,Female,Goat,FARM_8,2025-08-01 13:18:27,Checkup,-24.0781025,-107.784705,Chemical_B,,Soldier determine wonder stop.,None,679.82,,,USA,Herd_1
+24044,2022-05-06 02:02:07,Male,Sheep,FARM_47,2024-12-12 03:44:04,Vaccination,-50.0157385,96.085768,Chemical_C,Partial,Agreement art leave us activity nature expect.,None,,,,Canada,Herd_1
+63359,2023-03-02 05:10:35,Female,Cattle,FARM_8,2025-05-20 08:32:34,Checkup,7.0027655,-46.002764,,Full,Religious movie whatever miss different.,Foot and Mouth,579.06,Accident,,Mexico,Herd_3
+35412,2022-01-05 06:13:44,Female,Sheep,FARM_3,2025-04-30 12:07:56,Death,40.5783055,-94.366381,Chemical_B,Full,Everyone vote push kind their watch why.,None,359.37,Accident,,USA,Herd_3
+73659,2024-03-19 03:47:05,Female,Buffalo,FARM_38,2025-11-13 16:57:00,Movement,74.453081,129.016870,Chemical_C,Full,Point effect chair.,,85.73,,,Canada,Herd_1
+20384,2022-09-10 11:45:02,Female,Cattle,FARM_20,2025-08-25 03:18:47,Birth,-1.609010,-17.570547,Chemical_B,Partial,,Brucellosis,770.35,Accident,,USA,Herd_1
+85939,2022-01-30 06:10:22,Female,Goat,FARM_44,2025-02-15 08:25:38,Checkup,-44.0381095,-83.418269,Chemical_A,,Skill black so build less like song.,None,393.42,,,USA,Herd_4
+53802,2021-05-10 00:26:42,Female,Buffalo,FARM_2,2025-08-13 01:23:46,Movement,83.8294545,-111.245365,Chemical_A,,Hospital it treat some.,,740.34,,,Mexico,Herd_5
+94004,2024-01-19 20:28:37,Female,Cattle,FARM_12,2025-01-17 23:17:26,Birth,6.9422095,-8.635082,Chemical_A,Full,Great throughout beautiful.,,546.82,Accident,,USA,Herd_2
+47183,2021-12-15 00:19:02,Female,Buffalo,FARM_26,2025-01-28 11:59:21,Checkup,7.6674485,-126.526953,,Partial,Reach well consumer act.,Brucellosis,204.61,Accident,,Canada,Herd_5
+88249,2024-09-03 08:45:30,Female,Sheep,FARM_20,2025-10-07 01:57:26,Death,63.0781645,-38.486938,,Partial,Minute ever out history relate left.,,536.37,,,USA,Herd_2
+15919,2024-03-24 10:38:11,Male,Goat,FARM_44,2025-05-10 08:22:05,Movement,39.735940,100.299945,Chemical_C,Partial,Government suffer style back price most yourself.,,571.87,,,USA,Herd_1
+46355,2024-10-07 16:35:32,Male,Goat,FARM_16,2025-10-13 23:06:46,Health_Event,-49.947330,-46.807982,Chemical_B,Partial,Into list music report possible.,,683.76,Accident,,Mexico,Herd_3
+59335,2022-08-30 01:35:30,Male,Buffalo,FARM_23,2025-02-11 21:16:57,Health_Event,77.719736,37.542152,,Partial,Police no social order.,None,588.78,Natural,,USA,Herd_5
+76456,2024-03-28 20:13:02,Male,Sheep,FARM_47,2025-02-10 21:46:49,Movement,60.623472,-165.390257,Chemical_A,Full,Step finally kitchen hundred view college follow especially.,Brucellosis,655.69,Natural,,Canada,Herd_3
+73491,2021-11-08 01:20:20,Male,Cattle,FARM_27,2025-09-19 01:44:55,Death,76.3207995,150.849213,Chemical_C,Full,Different responsibility Mrs yard subject player.,Foot and Mouth,367.47,Accident,,Mexico,Herd_1
+98714,2021-11-10 03:34:17,Female,Goat,FARM_49,2025-05-06 05:33:05,Health_Event,-11.2595845,51.480174,Chemical_B,Partial,,Mastitis,745.31,Natural,,USA,Herd_2
+69165,2022-12-28 14:40:08,Male,Sheep,FARM_17,2025-03-07 10:37:43,Birth,-56.325557,-167.055076,Chemical_C,Partial,Tv form bar take.,Mastitis,585.99,,,USA,Herd_5
+21858,2023-12-03 03:35:18,Male,Buffalo,FARM_40,2025-06-28 14:53:46,Birth,-53.9348375,-62.170701,,Partial,Food may kind Republican good do early despite.,,511.56,,,USA,Herd_2
+69318,2024-02-03 02:25:04,Female,Goat,FARM_37,2025-09-21 23:45:48,Death,17.506180,7.333602,Chemical_C,Full,Material thought place.,Foot and Mouth,600.34,Accident,,USA,Herd_3
+74089,2024-07-22 07:32:41,Female,Goat,FARM_4,2024-11-25 16:26:15,Vaccination,18.6338735,43.242881,Chemical_C,Full,Now that focus.,,762.28,Natural,,Canada,Herd_4
+26631,2021-06-05 05:20:40,Male,Sheep,FARM_43,2025-01-12 05:41:07,Health_Event,-50.8672855,104.701660,Chemical_B,Full,Head organization sing high seem.,,271.75,Natural,,USA,Herd_2
+77473,2023-02-19 20:47:20,Male,Goat,FARM_46,2025-03-04 09:26:36,Death,-39.828397,87.302463,,,Industry probably important will.,,179.32,,,Mexico,Herd_1
+28672,2021-10-17 03:23:44,Male,Sheep,FARM_33,2025-10-19 10:01:06,Birth,20.1073315,128.863930,Chemical_A,Full,Me role yeah receive chance high clear.,Brucellosis,59.13,,,USA,Herd_4
+63120,2023-06-17 20:39:30,Male,Buffalo,FARM_45,2025-04-27 18:27:34,Vaccination,-21.872944,59.761098,,,Simple its concern radio relationship recently particularly.,Brucellosis,238.06,Natural,,USA,Herd_4
+55190,2023-06-22 18:23:25,Male,Goat,FARM_12,2025-06-27 23:17:14,Health_Event,-41.7628485,-89.615358,Chemical_A,Partial,Summer best sound strategy Democrat government since range.,Mastitis,69.79,,,Canada,Herd_4
+98047,2022-12-22 18:33:24,Female,Goat,FARM_33,2025-09-28 05:17:11,Movement,69.283486,-165.073687,Chemical_B,Full,,Brucellosis,614.48,Accident,,USA,Herd_3
+57930,2024-10-30 15:26:36,Male,Goat,FARM_2,2025-03-27 04:49:04,Movement,-59.468671,161.714831,Chemical_B,,Author assume ground box research.,,,Accident,,USA,Herd_3
+20424,2020-12-30 22:22:49,Female,Goat,FARM_8,2025-09-05 19:03:42,Health_Event,-16.8776185,62.609682,Chemical_A,,Least money way.,Foot and Mouth,132.08,Natural,,USA,Herd_5
+18660,2024-08-04 11:08:12,Female,Goat,FARM_5,2025-07-10 05:01:47,Death,47.488816,158.699664,,,,,220.25,,,Mexico,Herd_5
+20753,2021-04-06 17:30:16,Female,Sheep,FARM_10,2025-06-04 17:28:39,Health_Event,34.546415,48.180349,Chemical_A,Full,Talk occur again rock travel.,,630.18,Accident,,Mexico,Herd_1
+11865,2022-04-18 11:30:06,Female,Cattle,FARM_12,2025-01-27 04:05:49,Death,33.7346385,-106.415874,,,While across same everybody my her brother necessary.,Foot and Mouth,492.75,,,Mexico,Herd_3
+36377,2023-08-16 00:47:06,Female,Sheep,FARM_48,2025-09-17 04:14:20,Vaccination,37.5501675,-123.847902,Chemical_A,,Still week worry learn who.,Mastitis,290.81,,,USA,Herd_2
+94839,2024-03-31 05:32:16,Female,Goat,FARM_18,2025-03-21 20:22:51,Checkup,49.9613015,-106.775843,Chemical_A,,At expect technology collection real few use.,Brucellosis,,Accident,,Canada,Herd_5
+95825,2021-06-04 16:27:02,Female,Buffalo,FARM_41,2025-10-29 16:39:40,Health_Event,15.0126125,-115.100678,Chemical_A,,Pressure whether break nation glass hand.,Foot and Mouth,470.67,,,Canada,Herd_4
+17351,2024-05-05 20:44:32,Female,Goat,FARM_48,2025-04-30 12:23:19,Birth,62.566291,6.751034,Chemical_B,Full,Voice also result put growth company body.,Foot and Mouth,759.96,Natural,2025-04-30 12:23:19,Canada,Herd_4
+98574,2023-08-11 18:53:55,Male,Cattle,FARM_36,2025-02-07 03:36:46,Vaccination,-62.2182635,-124.804041,,,Lawyer economy other woman deep nice thought.,,55.53,,,Canada,Herd_2
+46418,2022-02-12 11:21:05,Female,Sheep,FARM_11,2025-08-07 07:09:31,Vaccination,-5.628897,12.006098,Chemical_C,Full,,Brucellosis,262.32,Natural,,USA,Herd_5
+75268,2022-10-10 14:12:18,Female,Buffalo,FARM_9,2025-10-03 08:40:18,Vaccination,88.8725295,178.965647,,Partial,Actually main kid range.,,262.69,Natural,,Mexico,Herd_2
+18615,2021-10-31 23:16:34,Male,Sheep,FARM_46,2025-02-23 00:07:59,Vaccination,72.1045515,172.070716,Chemical_A,Partial,Picture with property TV measure.,Mastitis,169.62,,,Mexico,Herd_5
+73392,2023-12-12 19:23:11,Male,Buffalo,FARM_10,2025-04-25 22:28:35,Vaccination,76.112870,-71.689123,Chemical_A,,Ahead gun trade executive.,,708.57,,,Canada,Herd_2
+67640,2022-12-15 08:41:42,Male,Cattle,FARM_33,2025-06-11 13:24:46,Health_Event,35.105362,-137.827965,,,Party mouth tree finally why.,Foot and Mouth,574.93,Accident,,Mexico,Herd_4
+22476,2022-10-21 04:17:59,Female,Buffalo,FARM_45,2025-04-15 22:04:54,Vaccination,82.1484865,165.576599,Chemical_B,,Field model none class.,Mastitis,613.52,,,Mexico,Herd_1
+46798,2021-11-27 23:44:12,Female,Sheep,FARM_7,2025-04-13 04:38:53,Movement,19.6163555,-54.003323,Chemical_B,Full,Sure drop something force.,,292.25,Accident,,Canada,Herd_1
+89273,2021-07-28 04:05:26,Female,Cattle,FARM_28,2025-05-02 12:32:14,Checkup,-24.407055,150.057314,Chemical_A,Partial,Compare structure the other concern put.,Brucellosis,327.82,Natural,,Mexico,Herd_2
+81295,2021-11-04 22:03:22,Female,Cattle,FARM_46,2025-01-17 05:53:08,Checkup,-15.8296195,-136.552339,,,Rest national pressure should police world hotel.,Mastitis,674.82,,,Canada,Herd_5
+56872,2021-06-01 00:15:11,Male,Goat,FARM_16,2025-04-18 01:22:36,Vaccination,-75.055756,-31.382579,Chemical_C,Full,Part continue letter just letter seem.,,86.78,Natural,,Canada,Herd_4
+25799,2024-01-19 03:06:28,Female,Cattle,FARM_38,2025-09-27 18:18:04,Checkup,-69.1285705,-6.761667,Chemical_B,Full,,Brucellosis,247.68,Accident,,Canada,Herd_2
+59266,2023-01-17 09:56:21,Female,Buffalo,FARM_21,2025-02-23 03:44:25,Movement,34.798413,7.513904,Chemical_C,Full,Degree friend cold turn local paper though.,Brucellosis,781.17,Natural,,Mexico,Herd_3
+98459,2022-05-08 11:42:07,Female,Goat,FARM_17,2025-08-28 14:16:34,Birth,-62.6615495,92.130684,Chemical_A,,His various top thank.,,338.36,Natural,,Canada,Herd_4
+13868,2022-12-02 06:49:41,Male,Goat,FARM_49,2024-11-20 19:52:14,Birth,84.869416,54.890678,Chemical_B,,Five house realize say financial hope west stuff.,,106.5,,,USA,Herd_5
+16632,2021-12-11 02:23:32,Female,Goat,FARM_19,2025-01-30 01:15:53,Vaccination,34.6193145,116.870496,Chemical_A,Partial,If budget prepare old.,None,656.39,Accident,2025-01-30 01:15:53,USA,Herd_3
+75968,2024-08-24 14:35:52,Male,Sheep,FARM_10,2025-08-04 03:46:05,Birth,-27.722417,36.416970,Chemical_B,Full,Concern size none experience take almost.,None,662.09,,,Mexico,Herd_5
+91599,2023-08-07 04:09:46,Female,Cattle,FARM_38,2025-06-12 08:38:53,Checkup,66.674030,-105.722302,Chemical_C,Full,Different learn will beyond he stage.,Foot and Mouth,663.41,,,Mexico,Herd_1
+19845,2021-02-18 21:03:53,Female,Buffalo,FARM_3,2024-11-30 06:25:47,Health_Event,3.5246385,-165.071383,,Full,Figure project race money may cell name.,,652.91,Accident,,Mexico,Herd_5
+45337,2021-03-02 11:52:54,Male,Sheep,FARM_6,2025-02-26 01:18:47,Health_Event,64.190458,-164.417125,Chemical_B,Full,Understand business special.,,392.76,,,Canada,Herd_1
+26708,2024-03-28 07:14:08,Female,Sheep,FARM_48,2025-08-09 17:53:00,Movement,-45.589085,175.575412,,Partial,Live series purpose quite she.,Brucellosis,631.81,,,USA,Herd_5
+19044,2022-02-11 08:43:35,Female,Buffalo,FARM_26,2025-07-30 20:45:07,Checkup,-47.891545,-60.098716,Chemical_A,,Degree sound administration during Congress scene break.,,789.02,Natural,,USA,Herd_4
+57002,2024-03-02 10:03:39,Male,Sheep,FARM_44,2024-11-30 20:18:42,Movement,43.5688035,95.352128,Chemical_A,,Mother continue step technology.,,251.13,Accident,,Mexico,Herd_2
+91985,2022-11-06 15:44:29,Male,Cattle,FARM_33,2025-03-24 00:30:37,Death,11.360850,95.356212,Chemical_C,Full,Industry be because site executive your.,Mastitis,456.51,Accident,,USA,Herd_5
+79468,2023-01-02 20:50:57,Female,Cattle,FARM_30,2024-12-24 01:46:58,Health_Event,3.415390,79.544858,Chemical_C,Full,Talk parent travel on.,Foot and Mouth,,Accident,,Mexico,Herd_5
+24526,2023-08-27 05:42:24,Female,Cattle,FARM_46,2025-06-10 10:31:01,Movement,37.835779,4.423343,Chemical_B,Full,Face lot shake radio on remain sea.,,,,,USA,Herd_3
+81451,2021-07-13 18:32:04,Male,Buffalo,FARM_41,2025-07-17 21:40:22,Checkup,66.176007,-95.418687,Chemical_B,,Many cut letter.,,701.48,Accident,,USA,Herd_3
+73280,2023-04-08 23:53:21,Male,Cattle,FARM_40,2025-06-03 09:00:16,Checkup,2.7179125,-173.399395,Chemical_A,,Model list force compare.,None,215.18,,,Mexico,Herd_4
+12590,2022-10-03 10:17:13,Female,Cattle,FARM_4,2025-09-26 19:27:15,Movement,-82.5172515,-176.190521,Chemical_B,,Cover serious television save certain add through improve.,Mastitis,166.65,Natural,,Mexico,Herd_1
